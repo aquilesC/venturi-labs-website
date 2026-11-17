@@ -5,7 +5,7 @@
 
 {% block content %}
 <!-- 1. The Hero -->
-<section class="pt-32 pb-24 bg-slate-900 border-b border-slate-800">
+<section class="on-dark pt-32 pb-24 bg-slate-900 border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
             <span class="inline-block mb-4 font-mono text-sm tracking-wider text-venturi-cyan uppercase">// VENTURI INSIGHTS</span>
@@ -23,10 +23,10 @@
 <section class="py-6 bg-slate-50 border-b border-slate-200 dark:bg-slate-900/50 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-wrap items-center gap-4 font-mono text-sm" id="audience-filters">
-            <span class="text-slate-500 font-bold uppercase tracking-wider mr-2">Filter By Audience:</span>
+            <span class="text-slate-600 dark:text-slate-400 font-bold uppercase tracking-wider mr-2">Filter By Audience:</span>
             <button data-filter="all" class="filter-btn px-4 py-2 rounded-full border transition-colors border-venturi-cyan text-venturi-cyan bg-venturi-cyan/10 dark:border-cyan-400 dark:text-cyan-400 dark:bg-cyan-400/10">All</button>
             <button data-filter="pi" class="filter-btn px-4 py-2 rounded-full border border-slate-300 text-slate-700 hover:border-venturi-cyan hover:text-venturi-cyan transition-colors dark:border-slate-700 dark:text-slate-300 dark:hover:border-cyan-400 dark:hover:text-cyan-400" data-active-class="border-venturi-cyan text-venturi-cyan bg-venturi-cyan/10 dark:border-cyan-400 dark:text-cyan-400 dark:bg-cyan-400/10">Researchers</button>
-            <button data-filter="tto" class="filter-btn px-4 py-2 rounded-full border border-slate-300 text-slate-700 hover:border-emerald-500 hover:text-emerald-500 transition-colors dark:border-slate-700 dark:text-slate-300 dark:hover:border-emerald-400 dark:hover:text-emerald-400" data-active-class="border-emerald-500 text-emerald-500 bg-emerald-500/10 dark:border-emerald-400 dark:text-emerald-400 dark:bg-emerald-400/10">TTOs</button>
+            <button data-filter="tto" class="filter-btn px-4 py-2 rounded-full border border-slate-300 text-slate-700 hover:border-ecosystem-emerald hover:text-ecosystem-emerald transition-colors dark:border-slate-700 dark:text-slate-300 dark:hover:border-emerald-400 dark:hover:text-emerald-400" data-active-class="border-ecosystem-emerald text-ecosystem-emerald bg-ecosystem-emerald/10 dark:border-emerald-400 dark:text-emerald-400 dark:bg-emerald-400/10">TTOs</button>
             <button data-filter="engineering" class="filter-btn px-4 py-2 rounded-full border border-slate-300 text-slate-700 hover:border-architecture-indigo hover:text-architecture-indigo transition-colors dark:border-slate-700 dark:text-slate-300 dark:hover:border-indigo-400 dark:hover:text-indigo-400" data-active-class="border-architecture-indigo text-architecture-indigo bg-architecture-indigo/10 dark:border-indigo-400 dark:text-indigo-400 dark:bg-indigo-400/10">Engineering</button>
             <button data-filter="ecosystem" class="filter-btn px-4 py-2 rounded-full border border-slate-300 text-slate-700 hover:border-slate-500 hover:text-slate-900 transition-colors dark:border-slate-700 dark:text-slate-300 dark:hover:border-slate-400 dark:hover:text-white" data-active-class="border-slate-500 text-slate-900 bg-slate-500/10 dark:border-slate-400 dark:text-white dark:bg-slate-400/10">Ecosystem</button>
         </div>
@@ -43,9 +43,9 @@
                     <!-- Top metadata -->
                     <div class="font-mono text-xs uppercase tracking-wider font-bold mb-4
                         {% if article.category|string == 'Researchers' %}text-venturi-cyan
-                        {% elif article.category|string == 'TTOs' %}text-emerald-500
+                        {% elif article.category|string == 'TTOs' %}text-ecosystem-emerald
                         {% elif article.category|string == 'Engineering' %}text-architecture-indigo
-                        {% else %}text-slate-500{% endif %}">
+                        {% else %}text-slate-600 dark:text-slate-400{% endif %}">
                         {{ article.category }}
                     </div>
                     
@@ -61,7 +61,7 @@
                     
                     <!-- Bottom metadata -->
                     <div class="mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-y-2">
-                        <time class="font-mono text-xs text-slate-500" datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time>
+                        <time class="font-mono text-xs text-slate-600 dark:text-slate-400" datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time>
                         {% if article.tags %}
                         <div class="flex flex-wrap gap-2">
                             {% for tag in article.tags[:2] %}

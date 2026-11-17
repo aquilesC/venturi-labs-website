@@ -3,6 +3,21 @@
 @tailwind utilities;
 
 @layer base {
+  /* Accent tokens: darker shades on light backgrounds, bright shades on dark ones
+     (keeps text at WCAG AA contrast). .on-dark / .on-light pin a section that
+     ignores the page theme. */
+  :root, .on-light {
+    --venturi-cyan: 14 116 144;        /* cyan-700 */
+    --architecture-indigo: 79 70 229;  /* #4F46E5 */
+    --ecosystem-emerald: 4 120 87;     /* emerald-700 */
+  }
+
+  .dark, .on-dark {
+    --venturi-cyan: 6 182 212;         /* #06B6D4 */
+    --architecture-indigo: 129 140 248; /* indigo-400 */
+    --ecosystem-emerald: 16 185 129;   /* #10B981 */
+  }
+
   body {
     @apply bg-slate-50 text-slate-900 font-sans transition-colors duration-150 ease-linear;
   }
@@ -18,7 +33,7 @@
   }
   
   .venturi-btn {
-    @apply px-4 py-2 bg-venturi-cyan text-white font-medium rounded hover:bg-opacity-90 transition-opacity duration-150 ease-linear focus:outline-none focus:ring-2 focus:ring-venturi-cyan focus:ring-opacity-50;
+    @apply px-4 py-2 bg-cyan-700 text-white font-medium rounded hover:bg-cyan-800 transition-colors duration-150 ease-linear focus:outline-none focus:ring-2 focus:ring-venturi-cyan focus:ring-opacity-50;
   }
 
   /* Markdown Typography overrides */
@@ -67,7 +82,7 @@
   }
   
   .venturi-prose ol {
-    @apply list-decimal list-inside my-6 space-y-3 pl-2 marker:text-venturi-cyan marker:font-mono marker:font-bold;
+    @apply list-decimal list-outside my-6 space-y-3 pl-8 marker:text-venturi-cyan marker:font-mono marker:font-bold;
   }
   
   .venturi-prose code {

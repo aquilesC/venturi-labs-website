@@ -12,7 +12,7 @@
 </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{% block title %}{{ SITENAME }}{% endblock title %}</title>
+    <title>{% block title %}{{ (page.title ~ ' - ' ~ SITENAME) if page else SITENAME }}{% endblock title %}</title>
     
     <!-- SEO Meta Tags -->
     <meta name="description" content="{% block description %}{{ article.summary|striptags|e if article else page.summary|striptags|e if page else 'Venturi Labs transforms niche academic lab inventions into professional, commercially available instruments. Accelerate deep tech commercialization without the startup trap.' }}{% endblock description %}" />
@@ -34,7 +34,7 @@
     <meta name="twitter:image" content="{{ SITEURL }}/{% block tw_image %}{{ article.image if article and article.image else page.image if page and page.image else 'theme/venturi_logo.jpg' }}{% endblock %}" />
     
     <!-- Favicon -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f172a'/%3E%3Cpath d='M10 20 L40 80 L50 90 L60 80 L90 20 L75 20 L50 70 L25 20 Z' fill='%23f8fafc'/%3E%3Cpath d='M40 80 L50 90 L60 80 Z' fill='%2306B6D4'/%3E%3C/svg%3E">
     
     <!-- Google Fonts — preconnect + preload for LCP optimization -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -117,8 +117,8 @@
             <div class="flex justify-between items-center h-16">
                 <!-- Logo -->
                 <div class="flex-shrink-0 flex items-center">
-                    <a href="{{ SITEURL }}/" class="flex items-center gap-2" aria-label="Venturi Labs Logo">
-                        <svg class="h-8 w-8 text-slate-800 dark:text-slate-100" width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <a href="{{ SITEURL }}/" class="flex items-center gap-2" aria-label="Venturi Labs home">
+                        <svg aria-hidden="true" class="h-8 w-8 text-slate-800 dark:text-slate-100" width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M10 20 L40 80 L50 90 L60 80 L90 20 L75 20 L50 70 L25 20 Z" fill="currentColor"/>
                             <!-- Venturi Cyan Accent -->
                             <path d="M40 80 L50 90 L60 80 Z" fill="#06B6D4"/>
@@ -128,9 +128,9 @@
                 </div>
                 
                 <!-- Navigation -->
-                <nav class="hidden md:flex space-x-8">
+                <nav class="hidden md:flex items-center space-x-6" aria-label="Main">
                     {% if DISPLAY_PAGES_ON_MENU %}
-                        {% for p in pages %}
+                        {% for p in pages if p.slug != 'contact' %}
                             <a href="{{ SITEURL }}/{{ p.url }}" class="text-slate-600 hover:text-venturi-cyan dark:text-slate-300 dark:hover:text-venturi-cyan transition-colors px-3 py-2 text-sm font-medium">{{ p.title }}</a>
                         {% endfor %}
                     {% endif %}
@@ -139,16 +139,19 @@
                             <a href="{{ link }}" class="text-slate-600 hover:text-venturi-cyan dark:text-slate-300 dark:hover:text-venturi-cyan transition-colors px-3 py-2 text-sm font-medium">{{ title }}</a>
                         {% endfor %}
                     {% endif %}
+                    {% for p in pages if p.slug == 'contact' %}
+                        <a href="{{ SITEURL }}/{{ p.url }}" class="bg-cyan-700 hover:bg-cyan-800 text-white transition-colors px-4 py-2 rounded text-sm font-medium">{{ p.title }}</a>
+                    {% endfor %}
                 </nav>
                 
                 <!-- Mobile Menu Button & Dark Mode Toggle -->
                 <div class="flex items-center gap-2">
-                    <button id="theme-toggle" type="button" class="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-4 focus:ring-slate-200 dark:focus:ring-slate-700 rounded-lg text-sm p-2.5">
-                        <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden dark:block" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
-                        <svg id="theme-toggle-light-icon" class="w-5 h-5 block dark:hidden" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+                    <button id="theme-toggle" type="button" aria-label="Toggle dark mode" class="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-4 focus:ring-slate-200 dark:focus:ring-slate-700 rounded-lg text-sm p-2.5">
+                        <svg id="theme-toggle-dark-icon" aria-hidden="true" class="w-5 h-5 hidden dark:block" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                        <svg id="theme-toggle-light-icon" aria-hidden="true" class="w-5 h-5 block dark:hidden" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
                     </button>
                     <!-- Mobile Menu Button -->
-                    <button id="mobile-menu-button" type="button" class="md:hidden text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-4 focus:ring-slate-200 dark:focus:ring-slate-700 rounded-lg text-sm p-2.5">
+                    <button id="mobile-menu-button" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-4 focus:ring-slate-200 dark:focus:ring-slate-700 rounded-lg text-sm p-2.5">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                         </svg>
@@ -158,9 +161,9 @@
             
             <!-- Mobile Menu -->
             <div id="mobile-menu" class="hidden md:hidden pb-4">
-                <nav class="flex flex-col space-y-2">
+                <nav class="flex flex-col space-y-2" aria-label="Mobile">
                     {% if DISPLAY_PAGES_ON_MENU %}
-                        {% for p in pages %}
+                        {% for p in pages if p.slug != 'contact' %}
                             <a href="{{ SITEURL }}/{{ p.url }}" class="text-slate-600 hover:text-venturi-cyan dark:text-slate-300 dark:hover:text-venturi-cyan transition-colors px-3 py-2 text-base font-medium">{{ p.title }}</a>
                         {% endfor %}
                     {% endif %}
@@ -169,6 +172,9 @@
                             <a href="{{ link }}" class="text-slate-600 hover:text-venturi-cyan dark:text-slate-300 dark:hover:text-venturi-cyan transition-colors px-3 py-2 text-base font-medium">{{ title }}</a>
                         {% endfor %}
                     {% endif %}
+                    {% for p in pages if p.slug == 'contact' %}
+                        <a href="{{ SITEURL }}/{{ p.url }}" class="text-slate-600 hover:text-venturi-cyan dark:text-slate-300 dark:hover:text-venturi-cyan transition-colors px-3 py-2 text-base font-medium">{{ p.title }}</a>
+                    {% endfor %}
                 </nav>
             </div>
         </div>
@@ -179,8 +185,19 @@
     </main>
 
     <footer class="border-t border-slate-200 dark:border-slate-800 py-8 mt-12 bg-white dark:bg-slate-900">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-slate-500 dark:text-slate-400 text-sm">
-            &copy; 2026 {{ SITENAME }}. Built with Precision ⚙️ in Amsterdam.
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-slate-500 dark:text-slate-400 text-sm">
+            <p>&copy; 2026 {{ SITENAME }}. Built with Precision ⚙️ in Amsterdam.</p>
+            <nav aria-label="Footer" class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+                {% for p in pages if p.slug != 'contact' %}
+                    <a href="{{ SITEURL }}/{{ p.url }}" class="hover:text-venturi-cyan transition-colors">{{ p.title }}</a>
+                {% endfor %}
+                {% for title, link in MENUITEMS %}
+                    <a href="{{ link }}" class="hover:text-venturi-cyan transition-colors">{{ title }}</a>
+                {% endfor %}
+                {% for p in pages if p.slug == 'contact' %}
+                    <a href="{{ SITEURL }}/{{ p.url }}" class="hover:text-venturi-cyan transition-colors">{{ p.title }}</a>
+                {% endfor %}
+            </nav>
         </div>
     </footer>
     

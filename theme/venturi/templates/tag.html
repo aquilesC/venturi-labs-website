@@ -4,7 +4,7 @@
 
 {% block content %}
 <!-- 1. The Hero -->
-<section class="pt-32 pb-24 bg-slate-900 border-b border-slate-800">
+<section class="on-dark pt-32 pb-24 bg-slate-900 border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
             <span class="inline-block mb-4 font-mono text-sm tracking-wider text-venturi-cyan uppercase">// TAGGED UNDER</span>
@@ -35,9 +35,9 @@
                     <!-- Top metadata -->
                     <div class="font-mono text-xs uppercase tracking-wider font-bold mb-4
                         {% if article.category|string == 'Researchers' %}text-venturi-cyan
-                        {% elif article.category|string == 'TTOs' %}text-emerald-500
+                        {% elif article.category|string == 'TTOs' %}text-ecosystem-emerald
                         {% elif article.category|string == 'Engineering' %}text-architecture-indigo
-                        {% else %}text-slate-500{% endif %}">
+                        {% else %}text-slate-600 dark:text-slate-400{% endif %}">
                         {{ article.category }}
                     </div>
                     
@@ -53,7 +53,7 @@
                     
                     <!-- Bottom metadata -->
                     <div class="mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-y-2">
-                        <time class="font-mono text-xs text-slate-500" datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time>
+                        <time class="font-mono text-xs text-slate-600 dark:text-slate-400" datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time>
                         {% if article.tags %}
                         <div class="flex flex-wrap gap-2">
                             {% for t in article.tags[:2] %}

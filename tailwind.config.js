@@ -8,9 +8,9 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'venturi-cyan': '#06B6D4',
-        'architecture-indigo': '#4F46E5',
-        'ecosystem-emerald': '#10B981',
+        'venturi-cyan': 'rgb(var(--venturi-cyan) / <alpha-value>)',
+        'architecture-indigo': 'rgb(var(--architecture-indigo) / <alpha-value>)',
+        'ecosystem-emerald': 'rgb(var(--ecosystem-emerald) / <alpha-value>)',
         'slate-50': '#f8fafc',
         'slate-600': '#475569',
         'slate-900': '#0f172a',
