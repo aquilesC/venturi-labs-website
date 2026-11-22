@@ -1,4 +1,5 @@
 Title: Standardizing I/O: Why Bespoke Connectors Kill Hardware Margins
+SEO_Title: Standardizing Hardware I/O to Protect Instrument Margins
 Category: Engineering
 Tags: I/O, Engineering, Prototyping, Hardware Margins
 CTA_Target: Engineering
@@ -17,7 +18,9 @@ The impact also extends to system architecture and software development. When a 
 
 Strategic I/O standardization requires discipline. It means resisting the temptation of the perfectly tailored but obscure component in favor of the robust, widely available standard. It involves anticipating future needs and designing modular architectures where subsystems can be easily swapped or upgraded without redesigning the entire interconnect scheme. By committing to standardized I/O from the outset, hardware engineering teams can streamline their supply chains, simplify manufacturing, reduce software complexity, and ultimately protect their product margins in an increasingly competitive market.
 
-### Related Reading
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
 * [Demystifying EMI Shielding in CE Marking for Measuring Instruments]({filename}/demystifying-emi-shielding-ce-marking-measuring-instruments.md)
 * [CE Marking for Measuring Instruments: Navigating the Low Voltage Directive]({filename}/navigating-low-voltage-directive-ce-marking-measuring-instruments.md)
 * [Best Practices for Custom Instrument Prototyping for Big Science Facilities]({filename}/best-practices-custom-instrument-prototyping-big-science.md)

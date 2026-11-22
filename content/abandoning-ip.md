@@ -11,7 +11,7 @@ And yet, the technology never reaches the market.
 
 This is the **Status Quo** of deep tech commercialization. When institutions recognize that a specialized physical instrument is incompatible with the high-friction, venture-backed spin-off model, they frequently default to a passive strategy. The innovation becomes a stranded asset, trapped between a theoretical legal framework and a decaying physical prototype. 
 
-### The "Patent & Pray" Fallacy
+## The "Patent & Pray" Fallacy
 
 The most common manifestation of this status quo is the "Patent & Pray" strategy. 
 
@@ -23,7 +23,7 @@ Major industrial players are not in the business of basic hardware R&D. They wan
 
 Because the university is not equipped to bridge this engineering gap, the major distributors walk away. The patent sits in a filing cabinet, generating maintenance fees rather than royalties.
 
-### The Evaporation of Tacit Knowledge
+## The Evaporation of Tacit Knowledge
 
 While the TTO waits for a licensing deal that will never materialize, a second, more fatal countdown is occurring in the lab.
 
@@ -33,7 +33,7 @@ Eventually, that researcher graduates. Because the ecosystem lacks structured co
 
 The moment they walk out the door, the tacit knowledge evaporates. The prototype breaks down during the next experiment, and because no one else knows how to fix the bespoke wiring, the instrument is pushed to the back of the bench. The patented IP is effectively dead because the human capital required to execute it is gone.
 
-### Moving from Passive to Active Valorisation
+## Moving from Passive to Active Valorisation
 
 A patent is a legal firewall, not a commercialization strategy. We must stop treating the filing of IP as the finish line of the valorisation process.
 
@@ -43,7 +43,9 @@ By licensing these stranded assets to centralized productization studios, instit
 
 More importantly, it provides a structured career pathway to hire the graduating researcher, preserving the tacit knowledge and actively transforming a dormant patent into a globally deployable scientific instrument.
 
-### Related Reading
+See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
+
+## Related Reading
 * [Open Source Hardware in Academia: A Stepping Stone to Commercialization or a Dead End?]({filename}open-source-hardware-academia.md)
 * [Navigating Background IP: How TTOs Can Untangle the Patents Behind Bench Prototypes]({filename}navigating-background-ip.md)
 * [Identifying the Tech Trap in University Spin-offs]({filename}/identifying-tech-trap-university-spin-offs.md)

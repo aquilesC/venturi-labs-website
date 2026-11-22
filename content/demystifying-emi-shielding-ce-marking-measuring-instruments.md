@@ -1,4 +1,5 @@
 Title: Demystifying EMI Shielding in CE Marking for Measuring Instruments
+SEO_Title: EMI Shielding & EMC Compliance for Measuring Instruments
 Category: Engineering
 Tags: EMI Shielding, Electrical Engineering, Enclosures, CE Marking
 CTA_Target: Engineering
@@ -41,6 +42,8 @@ Inside the instrument, sensitive analog acquisition boards should be physically 
 ## Eliminating EMI Guesswork with the Science Breadboard
 
 Engineering custom Faraday cages, calculating gasket compression tolerances, and debugging common-mode bulkhead emissions from scratch is a major driver when [budgeting the hidden costs of hardware compliance]({filename}/budgeting-hidden-costs-ce-marking-measuring-instruments.md). By adopting [the Science Breadboard architecture]({filename}/breadboard.md), your engineering team starts with a pre-validated, RF-tight extrusion chassis featuring continuous EMI gasketing, isolated analog/digital compartments, and a filtered universal DAQ backplane. You solve **CE marking for measuring instruments** at the structural level before writing a single line of firmware or populating your sensor board.
+
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 

@@ -1,4 +1,5 @@
 Title: The "Science Breadboard" Approach: Eradicating the Platform Tax
+SEO_Title: The Science Breadboard Architecture for Lab Hardware
 Category: Engineering
 Tags: Hardware Architecture, DAQ Systems, Engineering Frameworks, Prototyping
 CTA_Target: Engineering
@@ -10,9 +11,9 @@ The custom optical metrology setup or nanoparticle deposition tool sitting on th
 
 When it comes time to industrialize that prototype, most engineering teams make a fatal mistake: they try to commercialize the entire mess as a single, monolithic system. 
 
-If you are manufacturing low-volume, deep tech hardware, reinventing the power distribution and structural chassis for every new product will destroy your R&D budget. To scale profitably, hardware engineers must adopt the **science breadboard architecture**.
+If you are manufacturing low-volume, deep tech hardware, reinventing the power distribution and structural chassis for every new product will destroy your R&D budget. To scale profitably, hardware engineers must adopt the Science Breadboard architecture.
 
-### The 80/20 Rule of Scientific Hardware
+## The 80/20 Rule of Scientific Hardware
 
 The core philosophy behind the science breadboard is strict decoupling. Every scientific instrument can be divided into two distinct categories:
 
@@ -23,7 +24,7 @@ The science breadboard architecture forces engineers to isolate the Novel 20% on
 
 Everything else is pushed into a standardized, reusable base chassis.
 
-### Standardizing Lab Instrument Infrastructure
+## Standardizing Lab Instrument Infrastructure
 
 By rigidly separating the payload from the platform, you fundamentally change the economics of hardware development. **Standardizing lab instrument infrastructure** means you build the base chassis once and reuse it across multiple, completely different scientific products.
 
@@ -32,7 +33,7 @@ A standardized base infrastructure provides:
 * **Unified Thermal Management:** Instead of calculating airflow for every new bespoke box, the base chassis has established thermal corridors. The payload simply taps into existing active cooling loops.
 * **Vetted Supply Chains:** The machined parts, power backplanes, and sheet metal of the base chassis are ordered repeatedly. This compounds volume discounts and lead-time reliability with specialized machine shops, even when the scientific payloads vary wildly.
 
-### Scaling Custom DAQ Systems
+## Scaling Custom DAQ Systems
 
 The most chaotic element of an academic prototype is usually how it handles data. Sensors are often wired point-to-point into a rigid LabVIEW interface. If a sensor breaks or a component goes end-of-life, the entire system must be re-wired and re-coded.
 
@@ -44,7 +45,7 @@ On the software side, this hardware modularity is mirrored by a robust Hardware 
 
 If an engineer needs to upgrade a sensor on the payload, they physically swap the component on the breadboard and write a single new driver for the HAL. The core UI, data logging, and telemetry architecture remain completely untouched.
 
-### The Acceleration Yield
+## The Acceleration Yield
 
 Adopting a science breadboard architecture is an upfront investment in systems engineering. Building the first universal chassis takes time. But the compounding yield is massive. 
 
@@ -52,7 +53,9 @@ When a new academic prototype enters the commercialization pipeline, the enginee
 
 Physical R&D timelines drop from nine months to four months. Support debt is eradicated because field technicians are servicing a unified platform. By standardizing the infrastructure, engineers are finally free to focus entirely on what actually matters: the science.
 
-### Related Reading
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
 * [Why Every Academic Hardware Project Needs a Systems Engineer from Day One]({filename}systems-engineer-day-one.md)
 * [From 3D Printing to CNC: Scaling Physical Components for Low-Volume Production]({filename}3d-printing-to-cnc.md)
 * [Sustainable Deep Tech: Designing Niche Lab Instruments for the Circular Economy]({filename}sustainable-deep-tech-circular-economy.md)

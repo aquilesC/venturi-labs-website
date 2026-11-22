@@ -8,7 +8,7 @@ Summary: Not every university patent belongs in a VC-backed startup or a shelf-w
 
 Technology Transfer Offices (TTOs) sit on a goldmine of validated experimental hardware. Every year, physics, photonics, and life-science departments build ingenious measurement apparatus that other laboratories worldwide urgently want to replicate. Yet TTO portfolios traditionally force every disclosure through a binary filter: either license the patent directly to a multinational corporation, or convince a graduating PhD student to incorporate a venture-backed spin-off.
 
-When the invention is a **niche scientific instrument** with an annual global demand of 20 to 50 systems, both traditional paths fail. Multinational incumbents like Thermo Fisher or Bruker refuse to license raw TRL 3 academic prototypes that lack CE-marking and industrial software, while [venture capital misunderstands the niche scientific instrument market]({filename}/why-vc-misunderstands-niche-scientific-instrument-market.md) because a €4M/year product line cannot deliver a billion-dollar exit. To bridge this valorisation gap, forward-thinking TTOs are turning to a third mechanism: the **Asset Carve-Out**.
+When the invention is a niche scientific instrument with an annual global demand of 20 to 50 systems, both traditional paths fail. Multinational incumbents like Thermo Fisher or Bruker refuse to license raw TRL 3 academic prototypes that lack CE-marking and industrial software, while [venture capital misunderstands the niche scientific instrument market]({filename}/why-vc-misunderstands-niche-scientific-instrument-market.md) because a €4M/year product line cannot deliver a billion-dollar exit. To bridge this valorisation gap, forward-thinking TTOs are turning to a third mechanism: the **Asset Carve-Out**.
 
 ## Spin-Off vs. Licensing vs. Asset Carve-Out for a Niche Scientific Instrument
 
@@ -41,6 +41,8 @@ Which disclosures in your current tech-transfer pipeline are ideal candidates fo
 3. **PI Reluctance to Leave Academia:** The inventing professor has no desire to become a full-time startup CEO, meaning a traditional spin-off would otherwise stall in the [startup trap]({filename}/startup_trap.md).
 
 By deploying the asset carve-out model for a niche scientific instrument, TTOs turn dormant engineering blueprints into global scientific impact and immediate, recurring licensing income.
+
+Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
 * [Asset Carve-Out vs. Spin-Off: A Smarter Path for Niche University IP]({filename}/asset-carveout-vs-spinoff.md)

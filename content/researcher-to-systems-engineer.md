@@ -1,4 +1,5 @@
 Title: From Researcher to Systems Engineer: The 90-Day Transition Plan for Academic Founders
+SEO_Title: Researcher to Systems Engineer: 90-Day Hardware Transition
 Category: Researchers
 Tags: Talent, Engineering, Systems Engineering, Career
 CTA_Target: PI
@@ -18,6 +19,8 @@ The final 30 days focus on aligning the engineering effort with commercial reali
 
 The transition to a systems engineering mindset is not about abandoning academic rigor, but rather channeling it into a structured framework designed for real-world impact. By embracing this 90-day plan, academic founders can cultivate the discipline, strategic foresight, and operational excellence required to transform their groundbreaking research into scalable, commercially successful deep tech solutions. This evolution is essential for navigating the complexities of hardware development and ultimately delivering on the promise of their innovation.
 
-### Related Reading
+Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
+
+## Related Reading
 * [Creating the Technical File for CE Marking for Measuring Instruments]({filename}/creating-technical-file-ce-marking-measuring-instruments.md)
 * [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)

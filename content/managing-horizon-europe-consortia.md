@@ -1,4 +1,5 @@
 Title: Managing Horizon Europe Consortia: Aligning Academic Research with Industrial Productization
+SEO_Title: Managing Horizon Europe Consortia for Hardware Products
 Category: Researchers
 Tags: Horizon Europe, Consortia, Grants, Deep Tech
 CTA_Target: PI
@@ -15,7 +16,9 @@ Bridging the academic-industrial divide also necessitates a focus on Technology 
 
 In conclusion, managing a Horizon Europe consortium is a sophisticated exercise in strategic alignment and cross-sector collaboration. By acknowledging the differing priorities of academic and industrial partners, establishing robust governance structures, and focusing on the seamless transition across Technology Readiness Levels, consortia can successfully navigate the complexities of European funding. This disciplined approach ensures that groundbreaking research is effectively translated into scalable, commercially viable deep tech products, ultimately fulfilling the core objectives of the Horizon Europe programme.
 
-### Related Reading
+Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
+
+## Related Reading
 * [Demystifying the Execution Plan: Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md)
 * [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
 * [Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md)

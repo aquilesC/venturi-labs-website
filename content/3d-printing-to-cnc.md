@@ -1,4 +1,5 @@
 Title: From 3D Printing to CNC: Scaling Physical Components for Low-Volume Production
+SEO_Title: 3D Printing to CNC: Low-Volume Hardware Production Guide
 Category: Engineering
 Tags: 3D Printing, CNC, Hardware Scaling, Supply Chain
 CTA_Target: Engineering
@@ -19,6 +20,8 @@ Successfully navigating this transition also requires a strategic approach to th
 
 In conclusion, scaling physical components for low-volume production is more than just a change in manufacturing technique; it is a holistic evolution of the engineering process. It requires a disciplined application of DFM, a deep understanding of material science, and a proactive approach to supply chain management. Just as one might carefully plan a [breadboard transition]({filename}breadboard.md) strategy for electronics, the mechanical transition from additive to subtractive manufacturing requires meticulous planning and execution to ensure the success of advanced hardware deployments.
 
-### Related Reading
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
 * [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [Custom Instrument Prototyping for Big Science: Bridging Academia and Fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)

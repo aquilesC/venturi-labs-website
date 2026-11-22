@@ -1,4 +1,5 @@
 Title: Why Every Academic Hardware Project Needs a Systems Engineer from Day One
+SEO_Title: Why Academic Hardware Needs a Systems Engineer on Day One
 Category: Engineering
 Tags: Systems Engineering, Hardware, Academia, Productization
 CTA_Target: Engineering
@@ -27,7 +28,9 @@ By considering the entire product lifecycle from the outset, the systems enginee
 Conclusion
 The transition from an academic prototype to a commercial product is fraught with engineering challenges. By integrating a systems engineer into the team from day one, academic hardware projects can navigate these challenges effectively, ensuring that their scientific breakthroughs are translated into robust, scalable instruments that deliver real-world impact.
 
-### Related Reading
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
 * [From Researcher to Systems Engineer: The 90-Day Transition Plan for Academic Founders]({filename}researcher-to-systems-engineer.md)
 * [CE Marking for Measuring Instruments: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
 * [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)

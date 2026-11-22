@@ -39,6 +39,8 @@ At Venturi Labs, our [1-Year Productization Sprint]({filename}/1-year-sprint.md)
 
 Guided by a dedicated systems engineer, the postdoc spends twelve months integrating their sensor into our pre-certified electronics, modular enclosure, and production-grade software framework. Instead of getting stranded in horizontal lab tweaks, the technology vaults vertically from TRL 4 to a customer-ready TRL 7 beta unit in a single year.
 
+Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
+
 ## Related Reading
 
 * [Surviving the TRL 5 Chasm in Hardware Commercialization]({filename}/surviving-trl5-chasm.md)

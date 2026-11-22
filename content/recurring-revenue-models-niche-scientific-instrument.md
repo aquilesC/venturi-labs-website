@@ -1,4 +1,5 @@
 Title: Recurring Revenue Models for Niche Scientific Instrument Providers
+SEO_Title: Recurring Revenue Models for Niche Instrument Providers
 Category: Insights
 Tags: SaaS, Servitization, Maintenance Contracts, Niche Scientific Instrument
 CTA_Target: PI, TTO
@@ -8,7 +9,7 @@ Summary: Selling 25 hardware units a year creates lumpy cash flow unless you cap
 
 When you sell a specialized research apparatus into a finite global community of 150 to 300 laboratories, relying exclusively on one-off Capital Expenditure (CapEx) equipment sales creates a structural trap. Grant funding cycles are lumpy, university procurement freezes happen without warning, and every unit you ship actually shrinks your remaining unpenetrated market.
 
-However, a **niche scientific instrument** typically remains in active laboratory service for seven to twelve years. If you sell a system for €140,000 and never collect another euro from that laboratory, you are leaving more than half of the instrument's lifetime economic value on the table—while still bearing the hidden cost of answering user support emails when a new PhD student takes over the setup three years later. Building [recurring revenue in scientific hardware]({filename}/recurring-revenue-hardware.md) is the definitive way to smooth out lumpy CapEx cycles, fund [the long-term maintenance phase]({filename}/funding-maintenance-phase.md), and maximize the enterprise value of your product line.
+However, a niche scientific instrument typically remains in active laboratory service for seven to twelve years. If you sell a system for €140,000 and never collect another euro from that laboratory, you are leaving more than half of the instrument's lifetime economic value on the table—while still bearing the hidden cost of answering user support emails when a new PhD student takes over the setup three years later. Building [recurring revenue in scientific hardware]({filename}/recurring-revenue-hardware.md) is the definitive way to smooth out lumpy CapEx cycles, fund [the long-term maintenance phase]({filename}/funding-maintenance-phase.md), and maximize the enterprise value of your product line.
 
 ## Why Pure Software Subscriptions Backfire—and What Works Instead
 
@@ -40,6 +41,8 @@ As a research group's experimental focus evolves, they often want to extend thei
 ## The Compounding Math of Installed-Base Monetization
 
 Consider [the unit economics of commercializing a niche scientific instrument]({filename}/economics-commercializing-niche-scientific-instrument.md) over five years at a modest pace of 25 new systems sold per year (€140,000 ASP). By Year 5, your annual hardware sales are €3.5M—but your cumulative installed base of 125 active laboratories generating €22,000/year in consumables, calibration contracts, and modular upgrades adds another **€2.75M in high-margin recurring revenue**. That predictable, non-cyclical cash flow is exactly what turns a niche instrument line into a coveted acquisition target for global analytical conglomerates.
+
+See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)

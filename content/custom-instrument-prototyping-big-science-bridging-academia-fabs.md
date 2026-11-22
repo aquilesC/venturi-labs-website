@@ -1,4 +1,5 @@
 Title: Custom Instrument Prototyping for Big Science: Bridging Academia and Fabs
+SEO_Title: Big Science Instrument Prototyping: Bridging Labs and Fabs
 Category: Insights
 Tags: Semiconductors, Fabs, Technology Transfer, Big Science
 CTA_Target: PI, TTO
@@ -10,7 +11,7 @@ For Principal Investigators and Technology Transfer Offices (TTOs) commercializi
 
 Academic labs optimize for peak sensitivity and experimental flexibility; Tier-1 semiconductor fabs optimize for 99.5% uptime, automated cassette-to-cassette wafer handling, and zero cleanroom contamination. Attempting to pitch a TRL 4 laboratory apparatus directly to a fab process integration manager will result in immediate disqualification.
 
-Fortunately, there is a strategic bridge across this valley of death: **custom instrument prototyping for big science**. National metrology institutes (such as PTB, NIST, or VSL), synchrotron radiation sources, and flagship industrial R&D pilot lines (like IMEC, CEA-Leti, or Fraunhofer institutes) occupy a unique middle ground. They demand physics performance that exceeds commercial catalog tools, yet they enforce operational, safety, and automation rigor that closely mirrors an industrial fab.
+Fortunately, there is a strategic bridge across this valley of death: custom instrument prototyping for big science. National metrology institutes (such as PTB, NIST, or VSL), synchrotron radiation sources, and flagship industrial R&D pilot lines (like IMEC, CEA-Leti, or Fraunhofer institutes) occupy a unique middle ground. They demand physics performance that exceeds commercial catalog tools, yet they enforce operational, safety, and automation rigor that closely mirrors an industrial fab.
 
 ## Why Big Science Facilities Are the Ideal Industrial Proving Ground
 
@@ -27,7 +28,7 @@ Executing [best practices in Big Science instrument prototyping]({filename}/best
 
 The strategic danger of Big Science contracts is the "contract engineering trap"—treating each facility delivery as a bespoke, one-off consulting project. If your engineering team designs a completely custom PCB layout, chassis geometry, and software stack for a beamline in Grenoble, and then starts from a blank sheet of paper for a metrology institute in Delft, you have built a low-margin machine shop, not a scalable product company.
 
-To turn **custom instrument prototyping for big science** into a launchpad for industrial fabs, the underlying architecture must be standardized from the very first build. By anchoring the instrument on a reusable [Science Breadboard power and DAQ platform]({filename}/breadboard.md) and abstracting every sensor and actuator behind a [Python Hardware Abstraction Layer (HAL)]({filename}/hardware-abstraction-layer.md), roughly 75% of the engineering work becomes reusable core IP.
+To turn custom instrument prototyping for big science into a launchpad for industrial fabs, the underlying architecture must be standardized from the very first build. By anchoring the instrument on a reusable [Science Breadboard power and DAQ platform]({filename}/breadboard.md) and abstracting every sensor and actuator behind a [Python Hardware Abstraction Layer (HAL)]({filename}/hardware-abstraction-layer.md), roughly 75% of the engineering work becomes reusable core IP.
 
 For the Big Science facility, the HAL exposes an EPICS or TANGO interface; when the same core instrument is later demonstrated to a semiconductor fab, the engineering team simply writes a SECS/GEM or OPC-UA adapter layer on top of the exact same HAL without touching a single line of measurement or motion-control code.
 
@@ -36,6 +37,8 @@ For the Big Science facility, the HAL exposes an EPICS or TANGO interface; when 
 When you eventually approach a semiconductor or advanced manufacturing customer, having a deployed, operational unit inside a Tier-1 Big Science institute fundamentally transforms the sales conversation. Instead of showing academic journal plots generated on an open optical table, you present verifiable uptime logs, third-party safety sign-offs, and metrology data cross-calibrated against national primary standards.
 
 By leveraging custom instrument prototyping for big science as a structured [one-year productization sprint]({filename}/1-year-sprint.md), deep tech ventures bridge the credibility gap between academic physics and industrial manufacturing—turning the world's most demanding research facilities into paid beta sites for commercial dominance.
+
+See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
 * [Best Practices for Custom Instrument Prototyping for Big Science Facilities]({filename}/best-practices-custom-instrument-prototyping-big-science.md)

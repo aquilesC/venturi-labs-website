@@ -1,4 +1,5 @@
 Title: Crossing the Divide: Selling Deep Tech to Industrial Fabs vs. Academic Labs
+SEO_Title: Selling Deep Tech Hardware: Industrial Fabs vs. Labs
 Category: Insights
 Tags: Sales, Fabs, Deep Tech, Commercialization
 CTA_Target: PI, TTO
@@ -9,7 +10,7 @@ A common trajectory for deep tech startups is to originate in an academic settin
 
 Understanding these differences is critical for [navigating TRL]({filename}navigating_trl.md) (Technology Readiness Levels) and adapting your commercialization strategy to fit the target environment.
 
-### The Academic Lab: Discovery and Flexibility
+## The Academic Lab: Discovery and Flexibility
 
 In the academic lab, the primary metric of success is novel discovery, which leads to publications and grants. 
 
@@ -19,7 +20,7 @@ In the academic lab, the primary metric of success is novel discovery, which lea
 
 **Product Requirements:** Flexibility is key. The instrument will likely be used by multiple post-docs for a variety of different, perhaps unanticipated, experiments. Open software architectures, modifiable hardware parameters, and the ability to tinker are often seen as positives.
 
-### The Industrial Fab: Yield, Uptime, and Standardization
+## The Industrial Fab: Yield, Uptime, and Standardization
 
 In contrast, the industrial fab is a machine designed for predictable, high-volume output. The primary metrics are yield (the percentage of usable products) and uptime (the percentage of time the line is running).
 
@@ -29,7 +30,7 @@ In contrast, the industrial fab is a machine designed for predictable, high-volu
 
 **Product Requirements:** Fabs despise flexibility. They want "push-button" operation. The instrument must be operable by a technician on the third shift, not a PhD. Reliability (Mean Time Between Failures) and serviceability (Mean Time to Repair) are paramount. The tool must conform to strict industry standards (e.g., SEMI standards in semiconductors) regarding cleanroom compatibility, data security, and automation interfaces.
 
-### Bridging the Gap: The Transition Strategy
+## Bridging the Gap: The Transition Strategy
 
 Startups often fail when they try to sell an "academic" tool to a fab. A prototype held together with duct tape and custom Python scripts might win a Nobel Prize, but it will be laughed out of an Intel cleanroom.
 
@@ -42,7 +43,9 @@ To successfully cross the divide, companies must aggressively harden their techn
 
 Selling to labs builds your initial technology validation; selling to fabs builds a massive, scalable business. However, they are two entirely distinct markets requiring completely different product iterations and go-to-market motions.
 
-### Related Reading
+See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
+
+## Related Reading
 * [Direct Sales Strategies for Your First Niche Scientific Instrument]({filename}/direct-sales-strategies-niche-scientific-instrument.md)
 * [Avoiding the Tech Trap: A Customer Discovery Guide for Hardware Founders]({filename}/avoiding-tech-trap-customer-discovery-guide-hardware.md)
 * [Custom Instrument Prototyping for Big Science: Bridging Academia and Fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)

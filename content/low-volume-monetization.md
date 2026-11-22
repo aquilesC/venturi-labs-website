@@ -1,4 +1,5 @@
 Title: The Hidden Value in the Deep Tech Missing Middle: Monetizing Low-Volume Hardware
+SEO_Title: Monetizing Low-Volume Hardware in the Missing Middle
 Category: TTOs
 Tags: Commercialization, IP Strategy, Hardware Spin-offs, Valorisation
 CTA_Target: TTO
@@ -8,11 +9,11 @@ Every Tech Transfer Office (TTO) has a filing cabinet—either physical or digit
 
 These are the custom nanoparticle deposition systems, the bespoke optical metrology tools, and the advanced microfluidic platforms developed by your top Principal Investigators. The science is undeniably transformative. Other research institutes and industrial Key Opinion Leaders (KOLs) are actively asking to buy them. 
 
-Yet, when the TTO attempts to commercialize these inventions, the efforts frequently stall. The technology is too niche to attract venture capital, but too complex to simply license to a legacy distributor who expects a finished product. This massive gap in the commercialization pipeline is the **deep tech missing middle**. 
+Yet, when the TTO attempts to commercialize these inventions, the efforts frequently stall. The technology is too niche to attract venture capital, but too complex to simply license to a legacy distributor who expects a finished product. This massive gap in the commercialization pipeline is the deep tech missing middle. 
 
 To fulfill institutional valorisation mandates and maximize the societal impact of public research, TTOs must adopt a new framework for rescuing these stranded assets and **monetizing long tail IP**.
 
-### The Paradox of the Niche Instrument
+## The Paradox of the Niche Instrument
 
 The core problem lies in a fundamental mismatch between the market size of scientific hardware and the financial mechanics of the modern university spin-off. 
 
@@ -22,7 +23,7 @@ When a TTO assesses a new piece of IP, the default commercialization vehicle is 
 
 Because these niche tools cannot secure the €2M+ seed rounds required to engineer a commercial-grade product from scratch, they are abandoned. The TTO is left holding patents for a bench prototype that will eventually be disassembled when the lead researcher graduates.
 
-### Monetizing Long Tail IP 
+## Monetizing Long Tail IP 
 
 In software and e-commerce, the "long tail" refers to the strategy of selling a large number of unique items with relatively small quantities sold of each. TTOs possess a massive long tail of deep tech hardware IP. 
 
@@ -30,7 +31,7 @@ Individually, none of these niche tools justify the overhead of a standalone spi
 
 However, collectively, this long tail represents a highly lucrative portfolio of deep tech assets. The secret to unlocking this value is aggregation. 
 
-### Centralized Productization: Bridging the Missing Middle
+## Centralized Productization: Bridging the Missing Middle
 
 If you cannot fund ten different spin-offs to commercialize ten different low-volume instruments, the solution is to utilize a single, centralized productization engine to commercialize all of them.
 
@@ -42,7 +43,7 @@ When a productization engine licenses an invention from your portfolio, it does 
 
 Because the "Platform Tax" is shared across multiple product lines, the studio can achieve operational profitability on incredibly low unit volumes. 
 
-### A Better Valorisation Metric
+## A Better Valorisation Metric
 
 For TTOs, this centralized model transforms the commercialization landscape. You no longer have to reject highly viable technology simply because the TAM doesn't excite a venture capitalist. 
 
@@ -50,5 +51,7 @@ By leveraging a productization partner, you can systematically monetize the long
 
 The deep tech missing middle is not a graveyard for niche IP; with the right execution engine, it is your most untapped commercial asset.
 
-### Related Reading
+Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
+
+## Related Reading
 * [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)

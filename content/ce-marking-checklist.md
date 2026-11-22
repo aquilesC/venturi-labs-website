@@ -13,7 +13,7 @@ For most PIs and postdocs, this is where the commercialization dream collides wi
 
 But here is the critical insight that most academic teams miss: **80% of CE-marking compliance is an architectural problem, not a scientific one.** If you design your hardware around modular, pre-tested infrastructure, the regulatory burden shrinks dramatically.
 
-### Understanding the CE-Marking Landscape
+## Understanding the CE-Marking Landscape
 
 CE marking is not a single test. It is a declaration by the manufacturer that the product conforms to all applicable European Union directives. For scientific instrumentation, the primary directives you will encounter are:
 
@@ -24,7 +24,7 @@ CE marking is not a single test. It is a declaration by the manufacturer that th
 
 Each directive maps to a set of harmonized standards (EN standards) that define the specific tests your equipment must pass. Achieving compliance means producing a Technical Construction File (TCF) documenting your design decisions, risk assessments, and test results.
 
-### The EMI Shielding Problem
+## The EMI Shielding Problem
 
 For bench prototypes, **EMI shielding for scientific instruments** is almost always the most expensive and time-consuming compliance gap. Academic setups typically feature open-frame construction, unshielded cables draped across optical tables, and power supplies that radiate freely.
 
@@ -32,7 +32,7 @@ When you submit this to a test house for radiated emissions testing (EN 61326-1 
 
 The architectural solution is to start with a shielded enclosure system. A standardized extrusion-based chassis with continuous EMI gaskets on all seams, filtered power entry modules, and properly grounded cable pass-throughs eliminates the majority of radiated emissions issues before your specific scientific payload is even installed. This is a core principle of [the science breadboard architecture]({filename}/breadboard.md)—separating the standardized infrastructure from the novel science.
 
-### The Modular Compliance Checklist
+## The Modular Compliance Checklist
 
 Here is a practical checklist for academic teams approaching CE marking. Each item maps to the principle that standardized infrastructure pre-solves the bulk of compliance:
 
@@ -69,7 +69,7 @@ On the software side, the instrument's control stack must also be architected fo
 * [ ] Test reports from an accredited laboratory for all applicable harmonized standards
 * [ ] A Declaration of Conformity (DoC) signed by the legal manufacturer
 
-### The Pre-Tested Enclosure Advantage
+## The Pre-Tested Enclosure Advantage
 
 The strategic insight for any academic team is this: every item in the checklist above that relates to the enclosure, power routing, and shielding can be solved once and reused across every instrument you build.
 
@@ -79,7 +79,9 @@ Your CE-marking effort shrinks to testing only the unique scientific payload: th
 
 Stop treating CE marking as an afterthought that consumes the last of your grant budget. Design for compliance from the start, and let standardized infrastructure carry the regulatory weight. For a tactical guide on allocating grant funding to cover these compliance costs, see [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md). And for a deeper look at how standardized infrastructure feeds into [low-volume manufacturing]({filename}/low-volume-manufacturing.md) economics, see our dedicated breakdown.
 
-### Related Reading
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
 * [The Ultimate Guide to CE Marking for Measuring Instruments]({filename}/ultimate-guide-ce-marking-measuring-instruments.md)
 * [Demystifying EMI Shielding in CE Marking for Measuring Instruments]({filename}/demystifying-emi-shielding-ce-marking-measuring-instruments.md)
 * [Creating the Technical File for CE Marking for Measuring Instruments]({filename}/creating-technical-file-ce-marking-measuring-instruments.md)

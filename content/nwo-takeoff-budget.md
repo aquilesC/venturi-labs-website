@@ -12,15 +12,15 @@ For physical scientific instrumentation, €60k is a dangerously thin margin. If
 
 Here is how to strategically allocate an **NWO Take-off Phase 1 budget** to maximize the commercial viability of deep tech hardware.
 
-### The Budget Trap: Redundant R&D
+## The Budget Trap: Redundant R&D
 
-The most common mistake PIs make with **deep tech prototyping grants** is treating them as extensions of their research budgets. The science is already proven—that is why you received the grant. The Take-off budget must be ruthlessly directed toward commercial de-risking, not further scientific exploration.
+The most common mistake PIs make with deep tech prototyping grants is treating them as extensions of their research budgets. The science is already proven—that is why you received the grant. The Take-off budget must be ruthlessly directed toward commercial de-risking, not further scientific exploration.
 
 Yet, the instinctive first move for most academic teams is to hire a generalist postdoc or research engineer and task them with rebuilding the bench prototype into something that looks more "commercial." This postdoc spends three months redesigning the enclosure, two months attempting a [LabVIEW-to-Python migration]({filename}/labview-to-python.md), and the remaining budget on a handful of machined parts. The result is a slightly better-looking prototype that is still fundamentally unscalable.
 
 The budget has been spent on redundant R&D—engineering that has already been solved by established productization frameworks.
 
-### A Strategic Budget Allocation
+## A Strategic Budget Allocation
 
 To extract maximum value from a €40k–€60k budget, PIs should treat Take-off Phase 1 as an investment in architectural leverage, not bespoke engineering. Here is a tactical breakdown:
 
@@ -58,7 +58,7 @@ Engage early with your university's TTO and, if necessary, an external IP adviso
 
 Getting the IP framework right during Phase 1 prevents costly renegotiations when Phase 2 capital arrives.
 
-### Writing the Budget Justification
+## Writing the Budget Justification
 
 NWO reviewers are looking for evidence that you understand the gap between academic research and commercial deployment. Your budget justification must explicitly acknowledge the "Platform Tax" and demonstrate a strategy to avoid it.
 
@@ -68,7 +68,9 @@ Include a concrete [commercialization letter of support]({filename}/letters_supp
 
 Stop treating Take-off grants as research extensions. Budget for execution, and give your hardware a real path to the market. For a broader perspective on hardware grant strategy, see our guide to [budgeting for hardware valorisation]({filename}/budgeting.md) and our curated overview of [non-dilutive deep tech grants in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md).
 
-### Related Reading
+Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
+
+## Related Reading
 * [Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
 * [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
 * [Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process]({filename}/outsourcing-deep-tech-grants.md)

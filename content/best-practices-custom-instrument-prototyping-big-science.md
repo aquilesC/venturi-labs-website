@@ -1,4 +1,5 @@
 Title: Best Practices for Custom Instrument Prototyping for Big Science Facilities
+SEO_Title: Big Science Instrument Prototyping: Best Practices Guide
 Category: Engineering
 Tags: Big Science, Metrology, Engineering Standards, Prototyping
 CTA_Target: Engineering, PI
@@ -8,7 +9,7 @@ Summary: Deploying experimental hardware into synchrotrons, particle accelerator
 
 Delivering a specialized measurement apparatus to a university laboratory is forgiving; delivering one to a synchrotron beamline, a high-field magnet facility, or a fusion research reactor is an unforgiving exercise in systems engineering. In an academic basement, if an optical mount drifts or a USB serial port drops its connection, a graduate student walks into the room and resets the controller. At a Big Science facility—where beamtime is allocated months in advance and costs thousands of euros per hour—a single unrecoverable hardware fault ruins an entire experimental campaign.
 
-Successfully executing **custom instrument prototyping for big science** requires abandoning the fragile habits of laboratory tinkering on day one. Whether you are building an ultra-high-vacuum (UHV) diffractometer, a cryogenic beam diagnostic module, or a multi-channel plasma interferometer, the instrument must be engineered as an industrial-grade subsystem from its very first architectural sketch.
+Successfully executing custom instrument prototyping for big science requires abandoning the fragile habits of laboratory tinkering on day one. Whether you are building an ultra-high-vacuum (UHV) diffractometer, a cryogenic beam diagnostic module, or a multi-channel plasma interferometer, the instrument must be engineered as an industrial-grade subsystem from its very first architectural sketch.
 
 ## Decoupling the Physics Payload from the Control Infrastructure
 
@@ -41,6 +42,8 @@ During custom instrument prototyping for big science, compliance cannot be defer
 3. **Blind-Mate Modularity (MTTR Optimization):** When an experimental hall is locked down for radiation safety or ultra-clean operation, maintenance windows are measured in minutes. Grouping consumables and high-stress electronics into kinematic, drop-in Line Replaceable Units (LRUs) allows beamline technicians to swap a faulted module in under fifteen minutes.
 
 By treating custom instrument prototyping for big science as a disciplined systems engineering mission rather than an academic project, research groups deliver instruments that commission on schedule and survive extreme operating regimes.
+
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 * [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)

@@ -1,4 +1,5 @@
 Title: How to Price a Niche Scientific Instrument for Low-Volume Markets
+SEO_Title: How to Price a Niche Scientific Instrument (Low Volume)
 Category: Insights
 Tags: Pricing Strategy, B2B Sales, Margins, Niche Scientific Instrument
 CTA_Target: PI, TTO
@@ -8,7 +9,7 @@ Summary: Underpricing Serial #001 is the fastest way to kill a deep tech hardwar
 
 Ask a Principal Investigator or post-doc founder how they arrived at the price for their first commercial prototype, and the answer is almost always the same: they added up the DigiKey, Thorlabs, and CNC machining invoices, multiplied by two, and rounded down to look "friendly" to fellow academics. 
 
-While well-intentioned, cost-plus pricing is lethal when applied to a **niche scientific instrument**. When your total global market consists of 30 to 50 specialized research groups or semiconductor R&D labs per year, a 2x markup on your raw Bill of Materials (BOM) guarantees that every system you ship actually loses money once you factor in software maintenance, EN 61010-1 compliance, installation, and user training. Understanding [the economics of commercializing a niche scientific instrument]({filename}/economics-commercializing-niche-scientific-instrument.md) starts with treating pricing as a strategic engineering and procurement discipline rather than an exercise in BOM arithmetic.
+While well-intentioned, cost-plus pricing is lethal when applied to a niche scientific instrument. When your total global market consists of 30 to 50 specialized research groups or semiconductor R&D labs per year, a 2x markup on your raw Bill of Materials (BOM) guarantees that every system you ship actually loses money once you factor in software maintenance, EN 61010-1 compliance, installation, and user training. Understanding [the economics of commercializing a niche scientific instrument]({filename}/economics-commercializing-niche-scientific-instrument.md) starts with treating pricing as a strategic engineering and procurement discipline rather than an exercise in BOM arithmetic.
 
 ## Why Cost-Plus Fails a Niche Scientific Instrument
 
@@ -37,6 +38,8 @@ Instead, structure every quote into three distinct, unbundled layers:
 * **Annual Software, Calibration, and Telemetry Subscriptions:** By separating advanced Python automation scripts, API access, and [recurring revenue hardware]({filename}/recurring-revenue-hardware.md) service packages (12–15% of system price annually) from the base CapEx invoice, you allow PIs to split the purchase across separate CapEx (equipment) and OpEx (consumables/maintenance) grant buckets.
 
 Never apologize for the price of a niche scientific instrument that solves an otherwise intractable measurement bottleneck. When your hardware saves a research group two years of failed PhD studentships—or prevents a single scrapped wafer batch in an industrial fab—charging a price that sustains world-class engineering and long-term support is the greatest service you can provide to the scientific community.
+
+See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
 * [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)

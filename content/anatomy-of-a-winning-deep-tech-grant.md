@@ -1,4 +1,5 @@
 Title: The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars
+SEO_Title: Anatomy of a Winning Deep Tech Grant: 4 Core Pillars
 Category: Grants & Funding
 Tags: Deep Tech, Grant Writing, EIC Accelerator, Eurostars, Horizon Europe, Non-Dilutive Funding
 CTA_Target: PI, TTO
@@ -82,3 +83,5 @@ When you align your proposal around these four universal pillars—defending you
 * [Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process]({filename}/outsourcing-deep-tech-grants.md)
 * [Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [Grant Funding and the Tech Trap: Building for Reviewers vs. Customers]({filename}/grant-funding-tech-trap-building-for-reviewers-vs-customers.md)
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

@@ -1,4 +1,5 @@
 Title: Thermal Management for Deep Tech: Cooling Niche Optical and Electronic Payloads
+SEO_Title: Thermal Management for Optical & Electronic Lab Instruments
 Category: Engineering
 Tags: Thermal Management, Engineering, Deep Tech, Hardware Design
 CTA_Target: Engineering
@@ -19,7 +20,9 @@ Addressing these complex thermal challenges requires extensive use of Computatio
 
 In conclusion, thermal management for deep tech payloads is a highly specialized discipline requiring an intimate understanding of thermodynamics, material science, and system-level architecture. By integrating thermal considerations from the very inception of a project, and leveraging advanced materials and simulation tools, engineering teams can unlock the full performance potential of their innovations while ensuring long-term reliability and compliance.
 
-### Related Reading
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
 * [The Ultimate Guide to CE Marking for Measuring Instruments]({filename}/ultimate-guide-ce-marking-measuring-instruments.md)
 * [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [The Engineering Rigor Required in Custom Instrument Prototyping for Big Science]({filename}/engineering-rigor-custom-instrument-prototyping-big-science.md)

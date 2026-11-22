@@ -1,4 +1,5 @@
 Title: Demystifying the Execution Plan: Writing Work Packages That Survive Jury Scrutiny
+SEO_Title: Writing Deep Tech Grant Work Packages That Win Juries
 Category: Grants & Funding
 Tags: Work Packages, Gantt Charts, Risk Mitigation, EIC Accelerator, Horizon Europe, Project Management
 CTA_Target: PI, TTO, Engineering
@@ -68,3 +69,5 @@ When you submit an execution plan that features tightly scoped Work Packages, ve
 * [Why Every Academic Hardware Project Needs a Systems Engineer from Day One]({filename}/systems-engineer-day-one.md)
 * [CE Marking for Measuring Instruments: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
 * [Grant Consortiums and Custom Instrument Prototyping for Big Science]({filename}/grant-consortiums-custom-instrument-prototyping-big-science.md)
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

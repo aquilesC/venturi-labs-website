@@ -1,4 +1,5 @@
 Title: Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe
+SEO_Title: Non-Dilutive Deep Tech Grants in Europe: Complete Guide
 Category: Grants & Funding
 Tags: Venture Capital, Deep Tech, Grants, Hardware Commercialization, Non-Dilutive Funding
 CTA_Target: PI, Postdoc
@@ -115,3 +116,5 @@ Additionally, if you are considering hiring an agency to navigate this complex a
 * [De-Risking NWO & Horizon Europe Grants: A Strategic Approach for TTOs]({filename}/de-risking-NWO.md)
 * [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
 * [Scaling a Niche Scientific Instrument Without Diluting Founder Equity]({filename}/scaling-niche-scientific-instrument-without-equity-dilution.md)
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

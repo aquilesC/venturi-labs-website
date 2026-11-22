@@ -11,7 +11,7 @@ And then, nothing happens.
 
 Months turn into years. The prototype remains exactly where it was built, slowly becoming obsolete. This is the **Bench Trap**. It is the silent, default outcome for the vast majority of physical scientific breakthroughs, and it happens precisely because academic researchers are trying to protect themselves from the overwhelming friction of the traditional commercialization pipeline.
 
-### The Defense Mechanism
+## The Defense Mechanism
 
 To understand the Bench Trap, you must understand what PIs and postdocs are actively trying to avoid. 
 
@@ -21,7 +21,7 @@ Faced with the prospect of zero salary, endless fundraising stress, and the burd
 
 To avoid the friction of the spin-off, they decide the tool will simply live as a published paper.
 
-### The Illusion of "Open Source" Hardware
+## The Illusion of "Open Source" Hardware
 
 Often, labs attempt to rationalize the Bench Trap by leaning on the concept of open science. They publish the schematics, the CAD files, and the original LabVIEW scripts in a supplementary appendix, assuming that if another lab really wants the tool, they can just build it themselves.
 
@@ -29,7 +29,7 @@ In software, open-source scaling works brilliantly. In deep tech hardware, it is
 
 Other researchers do not want to spend six months ordering custom machined parts, untangling un-documented code, and troubleshooting bespoke power routing. They are biologists, chemists, or material scientists—not systems engineers. They want a reliable, CE-marked instrument with a stable user interface so they can run their experiments and generate their own data. By refusing to industrialize the prototype, the originating lab inadvertently ensures that their breakthrough will never achieve widespread societal or scientific impact.
 
-### The Knowledge Cliff: When the Postdoc Graduates
+## The Knowledge Cliff: When the Postdoc Graduates
 
 The most devastating consequence of the Bench Trap is the loss of human capital. 
 
@@ -39,18 +39,20 @@ When that postdoc graduates, the clock runs out. Because the university system o
 
 The moment they walk out the lab door, the tacit knowledge vanishes. The instrument rots on the bench, eventually cannibalized for parts by the next cohort of students.
 
-### The "Valorising Agent" Alternative
+## The "Valorising Agent" Alternative
 
 The Bench Trap exists because universities currently offer a binary choice: leave the tech on the bench, or become a startup founder. To unlock the immense value trapped in academic labs, we must provide a third option.
 
 We have to decouple the commercialization of the *asset* from the creation of a *company*.
 
-Instead of pushing the graduating postdoc to launch a fragile startup, they should be empowered to act as a **valorising agent**. By partnering with a centralized productization studio, the researcher is hired directly into a structured, one-year sprint. Their sole focus is translating the "novel 20%" of their invention onto a pre-existing, commercial-grade infrastructure. 
+Instead of pushing the graduating postdoc to launch a fragile startup, they should be empowered to act as a valorising agent. By partnering with a centralized productization studio, the researcher is hired directly into a structured, one-year sprint. Their sole focus is translating the "novel 20%" of their invention onto a pre-existing, commercial-grade infrastructure. 
 
 They don't have to write a UI from scratch; they plug into a standardized PyQt framework. They don't have to design custom enclosures; they utilize modular, CE-compliant chassis and universal DAQ backplanes. 
 
 By eliminating the forced entrepreneurship of the spin-off route, we can dismantle the Bench Trap. We retain the specialized talent within the regional ecosystem, and we ensure that transformative scientific hardware actually makes it off the bench and into the real world.
 
-### Related Reading
+See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
+
+## Related Reading
 * [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [The TRL 4 Tech Trap: Why Academic Hardware Dies on the Bench]({filename}/trl-4-tech-trap-academic-hardware-dies-on-bench.md)

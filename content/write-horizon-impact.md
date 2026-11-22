@@ -1,4 +1,5 @@
 Title: How to Write the Horizon Europe Impact Pathway Section for Hardware Projects
+SEO_Title: How to Write the Horizon Europe Impact Section for Hardware
 Category: Grants & Funding
 Tags: Horizon Europe, Impact Pathway, TRL Scale, Grant Writing, Deep Tech
 CTA_Target: PI, TTO
@@ -12,7 +13,7 @@ Writing the "Impact" section (Section 2) for a Horizon Europe proposal requires 
 
 With recent template revisions tightening page limits and streamlining Section 2.1 (*Project’s pathways towards impact*), evaluators demand hyper-specific, de-risked uptake mechanisms. They want to see exactly how your consortium plans to move a fragile bench prototype (TRL 4) into a validated, deployable system (TRL 6–8) without letting the technology die in the academic lab.
 
-For deep tech hardware, the most effective way to prove a credible impact pathway is to integrate a **centralized productization or venture studio model** directly into the grant. By treating industrialization as a structured service rather than a post-award gamble, you instantly validate your technology readiness timeline.
+For deep tech hardware, the most effective way to prove a credible impact pathway is to integrate a centralized productization or venture studio model directly into the grant. By treating industrialization as a structured service rather than a post-award gamble, you instantly validate your technology readiness timeline.
 
 ## Navigating the Technology Readiness Level (TRL) Scale for Hardware
 
@@ -27,7 +28,7 @@ The massive gap between TRL 4 and TRL 6 is the deep tech "Valley of Death." If y
 
 To maximize your evaluation score, you must explicitly separate the novel scientific payload from the standard "Platform Tax" (the basic structural engineering required for all commercial hardware). 
 
-Here are structural blueprints and text templates you can adapt for your Horizon Europe Impact section to prove a realistic **how to prove trl 4 to trl 6** transition.
+Here are structural blueprints and text templates you can adapt for your Horizon Europe Impact section to prove a realistic how to prove TRL 4 to TRL 6 transition.
 
 ### Blueprint for Section 2.1: Pathways Towards Impact
 
@@ -58,6 +59,8 @@ When an evaluator reads this impact pathway, they see a de-risked roadmap. You h
 
 By strategically inserting a specialized execution partner into your Horizon Europe proposal, you demonstrate a profound understanding of hardware economics, proving to the Commission that their funding will result in tangible, deployable technology rather than abandoned patents.
 
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).
+
 ## Related Reading
 
 * [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
@@ -69,3 +72,4 @@ By strategically inserting a specialized execution partner into your Horizon Eur
 * [Managing Horizon Europe Consortia: Aligning Academic Research with Industrial Productization]({filename}/managing-horizon-europe-consortia.md)
 * [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}/eic-accelerator-deep-tech.md)
 * [Grant Consortiums and Custom Instrument Prototyping for Big Science]({filename}/grant-consortiums-custom-instrument-prototyping-big-science.md)
+- [Structuring the "Impact" Pathway in Horizon Europe Hardware Proposals]({filename}/impact-pathway.md)

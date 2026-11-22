@@ -1,4 +1,5 @@
 Title: Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM
+SEO_Title: Market Sizing for Niche Scientific Instruments (Beyond TAM)
 Category: Grants & Funding
 Tags: TAM/SAM/SOM, Market Analysis, Grant Writing, Niche Scientific Instrument
 CTA_Target: PI, TTO
@@ -8,7 +9,7 @@ Summary: Claiming a $15 billion market destroys your credibility with grant revi
 
 Every grant evaluation season, reviewers for the EIC Accelerator, NWO Take-off, and national innovation funds read hundreds of proposals that repeat the same fatal cliché: *"The global analytical instrumentation and photonics market is projected to reach $48.5 billion by 2030; capturing just 1% of this market represents a $485 million opportunity."*
 
-When you are commercializing a **niche scientific instrument**—such as an ultra-fast correlator for single-photon microscopy or an in-situ grazing-incidence X-ray scattering cell—this top-down macro figure does not impress evaluators. It immediately signals that the founders do not know who their actual customers are. As we explain in [the market analysis trap of generic TAM]({filename}/market-analysis-trap-generic-tam.md), inflated macro numbers mask the absence of primary customer discovery and obscure the real unit economics of specialized hardware.
+When you are commercializing a niche scientific instrument—such as an ultra-fast correlator for single-photon microscopy or an in-situ grazing-incidence X-ray scattering cell—this top-down macro figure does not impress evaluators. It immediately signals that the founders do not know who their actual customers are. As we explain in [the market analysis trap of generic TAM]({filename}/market-analysis-trap-generic-tam.md), inflated macro numbers mask the absence of primary customer discovery and obscure the real unit economics of specialized hardware.
 
 ## Why Macro Reports Fail the Niche Scientific Instrument
 
@@ -41,6 +42,8 @@ Many researchers worry that if they state the truth—for example, that the real
 The opposite is true when you frame the numbers correctly. Non-dilutive funding bodies like [NWO Take-off]({filename}/nwo-takeoff-budget.md) and European valorisation programs are specifically mandated to fund [additionality in deep tech grants]({filename}/proving-additionality-deep-tech-grants.md): high-impact scientific tools that unlock breakthroughs across dozens of downstream laboratories and industries, even when conventional venture capital refuses to touch them.
 
 When you present a table naming the exact 165 target laboratories worldwide, backed by three signed Letters of Intent (LOIs) from tier-1 PIs stating they have budgeted €140,000 for your system once it passes [CE-marking requirements]({filename}/ce-marking-requirements.md) and ships with a stable Python/PyQt control stack, you stand out from 95% of applicants. Furthermore, showing how you will deliver Serial #001 profitably by leveraging an 80/20 [Science Breadboard]({filename}/breadboard.md) architecture and an [asset carve-out]({filename}/asset-carveout-vs-spinoff.md) execution model proves to reviewers that public grant capital will go directly into hard engineering rather than executive overhead.
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).
 
 ## Related Reading
 * [The Market Analysis Trap: Why Generic TAM Destroys Deep Tech Grants]({filename}/market-analysis-trap-generic-tam.md)

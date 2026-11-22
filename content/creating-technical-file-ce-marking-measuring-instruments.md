@@ -1,4 +1,5 @@
 Title: Creating the Technical File for CE Marking for Measuring Instruments
+SEO_Title: CE Marking Technical File Guide for Measuring Instruments
 Category: Engineering
 Tags: Documentation, ISO Standards, Quality Management, CE Marking
 CTA_Target: Engineering, TTO
@@ -30,7 +31,7 @@ You cannot rely solely on passing standard clauses; you must document a formal h
 
 ### 3. Bill of Materials (BOM) with Safety-Critical & RoHS Traceability
 
-Your engineering BOM must explicitly flag **safety-critical components**—such as AC-DC power supplies, IEC inlet filters, fuses, optical interlock switches, and high-voltage isolation transformers—along with their valid VDE, UL, or TÜV component certificates. Furthermore, under Harmonized Standard **EN IEC 63000:2018**, you must collect and archive RoHS compliance declarations from suppliers for every component on the BOM, ensuring [supply chain resilience for niche scientific instruments]({filename}/supply-chain-resilience-niche-scientific-instrument.md) by pre-approving compliant second-source parts.
+Your engineering BOM must explicitly flag safety-critical components—such as AC-DC power supplies, IEC inlet filters, fuses, optical interlock switches, and high-voltage isolation transformers—along with their valid VDE, UL, or TÜV component certificates. Furthermore, under Harmonized Standard **EN IEC 63000:2018**, you must collect and archive RoHS compliance declarations from suppliers for every component on the BOM, ensuring [supply chain resilience for niche scientific instruments]({filename}/supply-chain-resilience-niche-scientific-instrument.md) by pre-approving compliant second-source parts.
 
 ### 4. Accredited Test Reports and Pre-Compliance Calculations
 
@@ -47,6 +48,8 @@ The DoC is the final one-page legal document listing the manufacturer's legal ad
 ## Inheriting a Pre-Built Technical File with the Science Breadboard
 
 Compiling a Technical File from scratch is tedious precisely because 80% of the safety-critical components, RoHS declarations, risk assessments, and mechanical drawings belong to the base infrastructure rather than your novel sensor. When you build atop [the Science Breadboard platform]({filename}/breadboard.md) and follow [modular chassis design principles]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md), you inherit a pre-populated Technical File covering the chassis, filtered power entry, thermal subsystem, and universal DAQ backplane. Your documentation burden for **CE marking for measuring instruments** is reduced to appending your specific payload schematics and delta test reports—turning months of regulatory paperwork into a streamlined, auditable package.
+
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 

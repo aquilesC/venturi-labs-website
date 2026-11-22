@@ -1,4 +1,5 @@
 Title: From Custom Instrument Prototyping for Big Science to Standardized Products
+SEO_Title: Turning Custom Big Science Prototypes Into Standard Products
 Category: TTOs
 Tags: Productization Sprint, Scaling, Tech Transfer, Big Science
 CTA_Target: TTO, PI
@@ -8,7 +9,7 @@ Summary: Many scientific hardware spin-offs get trapped acting as bespoke engine
 
 Across Europe's premier technical universities and research institutes, dozens of hardware spin-offs follow the exact same trajectory: they spin out with a breakthrough measurement technology, win two or three prestigious contracts to build bespoke instruments for synchrotrons or national metrology labs, and then plateau indefinitely at five employees.
 
-They have fallen into the bespoke contract engineering trap. When every customer order requires six months of custom mechanical CAD, custom PCB spinning, and custom software integration, the company is no longer a scalable product venture—it is a specialized machine shop selling engineering hours at thin margins. Yet abandoning Big Science customers is not the answer; those early contracts provide vital non-dilutive revenue and world-class technical credibility. The key is architecting a deliberate transition from **custom instrument prototyping for big science** to standardized, repeatable catalog products.
+They have fallen into the bespoke contract engineering trap. When every customer order requires six months of custom mechanical CAD, custom PCB spinning, and custom software integration, the company is no longer a scalable product venture—it is a specialized machine shop selling engineering hours at thin margins. Yet abandoning Big Science customers is not the answer; those early contracts provide vital non-dilutive revenue and world-class technical credibility. The key is architecting a deliberate transition from custom instrument prototyping for big science to standardized, repeatable catalog products.
 
 ## The Anatomy of the 80/20 Modularity Rule
 
@@ -31,7 +32,9 @@ Transitioning a bespoke facility prototype into a standardized commercial unit r
 
 ## Expanding from National Labs to Industrial Markets
 
-Once your venture has converted **custom instrument prototyping for big science** into a standardized, CE-marked, repeatable product line, your addressable market expands tenfold. Smaller university labs that could never afford a €400,000 bespoke engineering contract can now purchase your standardized €120,000 catalog instrument off the shelf. Even more importantly, industrial R&D facilities and [semiconductor fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)—which refuse to buy one-off prototypes—now see a mature, documented product backed by a proven installed base in the world's toughest research facilities.
+Once your venture has converted custom instrument prototyping for big science into a standardized, CE-marked, repeatable product line, your addressable market expands tenfold. Smaller university labs that could never afford a €400,000 bespoke engineering contract can now purchase your standardized €120,000 catalog instrument off the shelf. Even more importantly, industrial R&D facilities and [semiconductor fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)—which refuse to buy one-off prototypes—now see a mature, documented product backed by a proven installed base in the world's toughest research facilities.
+
+Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
 * [The 1-Year Sprint: Taking a Prototype to a Commercial Product]({filename}/1-year-sprint.md)

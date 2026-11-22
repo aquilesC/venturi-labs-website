@@ -1,4 +1,5 @@
 Title: CE Marking for Measuring Instruments: Navigating the Low Voltage Directive
+SEO_Title: Low Voltage Directive (LVD) Guide for Measuring Instruments
 Category: Engineering
 Tags: LVD, Electrical Safety, Instrument Design, CE Marking
 CTA_Target: Engineering
@@ -12,7 +13,7 @@ While the directive itself is a high-level legislative text, engineering complia
 
 ## The Philosophy of EN 61010-1: Single-Fault Safety
 
-The core doctrine of EN 61010-1 is **single-fault safety**: no single component failure, insulation breakdown, or foreseeable operator error may result in a hazard. To pass [the CE-marking checklist for academic hardware]({filename}/ce-marking-checklist.md), every circuit and mechanical barrier must provide two independent levels of protection between hazardous live parts (>30V RMS / 42.4V peak or >60V DC) and the operator:
+The core doctrine of EN 61010-1 is single-fault safety: no single component failure, insulation breakdown, or foreseeable operator error may result in a hazard. To pass [the CE-marking checklist for academic hardware]({filename}/ce-marking-checklist.md), every circuit and mechanical barrier must provide two independent levels of protection between hazardous live parts (>30V RMS / 42.4V peak or >60V DC) and the operator:
 
 * **Class I Construction (Basic Insulation + Protective Bonding):** Live conductors are separated from the chassis by basic insulation, and every accessible conductive panel is permanently bonded to Protective Earth (PE) so an insulation fault immediately trips the upstream breaker.
 * **Class II Construction (Double or Reinforced Insulation):** Live parts are enclosed in continuous double or reinforced insulation without relying on a chassis earth connection.
@@ -42,6 +43,8 @@ Inspectors will intentionally stall cooling fans, short-circuit output loads, an
 ## Eliminating LVD Complexity Through Architectural Partitioning
 
 The fastest way to reduce the cost and scope of LVD testing—a major factor when [budgeting the hidden costs of compliance]({filename}/budgeting-hidden-costs-ce-marking-measuring-instruments.md)—is to prevent 230V AC mains from ever entering your custom electronics bay. By building on [the Science Breadboard architecture]({filename}/breadboard.md) and adhering to [CE marking requirements for custom laboratory equipment]({filename}/ce-marking-requirements.md), mains voltage is strictly confined to a pre-certified, double-fused power entry compartment that outputs isolated Safety Extra-Low Voltage (SELV) DC rails onto a universal backplane. Your custom sensor boards operate entirely within safe voltage limits, making LVD compliance for **CE marking for measuring instruments** fast, predictable, and failure-proof.
+
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 

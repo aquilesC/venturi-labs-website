@@ -1,4 +1,5 @@
 Title: Remote Telemetry and Custom Instrument Prototyping for Big Science
+SEO_Title: Remote Telemetry in Big Science Custom Instrumentation
 Category: Engineering
 Tags: Remote Diagnostics, Python, Reliability, Big Science
 CTA_Target: Engineering
@@ -10,7 +11,7 @@ Imagine your team has just commissioned a high-precision optical diagnostic syst
 
 If your instrument was built like a standard academic prototype, you have no way to answer that question. The operator closed the GUI window, clearing the error message; no internal power-rail voltages or enclosure temperatures were being logged; and because the experimental hall is locked under radiation safety interlocks, nobody can enter the room with a multimeter for the next forty-eight hours. Your only option is to fly a senior engineer across the continent to troubleshoot blind—destroying your project margin and burning priceless facility beamtime.
 
-In **custom instrument prototyping for big science**, out-of-band remote telemetry and black-box diagnostics are not luxury software features. They are mandatory survival infrastructure.
+In custom instrument prototyping for big science, out-of-band remote telemetry and black-box diagnostics are not luxury software features. They are mandatory survival infrastructure.
 
 ## The Architecture of a Scientific "Flight Recorder"
 
@@ -24,7 +25,7 @@ As we explore in our foundational work on [automated telemetry for early-stage s
 
 ## Navigating Air-Gapped Networks in Custom Instrument Prototyping for Big Science
 
-A unique challenge of **custom instrument prototyping for big science** is cybersecurity and network topology. Unlike consumer IoT devices that stream telemetry directly to an AWS cloud bucket, Big Science experimental networks are heavily firewalled or completely air-gapped to protect critical accelerator infrastructure.
+A unique challenge of custom instrument prototyping for big science is cybersecurity and network topology. Unlike consumer IoT devices that stream telemetry directly to an AWS cloud bucket, Big Science experimental networks are heavily firewalled or completely air-gapped to protect critical accelerator infrastructure.
 
 To operate seamlessly across both air-gapped beamline VLANs and remote diagnostics sessions, our telemetry architecture uses a dual-mode ring-buffer design:
 
@@ -35,6 +36,8 @@ To operate seamlessly across both air-gapped beamline VLANs and remote diagnosti
 ## Turning Telemetry into Long-Term Commercial Value
 
 Embedding comprehensive telemetry during custom instrument prototyping for big science pays massive dividends long after initial commissioning. First, it eliminates 90% of emergency field-service travel during warranty periods, protecting your cash flow as you [funding-plan the maintenance phase]({filename}/funding-maintenance-phase.md). Second, when you later transition [from Big Science prototypes to standardized catalog products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md) and pitch to [industrial semiconductor fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md), you possess thousands of hours of empirical Mean Time Between Failures (MTBF) and thermal drift data—proving your hardware is ready for 24/7 industrial production.
+
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 * [The Role of Automated Telemetry in Iterating Early-Stage Scientific Instruments]({filename}/automated-telemetry-early-stage.md)

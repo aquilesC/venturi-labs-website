@@ -1,4 +1,5 @@
 Title: The Valorisation-as-a-Service Framework: A New Playbook for TTOs
+SEO_Title: Valorisation-as-a-Service: A New Playbook for TTOs
 Category: TTOs
 Tags: Valorisation, Tech Transfer, Innovation Framework, Deep Tech
 CTA_Target: TTO
@@ -10,7 +11,7 @@ However, the traditional playbook for achieving this—launching a venture-backe
 
 To break this bottleneck and reliably hit impact KPIs, leading institutions are shifting their strategy. They are moving away from the fragile, one-off spin-off model and adopting a robust **Valorisation-as-a-service model**.
 
-### What is Valorisation-as-a-Service?
+## What is Valorisation-as-a-Service?
 
 At its core, the **Valorisation-as-a-service model** is a structural shift in how intellectual property is commercialized. Instead of the TTO attempting to build a standalone company around a piece of hardware IP, the TTO licenses the IP to an established, external studio that specializes in rapid industrialization.
 
@@ -18,26 +19,28 @@ In this framework, commercialization is treated as a highly specialized engineer
 
 This model allows TTOs to clear the backlog of highly valuable, yet "un-fundable," niche hardware sitting in their patent portfolios, converting dormant IP into active, revenue-generating assets.
 
-### The Mechanics: The Centralized Productization Engine
+## The Mechanics: The Centralized Productization Engine
 
 The engine that makes this service model financially viable is architectural reuse. 
 
 When a TTO attempts a traditional spin-off, that new company must fund the "Platform Tax." They have to pay to engineer basic user interfaces, standard DAQ backplanes, and EMI-shielded enclosures from scratch. For a product that might only sell 40 units a year, this redundant R&D destroys the profit margin.
 
-Under the valorisation-as-a-service framework, the IP is handed over to a **centralized productization engine**. An entity like Venturi Labs aggregates multiple niche instruments under one roof. Because we utilize a compounding software and hardware architecture, 80% of the physical and digital infrastructure is shared across all product lines. 
+Under the valorisation-as-a-service framework, the IP is handed over to a centralized productization engine. An entity like Venturi Labs aggregates multiple niche instruments under one roof. Because we utilize a compounding software and hardware architecture, 80% of the physical and digital infrastructure is shared across all product lines. 
 
 By eliminating redundant engineering, the centralized productization engine can achieve operational profitability on incredibly low manufacturing volumes. It transforms deep tech commercialization from a high-risk venture into a predictable, repeatable process.
 
-### Choosing Your Execution Partner
+## Choosing Your Execution Partner
 
 Transitioning to this model requires a shift in how TTOs evaluate external collaborators. Historically, TTOs have relied on legacy distributors (who want to buy a finished, market-ready product) or venture capitalists (who want to fund hyper-growth software). Neither of these entities is equipped to take a "duct-tape and LabVIEW" prototype and engineer it into a stable product.
 
-To successfully implement this framework, a TTO needs a dedicated **tech transfer execution partner**. 
+To successfully implement this framework, a TTO needs a dedicated tech transfer execution partner. 
 
 An effective execution partner is not an incubator or an advisory board. It is a team of optical, mechanical, and software engineers who actually build the hardware. It is a partner willing to step in at the pre-award grant stage to provide concrete commercialization letters of support, utilize standard frameworks (like the 4TU deal terms) for rapid licensing, and commit to deploying "Serial #001" back into the academic ecosystem.
 
 By embracing the Valorisation-as-a-Service framework, TTOs can eliminate the friction of forced entrepreneurship. You protect your researchers' academic focus, monetize the long tail of your IP portfolio, and guarantee that the deep tech innovations funded by public money actually make it to the global market.
 
-### Related Reading
+Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
+
+## Related Reading
 * [Hardware is Hard, But Niche Hardware is Harder: Why We Need Centralized Product Studios]({filename}niche-hardware-centralized-studios.md)
 * [From Custom Instrument Prototyping for Big Science to Standardized Products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md)

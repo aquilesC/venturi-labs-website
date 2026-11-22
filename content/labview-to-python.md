@@ -1,4 +1,5 @@
 Title: Stop Prototyping in LabVIEW: Why Python and PyQt are Mandatory for Commercial Hardware
+SEO_Title: LabVIEW to Python & PyQt: Migrating Commercial Hardware
 Category: Engineering
 Tags: LabVIEW Migration, Python, PyQt, Software Architecture, Hardware Scaling
 CTA_Target: Engineering
@@ -10,15 +11,15 @@ If you have built a novel optical metrology tool or a custom nanoparticle deposi
 
 The moment you try to commercialize LabVIEW-driven hardware, you are not selling a scientific instrument. You are selling a support liability.
 
-### The LabVIEW Support Debt Problem
+## The LabVIEW Support Debt Problem
 
 LabVIEW's visual programming model creates a deceptively efficient first prototype. A postdoc can wire together a data acquisition loop, a basic GUI, and a file-save routine in a matter of days. But this speed comes at a catastrophic long-term cost.
 
-The core issue is **architectural opacity**. A LabVIEW VI (Virtual Instrument) is a proprietary binary format. It cannot be version-controlled with standard Git workflows. It cannot be reviewed in a pull request. It cannot be unit-tested with modern CI/CD pipelines. When the original developer leaves the lab—and they always leave—the next engineer inherits a tangled web of sub-VIs that is effectively a black box.
+The core issue is architectural opacity. A LabVIEW VI (Virtual Instrument) is a proprietary binary format. It cannot be version-controlled with standard Git workflows. It cannot be reviewed in a pull request. It cannot be unit-tested with modern CI/CD pipelines. When the original developer leaves the lab—and they always leave—the next engineer inherits a tangled web of sub-VIs that is effectively a black box.
 
 For a research instrument that serves one lab, this is a manageable inconvenience. For a commercial product that must be maintained, updated, and supported for dozens of customers across multiple geographies, it is an operational catastrophe. Every bug fix requires a LabVIEW license. Every software update must be manually compiled and shipped. Every field support call becomes a forensic investigation into someone else's graphical spaghetti.
 
-### Why Python and PyQt are the Industrial Standard
+## Why Python and PyQt are the Industrial Standard
 
 The **LabVIEW to Python migration** is not a matter of preference. It is a structural requirement for any hardware that intends to reach commercial deployment.
 
@@ -30,7 +31,7 @@ Python provides what LabVIEW fundamentally cannot:
 
 PyQt, built on the Qt framework, delivers the professional-grade graphical interface that commercial customers expect. It supports real-time data visualization, multi-threaded acquisition loops, responsive layouts, and native look-and-feel across Windows, macOS, and Linux. It is the same framework used by engineering giants like CERN and the European Space Agency for their mission-critical instrumentation software.
 
-### The Hardware Abstraction Layer Imperative
+## The Hardware Abstraction Layer Imperative
 
 Migrating from LabVIEW is not simply a matter of rewriting VIs in Python. A naive port—translating spaghetti wiring into spaghetti scripting—solves nothing.
 
@@ -40,7 +41,7 @@ With a properly designed HAL, your commercial instrument software becomes genuin
 
 This is the fundamental difference between academic software and commercial software architecture. Academic code is coupled to the specific hardware on the bench. Commercial code is coupled to an abstraction that can accommodate any hardware the market demands.
 
-### The Migration Pathway
+## The Migration Pathway
 
 For PIs and engineering teams sitting on a LabVIEW-driven prototype, the migration to Python/PyQt does not have to be a painful rewrite-from-scratch exercise.
 
@@ -50,6 +51,8 @@ Your research team specifies the scientific workflow and sensor requirements. Th
 
 Stop investing grant money into proprietary, unscalable LabVIEW architectures. The path to commercial hardware runs through Python.
 
-### Related Reading
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
 * [Designing UX for Scientists: Moving Beyond Cluttered LabVIEW Interfaces]({filename}ux-for-scientists.md)
 * [The Engineering Rigor Required in Custom Instrument Prototyping for Big Science]({filename}/engineering-rigor-custom-instrument-prototyping-big-science.md)

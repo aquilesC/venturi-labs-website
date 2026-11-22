@@ -1,4 +1,5 @@
 Title: How the "Startup Trap" Feeds the Tech Trap in Scientific Hardware
+SEO_Title: How the Startup Trap Feeds the Tech Trap in Hardware
 Category: TTOs
 Tags: Startup Trap, Forced Entrepreneurship, VC, Tech Trap
 CTA_Target: TTO, PI
@@ -39,6 +40,8 @@ By choosing an [asset carve-out vs. a traditional spin-off]({filename}/asset-car
 1. **Right-Sized Commercial Ambition:** A specialized scientific instrument is allowed to be a profitable, high-margin scientific instrument. There is zero pressure to invent speculative "platform" features to appease generalist VCs.
 2. **Immediate Infrastructure Reuse:** Rather than spending seed equity to reinvent power distribution, DAQ backplanes, and software GUIs, the lab's novel 20% physics module is integrated directly onto the **Venturi Core** [Science Breadboard]({filename}/breadboard.md).
 3. **Revenue-First Validation:** Within a disciplined 12-month productization sprint, the instrument achieves CE readiness and ships to its first industrial buyers, generating licensing royalties for the university and real-world impact for the inventors—without ever stepping foot in the tech trap.
+
+Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
 

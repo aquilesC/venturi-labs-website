@@ -1,4 +1,5 @@
 Title: Designing UX for Scientists: Moving Beyond Cluttered LabVIEW Interfaces
+SEO_Title: Designing Instrument UX Beyond Cluttered LabVIEW UIs
 Category: Engineering
 Tags: UX, LabVIEW, Python, Software Architecture
 CTA_Target: Engineering
@@ -18,3 +19,5 @@ When designing UIs for these decoupled systems, several key principles should gu
 Furthermore, consider the physical environment in which the software will be used. Is the operator wearing gloves? Are they working in a low-light optical lab or a high-glare cleanroom? These environmental factors should inform decisions regarding color contrast, typography, and the sizing of interactive elements. A well-designed UI is not just aesthetically pleasing; it is functional, accessible, and deeply empathetic to the context of the user.
 
 Ultimately, investing in UX design for scientific software is an investment in experimental integrity and lab efficiency. By moving away from cluttered, ad-hoc interfaces towards intentionally designed, user-centric applications, engineering teams can empower scientists to focus on what truly matters: analyzing data, drawing conclusions, and pushing the boundaries of discovery, rather than wrestling with their instrumentation software.
+
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.

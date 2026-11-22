@@ -1,4 +1,5 @@
 Title: The TRL 5 Chasm: How TTOs Can Help Researchers Survive the Deadliest Phase of Deep Tech
+SEO_Title: Surviving the TRL 5 Chasm in Academic Hardware Transfer
 Category: TTOs
 Tags: TRL, TTO, Deep Tech, Funding, Prototyping
 CTA_Target: TTO
@@ -9,7 +10,7 @@ The Technology Readiness Level (TRL) scale, originally developed by NASA, is a u
 
 TRL 5 is defined as "technology validated in relevant environment." In practical terms, this means moving beyond the controlled, pristine conditions of the university lab (TRL 4) and proving that the core technology works in the messy, unpredictable real world. It is the phase where a benchtop proof-of-concept must evolve into a robust, integrated prototype.
 
-### Why TRL 5 is the "Valley of Death"
+## Why TRL 5 is the "Valley of Death"
 
 The TRL 5 chasm is uniquely lethal for several reasons:
 
@@ -17,7 +18,7 @@ The TRL 5 chasm is uniquely lethal for several reasons:
 2.  **The Skillset Shift:** Up to TRL 4, the primary skillset required is scientific discovery. Achieving TRL 5 requires engineering—specifically, systems engineering, design for manufacturability, and user interface design. Academic labs are rarely equipped with these skills or the necessary infrastructure.
 3.  **The Reality Check:** A sensor that works perfectly when calibrated daily by a PhD student in a temperature-controlled lab will often fail immediately when placed in a vibrating factory environment or handled by an untrained technician. TRL 5 exposes all the hidden flaws and dependencies of the technology.
 
-### The TTO's Role in Bridging the Gap
+## The TTO's Role in Bridging the Gap
 
 TTOs cannot simply file a patent at TRL 4 and hope a licensee or investor miraculously appears. To successfully commercialize physical technologies, TTOs must actively help researchers navigate the TRL 5 chasm. 
 
@@ -31,7 +32,9 @@ As discussed in our broader guide on [navigating the TRL spectrum]({filename}nav
 
 Surviving the TRL 5 chasm requires a shift in mindset from scientific exploration to rigorous engineering and commercial validation. By providing the right resources and guidance during this critical phase, TTOs can significantly increase the survival rate of their deep tech portfolio.
 
-### Related Reading
+Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
+
+## Related Reading
 * [The TRL 4 Audit: How TTOs Can Accurately Assess the Commercial Viability of Lab Hardware]({filename}trl-4-audit-tto.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
 * [Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?]({filename}/mapping-non-dilutive-landscape-deep-tech.md)

@@ -1,4 +1,5 @@
 Title: Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds
+SEO_Title: EIC Accelerator Guide for European Deep Tech Hardware
 Category: Researchers
 Tags: EIC, Grants, Horizon Europe, Funding
 CTA_Target: PI
@@ -17,7 +18,9 @@ Strategic alignment with European policy goals, particularly those related to su
 
 In conclusion, navigating the EIC Accelerator requires a fundamental shift in perspective for academic founders. By embracing commercialization, meticulously planning for scalability, and aligning with strategic European objectives, deep tech hardware ventures can successfully secure the funding necessary to transition from groundbreaking research to market-leading products. This strategic adaptation is not merely a funding requirement; it is the blueprint for long-term commercial success in the competitive global landscape.
 
-### Related Reading
+Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
+
+## Related Reading
 * [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
 * [Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)

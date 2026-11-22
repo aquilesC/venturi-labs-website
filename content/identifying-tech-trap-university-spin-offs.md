@@ -40,6 +40,8 @@ To rescue the asset before the funding clock expires, TTOs must change the execu
 
 By replacing open-ended laboratory tinkering with a structured systems engineering framework, TTOs protect their valorization budgets and transform stalled prototypes into licensable, revenue-generating products.
 
+Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
+
 ## Related Reading
 
 * [The TRL 4 Audit: How TTOs Can Evaluate Hardware Readiness]({filename}/trl-4-audit-tto.md)

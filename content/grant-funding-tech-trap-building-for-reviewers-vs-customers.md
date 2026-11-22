@@ -1,4 +1,5 @@
 Title: Grant Funding and the Tech Trap: Building for Reviewers vs. Customers
+SEO_Title: Grant Funding & the Tech Trap: Reviewers vs. Customers
 Category: Grants & Funding
 Tags: Grant Writing, Additionality, Commercialization, Tech Trap
 CTA_Target: PI, TTO
@@ -37,6 +38,8 @@ When [writing grant work packages and execution plans]({filename}/writing-grant-
 3. **Leverage the 80% Science Breadboard for Capital Efficiency:** Reviewers love capital efficiency and credible execution. By specifying that your grant budget will not be wasted reinventing generic power supplies, DAQ hardware, or UI frameworks—because you are integrating directly onto the **Venturi Core** [Science Breadboard]({filename}/breadboard.md) and [Hardware Abstraction Layer]({filename}/hardware-abstraction-layer.md)—you prove to evaluators that 100% of the grant funds will drive vertical TRL maturation and real customer deployments.
 
 When your grant work packages align 1:1 with the systems engineering required to ship a CE-compliant beta unit to an industrial site, non-dilutive funding becomes a launchpad into the market rather than a subsidy for the tech trap.
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).
 
 ## Related Reading
 

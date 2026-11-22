@@ -1,4 +1,5 @@
 Title: Scaling a Niche Scientific Instrument Without Diluting Founder Equity
+SEO_Title: Scaling Niche Scientific Instruments Without Equity Dilution
 Category: Grants & Funding
 Tags: Non-Dilutive Funding, Bootstrapping, EIC, Niche Scientific Instrument
 CTA_Target: PI, TTO
@@ -8,7 +9,7 @@ Summary: You do not need to give up 60% of your company to bring a specialized l
 
 When technical founders calculate the capital required to take a prototype off an academic optical table and turn it into a certified, globally supported commercial product, they often assume they have no choice but to surrender 40% to 60% of their equity to seed and Series A investors. 
 
-That assumption only holds if you build your company the expensive way: hiring a standalone engineering team from scratch to reinvent power distribution, motion control, safety interlocks, and graphical user interfaces while carrying heavy corporate overhead. As we demonstrated in our analysis of [why venture capital misunderstands the niche scientific instrument market]({filename}/why-vc-misunderstands-niche-scientific-instrument-market.md), raising institutional equity for a 30-unit-per-year market forces founders onto a hyper-growth treadmill that breaks the business. By combining [capital-efficient hardware startup strategies]({filename}/capital-efficient-hardware-startups.md) with strategic non-dilutive funding and customer engineering advances, you can scale a **niche scientific instrument** from TRL 4 to global profitability with zero equity dilution.
+That assumption only holds if you build your company the expensive way: hiring a standalone engineering team from scratch to reinvent power distribution, motion control, safety interlocks, and graphical user interfaces while carrying heavy corporate overhead. As we demonstrated in our analysis of [why venture capital misunderstands the niche scientific instrument market]({filename}/why-vc-misunderstands-niche-scientific-instrument-market.md), raising institutional equity for a 30-unit-per-year market forces founders onto a hyper-growth treadmill that breaks the business. By combining [capital-efficient hardware startup strategies]({filename}/capital-efficient-hardware-startups.md) with strategic non-dilutive funding and customer engineering advances, you can scale a niche scientific instrument from TRL 4 to global profitability with zero equity dilution.
 
 ## Stage 1: Slashing Niche Scientific Instrument Capital Needs via 80/20 Engineering
 
@@ -38,6 +39,8 @@ When you price your niche scientific instrument with a healthy 65%+ gross margin
 * **20% upon Site Acceptance Test (SAT):** Paid within 30 days of installation at the customer's laboratory.
 
 Furthermore, if a corporate R&D lab or national synchrotron requests a custom sample holder or vacuum load-lock, bill that adaptation upfront as paid NRE. By pairing non-dilutive grants for core R&D with customer-funded deposits for working capital—or executing via an [asset carve-out model]({filename}/asset-carve-out-model-niche-scientific-instrument-ip.md)—founders and universities keep complete control of their cap table while building a profitable global instrument line.
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).
 
 ## Related Reading
 * [Capital-Efficient Hardware Startups: Building Without the Venture Burn]({filename}/capital-efficient-hardware-startups.md)

@@ -1,4 +1,5 @@
 Title: Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process
+SEO_Title: Outsourcing Deep Tech Grants: Risks & Why You Must Own It
 Category: Grants & Funding
 Tags: Grant Writing, Eurostars, EIC Accelerator, Tech Transfer, Deep Tech Strategy, Non-Dilutive Funding
 CTA_Target: PI, TTO
@@ -68,3 +69,5 @@ Grants are a mechanism to finance your transition from the bench to the marketâ€
 * [Securing Industry Letters of Support Early: The Key to Winning NWO Grants]({filename}/letters_support.md)
 * [De-Risking NWO & Horizon Europe Grants: A Strategic Approach for TTOs]({filename}/de-risking-NWO.md)
 * [Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM]({filename}/market-sizing-niche-scientific-instrument-tam.md)
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

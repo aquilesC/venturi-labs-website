@@ -1,4 +1,5 @@
 Title: Managing IP in Custom Instrument Prototyping for Big Science Collaborations
+SEO_Title: Managing IP in Big Science Instrument Collaborations
 Category: TTOs
 Tags: Foreground IP, Consortium Agreements, Tech Transfer, Big Science
 CTA_Target: TTO, PI
@@ -6,7 +7,7 @@ slug: managing-ip-custom-instrument-prototyping-big-science
 Date: 2026-10-31
 Summary: Collaborative hardware development between university groups, spin-offs, and Big Science facilities frequently creates tangled intellectual property ownership. Learn how Technology Transfer Offices and founders can structure background and foreground IP during custom instrument prototyping for Big Science.
 
-When a university research group or an early-stage hardware spin-off partners with a synchrotron, particle accelerator, or national metrology institute to build a first-of-its-kind diagnostic apparatus, the scientific synergy is obvious. The academic team brings a novel measurement principle; the Big Science facility brings extreme experimental infrastructure, domain specifications, and funding. However, if intellectual property boundaries are not cleanly architected before engineering begins, **custom instrument prototyping for big science** can accidentally encumber the core technology and render the resulting hardware uninvestable.
+When a university research group or an early-stage hardware spin-off partners with a synchrotron, particle accelerator, or national metrology institute to build a first-of-its-kind diagnostic apparatus, the scientific synergy is obvious. The academic team brings a novel measurement principle; the Big Science facility brings extreme experimental infrastructure, domain specifications, and funding. However, if intellectual property boundaries are not cleanly architected before engineering begins, custom instrument prototyping for big science can accidentally encumber the core technology and render the resulting hardware uninvestable.
 
 Technology Transfer Offices (TTOs) and venture founders must recognize a fundamental tension: Big Science user facilities are public or intergovernmental bodies whose mandate is open scientific dissemination and vendor-neutral procurement. If a facility's standard procurement or collaboration template governs your prototype build, you may inadvertently grant the institute joint ownership of your core engineering designs—or worse, allow them to publish your complete mechanical and electronic schematics in an open tender for low-cost contract manufacturers to bid on next year.
 
@@ -34,6 +35,8 @@ When negotiating the commercialization clauses—whether for an [asset carve-out
 3. **Right of First Refusal on Replication:** Ensure that if the facility or its partner institutes wish to replicate the instrument for additional beamlines, the spin-off retains the commercial right to supply those units on fair market terms.
 
 By aligning modular systems engineering with proactive IP ring-fencing, custom instrument prototyping for big science transforms from a legal minefield into a defensible, high-margin commercial asset.
+
+Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
 * [Navigating Background IP: How to Prevent University Hold-Ups]({filename}/navigating-background-ip.md)

@@ -1,4 +1,5 @@
 Title: Direct Sales Strategies for Your First Niche Scientific Instrument
+SEO_Title: Direct Sales Strategies for Niche Scientific Instruments
 Category: Insights
 Tags: B2B Sales, Customer Discovery, LOIs, Niche Scientific Instrument
 CTA_Target: PI, TTO
@@ -8,7 +9,7 @@ Summary: You cannot sell a €150,000 scientific apparatus through Google Ads or
 
 One of the most persistent myths in university technology transfer is that once an engineering team finishes building Serial #001, they can simply hand the product off to an established international distributor and watch the purchase orders roll in. 
 
-In reality, no third-party distributor will invest the technical effort required to pioneer a brand-new **niche scientific instrument**. Distributors thrive on repeatable, high-velocity catalog items that require zero application engineering. When your system introduces a novel measurement capability—whether in ultra-low-temperature magnetometry, correlated single-molecule imaging, or in-line thin-film metrology—the first ten systems must be sold directly through peer-to-peer scientific authority. Mastering the transition from academic collaboration to structured B2B direct sales is the linchpin of [securing your first 5 customers]({filename}/securing-first-5-customers.md).
+In reality, no third-party distributor will invest the technical effort required to pioneer a brand-new niche scientific instrument. Distributors thrive on repeatable, high-velocity catalog items that require zero application engineering. When your system introduces a novel measurement capability—whether in ultra-low-temperature magnetometry, correlated single-molecule imaging, or in-line thin-film metrology—the first ten systems must be sold directly through peer-to-peer scientific authority. Mastering the transition from academic collaboration to structured B2B direct sales is the linchpin of [securing your first 5 customers]({filename}/securing-first-5-customers.md).
 
 ## Why Distributors and Cold Outbound Fail a Niche Scientific Instrument
 
@@ -39,6 +40,8 @@ While academic grants take 6 to 12 months to mature, corporate R&D teams in phot
 ## Structuring Binding Letters of Intent (LOIs)
 
 Before committing capital to manufacture a five-unit batch, convert verbal enthusiasm into structured commercial commitments. A strong LOI for a niche scientific instrument should never be a vague one-sentence compliment. It must specify the target configuration, the agreed budgetary price (e.g., €135,000), the expected grant or CapEx funding vehicle, and the concrete acceptance test criteria upon delivery of Serial #001.
+
+See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
 * [Securing Your First 5 Customers in Deep Tech Hardware]({filename}/securing-first-5-customers.md)

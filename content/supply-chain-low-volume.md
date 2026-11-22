@@ -1,4 +1,5 @@
 Title: Supply Chain Resilience for Low-Volume Instruments: Sourcing Components When You Only Need 50 Units
+SEO_Title: Low-Volume Hardware Supply Chain: Sourcing for 50 Units
 Category: Engineering
 Tags: Supply Chain, Low-Volume Manufacturing, Hardware, Engineering
 CTA_Target: Engineering
@@ -28,5 +29,7 @@ In low-volume manufacturing, the cost of a stockout—halting production of a hi
 Conclusion
 Supply chain resilience for low-volume instruments is not achieved through aggressive negotiation, but through strategic design, proactive relationship management, and intelligent inventory practices. By acknowledging the unique constraints of low-volume production and adapting procurement strategies accordingly, teams can ensure the reliable delivery of their specialized instruments, regardless of global market fluctuations.
 
-### Related Reading
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
 * [Supply Chain Resilience for Niche Scientific Instrument Manufacturing]({filename}/supply-chain-resilience-niche-scientific-instrument.md)

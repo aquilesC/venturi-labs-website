@@ -1,4 +1,5 @@
 Title: Why Academic Spin-Offs Fail at CE Marking for Measuring Instruments
+SEO_Title: Why Academic Spin-offs Fail CE Marking for Instruments
 Category: TTOs
 Tags: Platform Tax, Valley of Death, Spin-offs, CE Marking
 CTA_Target: TTO, PI
@@ -34,6 +35,8 @@ To stop portfolio spin-offs from burning scarce grant and venture capital on bes
 2. **Build Atop Pre-Validated Hardware Infrastructure:** Instead of paying the Platform Tax for every new spin-off, integrate the academic payload directly into [the Science Breadboard modular architecture]({filename}/breadboard.md).
 
 Because the Science Breadboard provides a pre-engineered, EMI-shielded chassis, validated protective earth bonding, unified thermal corridors, and a standardized DAQ backplane, 80% of the engineering required for **CE marking for measuring instruments** is solved on Day One. Founders stay focused on their defensible IP, TTOs protect portfolio equity from dilutive bridge rounds, and breakthrough university hardware reaches the market in months rather than years.
+
+Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
 

@@ -1,4 +1,5 @@
 Title: CE Marking for Measuring Instruments: When to Start Compliance Testing
+SEO_Title: When to Start CE Compliance Testing for Lab Instruments
 Category: Grants & Funding
 Tags: Project Management, Gantt Charts, Work Packages, CE Marking
 CTA_Target: PI, Engineering
@@ -43,6 +44,8 @@ Because architectural risks were retired in Phases 1 and 2, formal testing at an
 ## Compressing the Compliance Timeline with the Science Breadboard
 
 Even with disciplined project management, designing and pre-testing a bespoke chassis and power backplane from scratch consumes months of grant runway. Adopting [the Science Breadboard platform]({filename}/breadboard.md) collapses Phase 1 and Phase 2 of your compliance schedule onto Day One. By housing your novel scientific payload inside a pre-validated, EMI-shielded chassis with an integrated universal DAQ backplane and thermal corridor, 80% of [our foundational regulatory engineering framework]({filename}/ultimate-guide-ce-marking-measuring-instruments.md) is already engineered and verified—allowing your grant work packages to focus exclusively on de-risking your breakthrough science.
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).
 
 ## Related Reading
 

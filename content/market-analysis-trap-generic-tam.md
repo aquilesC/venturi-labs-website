@@ -1,4 +1,5 @@
 Title: The Market Analysis Trap: Why Generic TAM Destroys Deep Tech Grants
+SEO_Title: Why Generic TAM Projections Ruin Deep Tech Grant Proposals
 Category: Grants & Funding
 Tags: Market Analysis, TAM, Grant Writing, Deep Tech Hardware, EIC Accelerator
 CTA_Target: PI, TTO
@@ -55,3 +56,5 @@ By embracing a bottom-up market analysis, you are telling the evaluators the tru
 * [Securing the First 5 Customers: How to Get Meaningful LOIs for Unfinished Lab Instruments]({filename}/securing-first-5-customers.md)
 * [The VC Funding Mismatch for Deep Tech: Why Niche Hardware Needs a New Model]({filename}/vc-funding-mismatch.md)
 * [Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM]({filename}/market-sizing-niche-scientific-instrument-tam.md)
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

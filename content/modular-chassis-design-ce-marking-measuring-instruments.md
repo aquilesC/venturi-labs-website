@@ -1,4 +1,5 @@
 Title: The Role of Modular Chassis Design in CE Marking for Measuring Instruments
+SEO_Title: Modular Chassis Design for CE-Marked Measuring Instruments
 Category: Engineering
 Tags: Science Breadboard, CNC Machining, Hardware, CE Marking
 CTA_Target: Engineering
@@ -39,6 +40,8 @@ Rather than cutting irregular holes into structural panels whenever a new sensor
 ## Inheriting Compliance via the Science Breadboard
 
 Designing, tolerancing, and testing a modular compliance enclosure takes months of senior mechanical and EMC engineering effort. By building your instrument around [the Science Breadboard architecture]({filename}/breadboard.md), your team inherits a field-proven, heavy-extrusion modular chassis where the LVD power compartment, PE star-grounding topology, EMI gasketing, and thermal corridors are already validated. Instead of spending your seed capital re-engineering sheet metal, you drop your custom physics module into a pre-certified structural frame and fast-track **CE marking for measuring instruments**.
+
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 

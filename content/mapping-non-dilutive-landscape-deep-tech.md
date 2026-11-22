@@ -1,4 +1,5 @@
 Title: Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?
+SEO_Title: European Deep Tech Grants Compared: Which One Fits You?
 Category: Grants & Funding
 Tags: Non-Dilutive Funding, EIC Accelerator, Eurostars, NWO Take-off, Deep Tech Strategy, TRL
 CTA_Target: PI, TTO
@@ -80,3 +81,5 @@ By mapping your capital needs against the strict TRL requirements of these instr
 * [Demystifying the Execution Plan: Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md)
 * [NWO Take-off Phase 1 Budget Template and Feasibility Study Guide]({filename}/nwo-phase-1-budget.md)
 * [Scaling a Niche Scientific Instrument Without Diluting Founder Equity]({filename}/scaling-niche-scientific-instrument-without-equity-dilution.md)
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

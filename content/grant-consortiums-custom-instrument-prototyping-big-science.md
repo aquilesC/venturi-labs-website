@@ -1,4 +1,5 @@
 Title: Grant Consortiums and Custom Instrument Prototyping for Big Science
+SEO_Title: Grant Consortiums for Big Science Instrument Prototyping
 Category: Grants & Funding
 Tags: Horizon Europe, Consortiums, R&D Funding, Big Science
 CTA_Target: PI, TTO
@@ -8,7 +9,7 @@ Summary: European and national R&D grant consortiums regularly fund millions of 
 
 Multi-partner research grants—such as Horizon Europe Research Infrastructure calls, EIC Pathfinder/Transition challenges, and national NWO or BMBF consortia—are the primary financial engine behind next-generation scientific hardware. Typically, these consortia unite three archetypes: academic physics groups inventing novel sensing modalities, Big Science facilities (synchrotrons, high-field magnet labs, or national metrology institutes) acting as end-user validation sites, and SMEs tasked with engineering and exploitation.
 
-On paper, this tripartite structure is ideal. In practice, however, most consortium hardware projects end at Month 36 with an unserviceable "Frankenstein" demonstrator gathering dust in a beamline storage room. The root cause is structural: proposals are written by academic researchers who budget for scientific papers and PhD salaries while drastically underestimating the systems engineering required for **custom instrument prototyping for big science**.
+On paper, this tripartite structure is ideal. In practice, however, most consortium hardware projects end at Month 36 with an unserviceable "Frankenstein" demonstrator gathering dust in a beamline storage room. The root cause is structural: proposals are written by academic researchers who budget for scientific papers and PhD salaries while drastically underestimating the systems engineering required for custom instrument prototyping for big science.
 
 ## Why Consortium Hardware Deliverables Fail at Integration
 
@@ -24,7 +25,7 @@ By the time the consortium patches together a temporary workaround, the allocate
 
 ## Architecting Work Packages for Custom Instrument Prototyping for Big Science
 
-To ensure a grant consortium produces a reliable, commercializable instrument, [systems engineering must be embedded into the grant's work package structure from day one]({filename}/writing-grant-work-packages-execution-plan.md). Rather than treating hardware engineering as an afterthought in the final year, **custom instrument prototyping for big science** must govern the project's technical architecture from Month 1.
+To ensure a grant consortium produces a reliable, commercializable instrument, [systems engineering must be embedded into the grant's work package structure from day one]({filename}/writing-grant-work-packages-execution-plan.md). Rather than treating hardware engineering as an afterthought in the final year, custom instrument prototyping for big science must govern the project's technical architecture from Month 1.
 
 When Venturi Labs partners in deep tech consortia as the dedicated systems engineering and productization node, we restructure the execution plan around three concrete mechanisms:
 
@@ -37,6 +38,8 @@ When Venturi Labs partners in deep tech consortia as the dedicated systems engin
 Grant reviewers in Brussels and national funding agencies have grown deeply skeptical of vague promises that "a PhD student will build a prototype and form a startup." When you explicitly incorporate [best practices for custom instrument prototyping for big science]({filename}/best-practices-custom-instrument-prototyping-big-science.md) into the methodology and [Horizon Europe Impact sections]({filename}/write-horizon-impact.md), evaluators see a credible, de-risked path from TRL 3 to TRL 7.
 
 By pairing world-class academic physics and flagship Big Science validation sites with disciplined systems engineering, grant consortiums stop producing dead-end academic demonstrators—and start launching globally competitive instrumentation companies.
+
+Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).
 
 ## Related Reading
 * [Managing Horizon Europe Consortia: How to Keep Hardware Deliverables on Track]({filename}/managing-horizon-europe-consortia.md)

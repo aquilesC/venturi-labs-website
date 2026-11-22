@@ -36,6 +36,8 @@ Passing **CE marking for measuring instruments** on the first chamber visit dema
 
 Designing power entry filters, protective earth topologies, and RF-tight enclosures from scratch for a niche instrument selling twenty units per year is an unsustainable allocation of capital—what we term the "Platform Tax." By building your proprietary measurement physics atop [the Science Breadboard architecture]({filename}/breadboard.md), you inherit a pre-validated mechanical chassis, a filtered power distribution backplane, and a documented grounding scheme. Combined with our [CE-marking checklist for academic hardware]({filename}/ce-marking-checklist.md), this modular approach isolates regulatory testing to your novel sensor payload, compressing certification timelines from eighteen months to a matter of weeks and unlocking viable [economics for commercializing a niche scientific instrument]({filename}/economics-commercializing-niche-scientific-instrument.md).
 
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
 ## Related Reading
 
 * [CE Marking Requirements for Custom Laboratory Equipment and Prototypes]({filename}/ce-marking-requirements.md)

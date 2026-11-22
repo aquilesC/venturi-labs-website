@@ -1,4 +1,5 @@
 Title: Why Venture Capital Misunderstands the Niche Scientific Instrument Market
+SEO_Title: Why VCs Misunderstand the Niche Scientific Instrument Market
 Category: Insights
 Tags: VC Funding, Startup Trap, Deep Tech Investing, Niche Scientific Instrument
 CTA_Target: PI, TTO
@@ -8,7 +9,7 @@ Summary: Venture capital fund math requires billion-dollar exits, forcing specia
 
 Walk into a pitch meeting with a traditional tech venture capital firm and present a breakthrough scientific apparatus—say, a cryo-Raman nanoprobe or an automated microfluidic viscometer—and the conversation will follow a predictable script. The partners will praise your publication record in *Nature Methods*, admire the elegance of your physics, and then ask the only question their fund math permits: *"How does this reach €100 million in Annual Recurring Revenue within five years?"*
 
-When you are building a **niche scientific instrument**, the honest answer is that it doesn't—and it shouldn't try to. A specialized research or industrial metrology tool that sells 30 units a year at [€150,000 per system]({filename}/how-to-price-niche-scientific-instrument.md) is a €4.5 million/year high-margin, defensible product line. Yet in the eyes of a €200 million venture fund, a €15 million trade-sale exit is indistinguishable from zero. Understanding this [VC funding mismatch]({filename}/vc-funding-mismatch.md) is essential for Principal Investigators (PIs) and Technology Transfer Offices (TTOs) who want their technology to survive in the real world.
+When you are building a niche scientific instrument, the honest answer is that it doesn't—and it shouldn't try to. A specialized research or industrial metrology tool that sells 30 units a year at [€150,000 per system]({filename}/how-to-price-niche-scientific-instrument.md) is a €4.5 million/year high-margin, defensible product line. Yet in the eyes of a €200 million venture fund, a €15 million trade-sale exit is indistinguishable from zero. Understanding this [VC funding mismatch]({filename}/vc-funding-mismatch.md) is essential for Principal Investigators (PIs) and Technology Transfer Offices (TTOs) who want their technology to survive in the real world.
 
 ## Fund Math vs. the Reality of a Niche Scientific Instrument
 
@@ -35,6 +36,8 @@ Escaping the [startup trap]({filename}/startup_trap.md) requires matching the ca
 * **Leverage Non-Dilutive Grants + Early Customer NRE:** Combine targeted [non-dilutive deep tech grants]({filename}/funding-deep-tech-non-dilutive-grants.md) with paid advance orders from your first three reference laboratories.
 
 When you stop forcing a niche scientific instrument to masquerade as a Silicon Valley unicorn, you unlock its true potential: a profitable, self-sustaining instrument line that empowers researchers globally and delivers real financial returns from unit one.
+
+See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
 * [The VC Funding Mismatch for Deep Tech: Why Niche Hardware Needs a New Model]({filename}/vc-funding-mismatch.md)

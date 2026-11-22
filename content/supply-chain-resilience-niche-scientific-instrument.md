@@ -1,4 +1,5 @@
 Title: Supply Chain Resilience for Niche Scientific Instrument Manufacturing
+SEO_Title: Supply Chain Resilience for Niche Instrument Manufacturing
 Category: Engineering
 Tags: Supply Chain, BOM, Low-Volume Manufacturing, Niche Scientific Instrument
 CTA_Target: Engineering
@@ -8,7 +9,7 @@ Summary: When you only manufacture 25 systems a year, a single discontinued DAC 
 
 In high-volume electronics manufacturing, purchasing power is your shield. If you order 250,000 microcontrollers or custom optical filters a year, component distributors allocate dedicated buffer stock and notify your procurement team twelve months before an End-of-Life (EOL) transition. 
 
-When you are manufacturing a **niche scientific instrument** at a cadence of 20 to 50 units per year, you have zero leverage with global semiconductor foundries or catalog photonics conglomerates. You are buying components in quantities of 10 or 25 from Mouser, DigiKey, or specialized European Photonics catalogs. At this scale, a single out-of-stock low-noise ADC, a sudden 26-week lead time on a piezoelectric nanopositioner, or an unannounced firmware change in a third-party laser driver can halt your entire production line and freeze cash flow for two quarters. Building [supply chain resilience at low volume]({filename}/supply-chain-low-volume.md) is therefore not an administrative purchasing task—it is a core systems engineering discipline.
+When you are manufacturing a niche scientific instrument at a cadence of 20 to 50 units per year, you have zero leverage with global semiconductor foundries or catalog photonics conglomerates. You are buying components in quantities of 10 or 25 from Mouser, DigiKey, or specialized European Photonics catalogs. At this scale, a single out-of-stock low-noise ADC, a sudden 26-week lead time on a piezoelectric nanopositioner, or an unannounced firmware change in a third-party laser driver can halt your entire production line and freeze cash flow for two quarters. Building [supply chain resilience at low volume]({filename}/supply-chain-low-volume.md) is therefore not an administrative purchasing task—it is a core systems engineering discipline.
 
 ## Why Low-Volume BOMs Break a Niche Scientific Instrument
 
@@ -42,6 +43,8 @@ Before freezing the design of a niche scientific instrument for commercial relea
 * **Pre-buy 24 months of critical silicon:** If a high-precision analog IC costs $18 and you plan to ship 30 systems over two years, spend the $1,080 upfront to store 60 chips in a dry cabinet. The carrying cost is negligible compared to a PCB respin.
 * **Specify CE-marked industrial sub-assemblies:** Wherever possible, use DIN-rail industrial power supplies and pre-certified laser interlock modules with dual-source footprints to preserve your [low-volume manufacturing]({filename}/low-volume-manufacturing.md) velocity.
 * **Instrument supply health via telemetry:** Use [automated telemetry]({filename}/automated-telemetry-early-stage.md) in early customer deployments to track sub-component thermal drift and failure rates across batches, turning field data into proactive supplier quality control.
+
+Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 * [Supply Chain Strategies for Low-Volume Scientific Hardware]({filename}/supply-chain-low-volume.md)

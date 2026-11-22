@@ -10,7 +10,7 @@ The default advice usually follows immediately: *“You should spin this out. We
 
 On the surface, the VC-backed spin-off is the celebrated path of deep tech commercialization. But for the Principal Investigator (PI), embarking on this journey for a niche scientific instrument often leads to a severe, unspoken career toll. Before you pause your research to become a startup founder, it is critical to understand the time, equity, and focus you are about to trade for a market that venture capital is fundamentally not designed to support.
 
-### The Math Problem: Hardware vs. Hyper-Growth
+## The Math Problem: Hardware vs. Hyper-Growth
 
 Venture capital operates on a specific economic model: high failure rates offset by massive, outsized returns. To justify an investment, a VC needs a credible narrative that your company can reach a Total Addressable Market (TAM) of hundreds of millions, if not billions, of euros.
 
@@ -18,7 +18,7 @@ Deep tech scientific instruments rarely fit this profile. If you have built a hi
 
 However, a €2.5M/year hardware business is a "zombie" company to a VC. The moment you take venture funding, the pressure immediately shifts from building a reliable, CE-marked tool to artificially inflating your TAM. You are forced to pivot toward adjacent, unproven markets just to satisfy the growth mandate of your investors. 
 
-### Cost 1: The Destruction of Academic Focus
+## Cost 1: The Destruction of Academic Focus
 
 You spent a decade mastering complex physics, chemistry, or advanced packaging techniques. When you become the CEO or CTO of a spin-off, your daily responsibilities instantly change. 
 
@@ -30,13 +30,13 @@ Instead of writing high-impact papers or guiding the next generation of PhDs, yo
 
 Every hour spent optimizing supply chains or chasing a €500k seed round is an hour stolen from your lab. For many PIs, the spin-off becomes a multi-year career diversion that stalls their academic trajectory.
 
-### Cost 2: Extreme Dilution
+## Cost 2: Extreme Dilution
 
 Hardware is notoriously capital-intensive. To transition an academic prototype into a commercial product, you need to fund the "Platform Tax"—engineering the power backplanes, the Python/PyQt software architecture, the EMI shielding, and the CE-marking process. 
 
 Because niche hardware scales slowly, early-stage spin-offs are forced to raise multiple small rounds of funding just to keep the lights on during this lengthy R&D phase. Between the university taking its initial IP equity stake, early angel investors, and a Seed VC, the founding researchers are often heavily diluted before the first commercial unit is ever sold. You take on 100% of the operational stress for a rapidly shrinking piece of the pie.
 
-### The Alternative: Stay in the Lab, Sell the Asset
+## The Alternative: Stay in the Lab, Sell the Asset
 
 The academic spin-off should not be the only vehicle for valorisation. If your goal is to see your invention adopted globally and to fulfill your grant mandates, you need a commercialization pathway that does not require you to become a CEO.
 
@@ -47,5 +47,7 @@ This is the exact gap the centralized product studio model fills. Instead of lau
 
 Your lab’s breakthroughs deserve to reach the commercial market, but they shouldn't require sacrificing your academic career to get there. Keep your focus on the next big paper, and let a dedicated engine handle the industrialization.
 
-### Related Reading
+Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
+
+## Related Reading
 * [How the "Startup Trap" Feeds the Tech Trap in Scientific Hardware]({filename}/how-startup-trap-feeds-tech-trap-scientific-hardware.md)
