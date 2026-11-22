@@ -15,8 +15,9 @@
     <title>{% block title %}{% if page %}{{ page.seo_title if page.seo_title else (page.title ~ ' - ' ~ SITENAME) }}{% else %}{{ SITENAME }}{% endif %}{% endblock title %}</title>
     
     <!-- SEO Meta Tags -->
+    {% block robots %}{% endblock robots %}
     <meta name="description" content="{% block description %}{% if article %}{{ article.summary|striptags|replace('\n', ' ')|truncate(155, False, '...')|e }}{% elif page %}{{ page.summary|striptags|replace('\n', ' ')|truncate(155, False, '...')|e }}{% else %}Venturi Labs transforms niche academic lab inventions into CE-marked scientific instruments. Commercialize deep tech hardware without the startup trap.{% endif %}{% endblock description %}" />
-    <link rel="canonical" href="{{ SITEURL }}/{% block canonical %}{{ article.url if article else page.url if page else '' }}{% endblock canonical %}" />
+    {% block canonical_tag %}<link rel="canonical" href="{{ SITEURL }}/{% block canonical %}{{ article.url if article else page.url if page else '' }}{% endblock canonical %}" />{% endblock canonical_tag %}
     
     <!-- Open Graph Tags -->
     <meta property="og:title" content="{% block og_title %}{% if article %}{{ (article.seo_title or article.title)|striptags|e }}{% elif page %}{{ (page.seo_title if page.seo_title else (page.title ~ ' - ' ~ SITENAME))|striptags|e }}{% else %}{{ SITENAME }}{% endif %}{% endblock %}" />

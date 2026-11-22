@@ -1,5 +1,5 @@
 # Cloudflare Pages Redirects (301 Permanent)
-# Note: Configure apex -> www redirect (venturi-labs.eu -> www.venturi-labs.eu) in Cloudflare Dashboard > Rules > Redirect Rules.
+# Note: Apex -> www redirect (venturi-labs.eu -> www.venturi-labs.eu) is live via Cloudflare Dashboard.
 
 # 1. Retired Pelican duplicate homepage pagination
 /index2.html / 301
@@ -28,19 +28,31 @@
 /category/ttos.html /category/ttos/ 301
 /category/ttos2.html /category/ttos/ 301
 
-# 3. Consolidated duplicate/cannibalized articles -> canonical pillars
+# 3. Consolidated duplicate/cannibalized articles -> canonical pillars (both with and without trailing slash)
 /nwo-phase-1-budget /how-to-budget-an-nwo-take-off-grant-for-physical-hardware/ 301
+/nwo-phase-1-budget/ /how-to-budget-an-nwo-take-off-grant-for-physical-hardware/ 301
 /structuring-the-impact-pathway-in-horizon-europe-hardware-proposals /write-horizon-impact/ 301
+/structuring-the-impact-pathway-in-horizon-europe-hardware-proposals/ /write-horizon-impact/ 301
 /pricing-niche-hardware /how-to-price-niche-scientific-instrument/ 301
+/pricing-niche-hardware/ /how-to-price-niche-scientific-instrument/ 301
 /supply-chain-low-volume /supply-chain-resilience-niche-scientific-instrument/ 301
+/supply-chain-low-volume/ /supply-chain-resilience-niche-scientific-instrument/ 301
 /recurring-revenue-models-niche-scientific-instrument /recurring-revenue-hardware/ 301
+/recurring-revenue-models-niche-scientific-instrument/ /recurring-revenue-hardware/ 301
 /market-sizing-niche-scientific-instrument-tam /market-analysis-trap-generic-tam/ 301
+/market-sizing-niche-scientific-instrument-tam/ /market-analysis-trap-generic-tam/ 301
 /asset-carve-out-model-niche-scientific-instrument-ip /asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments/ 301
+/asset-carve-out-model-niche-scientific-instrument-ip/ /asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments/ 301
 /why-vc-misunderstands-niche-scientific-instrument-market /startup-trap/ 301
+/why-vc-misunderstands-niche-scientific-instrument-market/ /startup-trap/ 301
 /high-friction-vc /startup-trap/ 301
+/high-friction-vc/ /startup-trap/ 301
 /stopping-the-deep-tech-brain-drain-a-strategic-imperative-for-regional-ecosystems /the-deep-tech-brain-drain-why-europe-loses-its-best-hardware-engineers-to-software/ 301
+/stopping-the-deep-tech-brain-drain-a-strategic-imperative-for-regional-ecosystems/ /the-deep-tech-brain-drain-why-europe-loses-its-best-hardware-engineers-to-software/ 301
 /trl-4-tech-trap-academic-hardware-dies-on-bench /bench-trap/ 301
+/trl-4-tech-trap-academic-hardware-dies-on-bench/ /bench-trap/ 301
 /ce-marking-checklist /ce-marking-requirements/ 301
+/ce-marking-checklist/ /ce-marking-requirements/ 301
 
 # 4. Retired thin author & tag archive pages -> Resources hub
 /author/* /resources/ 301

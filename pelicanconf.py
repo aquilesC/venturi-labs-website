@@ -2,9 +2,10 @@ AUTHOR = 'Aquiles'
 SITENAME = 'Venturi Labs'
 SITEURL = 'https://www.venturi-labs.eu'
 
-DIRECT_TEMPLATES = ['index', 'sitemap', 'resources']
+DIRECT_TEMPLATES = ['index', 'sitemap', 'resources', 'notfound']
 SITEMAP_SAVE_AS = 'sitemap.xml'
 RESOURCES_SAVE_AS = 'resources/index.html'
+NOTFOUND_SAVE_AS = '404.html'
 
 MENUITEMS = (
     ('Resources', '/resources/'),
