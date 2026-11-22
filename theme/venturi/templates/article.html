@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}{{ article.title }} - {{ SITENAME }}{% endblock title %}
+{% block title %}{% if article.seo_title %}{{ article.seo_title }}{% elif article.title|striptags|length <= 45 %}{{ article.title|striptags }} | {{ SITENAME }}{% else %}{{ article.title|striptags }}{% endif %}{% endblock title %}
 
 {% block structured_data %}
 <!-- Article / TechArticle JSON-LD Schema -->
@@ -8,13 +8,13 @@
 {
     "@context": "https://schema.org",
     "@type": "{% if article.category|string == 'Engineering' %}TechArticle{% else %}Article{% endif %}",
-    "headline": "{{ article.title|striptags|e }}",
-    "description": "{{ article.summary|striptags|truncate(200)|e }}",
-    "datePublished": "{{ article.date.isoformat() }}",
+    "headline": {{ article.title|striptags|tojson }},
+    "description": {{ article.summary|striptags|replace('\n', ' ')|truncate(200, False, '...')|tojson }},
+    "datePublished": {{ article.date.isoformat()|tojson }},
     {% if article.modified %}
-    "dateModified": "{{ article.modified.isoformat() }}",
+    "dateModified": {{ article.modified.isoformat()|tojson }},
     {% else %}
-    "dateModified": "{{ article.date.isoformat() }}",
+    "dateModified": {{ article.date.isoformat()|tojson }},
     {% endif %}
     "author": {
         "@type": "Person",
@@ -32,20 +32,22 @@
     },
     "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "{{ SITEURL }}/{{ article.url }}"
+        "@id": {{ (SITEURL ~ '/' ~ article.url)|tojson }}
     },
     {% if article.image %}
-    "image": "{{ SITEURL }}/{{ article.image }}",
+    "image": {{ (SITEURL ~ '/' ~ article.image)|tojson }},
     {% else %}
     "image": "https://www.venturi-labs.eu/theme/venturi_logo.jpg",
     {% endif %}
-    "articleSection": "{{ article.category }}",
+    "articleSection": {{ (article.category|string)|tojson }},
     {% if article.tags %}
-    "keywords": "{{ article.tags|join(', ')|e }}",
+    "keywords": {{ article.tags|map('string')|join(', ')|tojson }},
     {% endif %}
     {% if article.category|string == 'Engineering' %}
     "proficiencyLevel": "Expert",
-    "dependencies": "Python, PyQt, Hardware Abstraction Layer",
+    {% if article.dependencies %}
+    "dependencies": {{ article.dependencies|tojson }},
+    {% endif %}
     {% endif %}
     "inLanguage": "en",
     "isAccessibleForFree": true
@@ -62,25 +64,25 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Resources",
-            "item": "{{ SITEURL }}/resources/"
+            "item": {{ (SITEURL ~ '/resources/')|tojson }}
         },
         {% if article.category %}
         {
             "@type": "ListItem",
             "position": 2,
-            "name": "{{ article.category }}",
-            "item": "{{ SITEURL }}/{{ article.category.url }}"
+            "name": {{ (article.category|string)|tojson }},
+            "item": {{ (SITEURL ~ '/' ~ article.category.url)|tojson }}
         },
         {
             "@type": "ListItem",
             "position": 3,
-            "name": "{{ article.title|striptags|e }}"
+            "name": {{ article.title|striptags|tojson }}
         }
         {% else %}
         {
             "@type": "ListItem",
             "position": 2,
-            "name": "{{ article.title|striptags|e }}"
+            "name": {{ article.title|striptags|tojson }}
         }
         {% endif %}
     ]
@@ -94,8 +96,8 @@
     <header class="pt-24 pb-12 bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <!-- Breadcrumbs -->
-            <nav class="mb-8 font-mono text-sm text-slate-500 dark:text-slate-400">
-                <a href="{{ SITEURL }}/resources" class="hover:text-venturi-cyan transition-colors">Resources</a> 
+            <nav aria-label="Breadcrumb" class="mb-8 font-mono text-sm text-slate-500 dark:text-slate-400">
+                <a href="{{ SITEURL }}/resources/" class="hover:text-venturi-cyan transition-colors">Resources</a> 
                 <span class="mx-2">/</span> 
                 {% if article.category %}
                 <a href="{{ SITEURL }}/{{ article.category.url }}" class="hover:text-venturi-cyan transition-colors">{{ article.category }}</a>
@@ -118,9 +120,9 @@
                 {% endif %}
                 {% if article.tags %}
                 <span class="mx-3">•</span>
-                <div class="flex gap-2">
+                <div class="flex flex-wrap gap-2">
                     {% for tag in article.tags %}
-                    <a href="{{ SITEURL }}/{{ tag.url }}" class="hover:text-venturi-cyan">#{{ tag }}</a>
+                    <span class="text-slate-500 dark:text-slate-400">#{{ tag }}</span>
                     {% endfor %}
                 </div>
                 {% endif %}
@@ -129,7 +131,7 @@
     </header>
 
     <!-- 2. The Content Body -->
-    <main class="py-16 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="py-16 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Prose styling with specified overrides -->
         <article class="venturi-prose max-w-none">
             {{ article.content }}
@@ -139,10 +141,10 @@
         {% if article.author|string == 'Aquiles' %}
         <div class="mt-12 bg-white dark:bg-slate-800 rounded-lg p-6 border border-slate-200 dark:border-slate-700 flex flex-col md:flex-row items-center md:items-start gap-6 shadow-sm">
             <div class="flex-shrink-0">
-                <img src="{{ SITEURL }}/theme/Aquiles_Carattino.jpg" alt="Aquiles Carattino" class="w-16 h-16 rounded-full object-cover shadow-sm border border-slate-200 dark:border-slate-700" loading="lazy" />
+                <img src="{{ SITEURL }}/theme/Aquiles_Carattino.webp" alt="Aquiles Carattino" width="64" height="64" decoding="async" class="w-16 h-16 rounded-full object-cover shadow-sm border border-slate-200 dark:border-slate-700" loading="lazy" />
             </div>
             <div>
-                <h4 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Aquiles Carattino</h4>
+                <p class="text-xl font-bold text-slate-900 dark:text-white mb-2">Aquiles Carattino</p>
                 <p class="text-slate-600 dark:text-slate-400 mb-4 text-sm leading-relaxed">
                     Entrepreneurial physicist, passionate about building products, companies and teams. With a decade of deep-tech experience, I strive to bring innovations to market, making sure the path from science to products is not lost in translation.
                 </p>
@@ -153,33 +155,33 @@
             </div>
         </div>
         {% endif %}
-    </main>
+    </div>
 
     <!-- 3. Dynamic Bottom CTA -->
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
-        {% if article.category|string == 'Researchers' %}
+        {% if article.category|string in ['Researchers', 'Grants & Funding'] %}
         <div class="bg-slate-100 dark:bg-slate-800 rounded-lg p-8 border border-slate-200 dark:border-slate-700 text-center shadow-lg">
-            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Discuss Your Next NWO Grant Proposal</h3>
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Discuss Your Next NWO or Horizon Europe Proposal</h2>
             <p class="text-slate-600 dark:text-slate-300 mb-6">Need a reliable commercialization partner to strengthen the valorisation section of your proposal? Let's talk.</p>
-            <a href="{{ SITEURL }}/researchers" class="inline-block px-6 py-3 bg-cyan-500 text-slate-900 font-bold rounded hover:bg-cyan-400 transition-colors">Learn More for PIs</a>
+            <a href="{{ SITEURL }}/researchers/" class="inline-block px-6 py-3 bg-cyan-500 text-slate-900 font-bold rounded hover:bg-cyan-400 transition-colors">Learn More for PIs</a>
         </div>
-        {% elif article.category|string == 'TTOs' %}
+        {% elif article.category|string in ['TTOs', 'Insights'] %}
         <div class="bg-emerald-50 dark:bg-emerald-900/20 rounded-lg p-8 border border-emerald-200 dark:border-emerald-800/50 text-center shadow-lg">
-            <h3 class="text-2xl font-bold text-emerald-900 dark:text-emerald-100 mb-4">Portfolio Review for Hard-to-Place IP</h3>
+            <h2 class="text-2xl font-bold text-emerald-900 dark:text-emerald-100 mb-4">Portfolio Review for Hard-to-Place IP</h2>
             <p class="text-emerald-700 dark:text-emerald-200/80 mb-6">Have un-licensed hardware patents gathering dust? We analyze portfolios for viable productization candidates.</p>
-            <a href="{{ SITEURL }}/universities" class="inline-block px-6 py-3 bg-emerald-600 dark:bg-emerald-500 text-white font-bold rounded hover:bg-emerald-500 dark:hover:bg-emerald-400 transition-colors">See TTO Services</a>
+            <a href="{{ SITEURL }}/universities/" class="inline-block px-6 py-3 bg-emerald-600 dark:bg-emerald-500 text-white font-bold rounded hover:bg-emerald-500 dark:hover:bg-emerald-400 transition-colors">See TTO Services</a>
         </div>
         {% elif article.category|string == 'Engineering' %}
         <div class="bg-indigo-50 dark:bg-indigo-900/20 rounded-lg p-8 border border-indigo-200 dark:border-indigo-800/50 text-center shadow-lg">
-            <h3 class="text-2xl font-bold text-indigo-900 dark:text-indigo-100 mb-4">Discuss Technical Collaboration</h3>
+            <h2 class="text-2xl font-bold text-indigo-900 dark:text-indigo-100 mb-4">Discuss Technical Collaboration</h2>
             <p class="text-indigo-700 dark:text-indigo-200/80 mb-6">Are you building custom instrumentation and hitting a scaling wall? Leverage our unified hardware abstraction layers.</p>
-            <a href="{{ SITEURL }}/platform" class="inline-block px-6 py-3 bg-indigo-600 dark:bg-architecture-indigo text-white font-bold rounded hover:bg-indigo-500 transition-colors">Explore Our Platform</a>
+            <a href="{{ SITEURL }}/platform/" class="inline-block px-6 py-3 bg-indigo-600 dark:bg-architecture-indigo text-white font-bold rounded hover:bg-indigo-500 transition-colors">Explore Our Platform</a>
         </div>
         {% else %}
         <div class="bg-slate-100 dark:bg-slate-800 rounded-lg p-8 border border-slate-200 dark:border-slate-700 text-center shadow-lg">
-            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Ready to Accelerate Your Deep Tech?</h3>
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Ready to Accelerate Your Deep Tech?</h2>
             <p class="text-slate-600 dark:text-slate-300 mb-6">Get in touch with Venturi Labs to discuss productization, engineering, and bringing your technology to market.</p>
-            <a href="{{ SITEURL }}/contact" class="inline-block px-6 py-3 border border-slate-400 dark:border-slate-600 text-slate-800 dark:text-white font-bold rounded hover:bg-slate-200 dark:hover:bg-slate-700 hover:border-slate-500 transition-colors">Contact Us</a>
+            <a href="{{ SITEURL }}/contact/" class="inline-block px-6 py-3 border border-slate-400 dark:border-slate-600 text-slate-800 dark:text-white font-bold rounded hover:bg-slate-200 dark:hover:bg-slate-700 hover:border-slate-500 transition-colors">Contact Us</a>
         </div>
         {% endif %}
     </div>

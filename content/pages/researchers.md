@@ -1,5 +1,6 @@
 Title: Researchers
+SEO_Title: Commercialize Lab Instruments Without a Startup | Venturi
 Slug: researchers
 Template: page_researchers
-Summary: Principal Investigators can secure grant funding and commercialize their lab tools without becoming a CEO. Partner with Venturi Labs.
-Tags: Principal Investigator, Deep Tech, Commercialization, Academic Research, Lab Tools
+Date: 2026-11-22
+Summary: Principal Investigators: turn lab prototypes into CE-marked commercial instruments, win NWO/Horizon grants, and receive Serial #001 back in your lab.

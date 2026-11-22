@@ -1,5 +1,47 @@
 {% extends "base.html" %}
 
+{% block structured_data %}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Valorisation-as-a-Service for Tech Transfer Offices",
+    "serviceType": "Deep Tech Hardware Productization & IP Licensing",
+    "provider": {
+        "@type": "Organization",
+        "name": "Venturi Labs",
+        "url": "https://www.venturi-labs.eu"
+    },
+    "areaServed": "Europe",
+    "audience": {
+        "@type": "Audience",
+        "audienceType": "University Technology Transfer Offices (TTOs)"
+    },
+    "url": "https://www.venturi-labs.eu/universities/",
+    "description": "Alternative to university spin-offs for monetizing niche scientific instrument IP through licensing, asset carve-outs, and centralized productization."
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.venturi-labs.eu/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Universities"
+        }
+    ]
+}
+</script>
+{% endblock structured_data %}
+
 {% block content %}
 <!-- SECTION 1: THE HERO -->
 <section class="relative pt-32 pb-24 border-b border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900">
@@ -17,7 +59,7 @@
                 We partner with Tech Transfer Offices to monetize the "long tail" of deep tech instrumentation IP. Achieve your societal impact KPIs without forcing your top researchers to abandon academia for a startup.
             </p>
             <div class="flex flex-col sm:flex-row gap-4">
-                <a href="{{ SITEURL }}/contact" class="inline-flex justify-center items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-cyan-700 hover:bg-cyan-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-venturi-cyan transition-colors">
+                <a href="{{ SITEURL }}/contact/" class="inline-flex justify-center items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-cyan-700 hover:bg-cyan-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-venturi-cyan transition-colors">
                     Schedule a Portfolio Review
                 </a>
                 <a href="#licensing" class="inline-flex justify-center items-center px-6 py-3 border border-slate-300 dark:border-slate-700 text-base font-medium rounded-md text-slate-700 dark:text-slate-300 bg-transparent hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-slate-500 transition-colors">
@@ -201,7 +243,7 @@
             <p class="text-lg text-slate-600 dark:text-slate-300 mb-10 max-w-2xl mx-auto">
                 We are currently sourcing candidates for our next productization cycles. Let us review your instrumentation portfolio to identify immediate candidates for the Venturi Engine.
             </p>
-            <a href="{{ SITEURL }}/contact" class="inline-flex justify-center items-center px-8 py-4 border border-transparent text-lg font-medium rounded-md text-white bg-cyan-700 hover:bg-cyan-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-venturi-cyan transition-colors">
+            <a href="{{ SITEURL }}/contact/" class="inline-flex justify-center items-center px-8 py-4 border border-transparent text-lg font-medium rounded-md text-white bg-cyan-700 hover:bg-cyan-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-venturi-cyan transition-colors">
                 Schedule a Portfolio Review
             </a>
         </div>

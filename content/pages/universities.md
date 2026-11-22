@@ -1,5 +1,6 @@
 Title: Universities
+SEO_Title: Hardware Valorisation Partner for TTOs | Venturi Labs
 Slug: universities
 Template: page_universities
-Summary: Venturi Labs helps Tech Transfer Offices monetize their IP portfolio without the startup trap. We commercialize your deep tech lab inventions.
-Tags: Tech Transfer, IP Valorisation, University Patents, Commercialization, Deep Tech
+Date: 2026-11-22
+Summary: Alternatives to university spin-offs for Tech Transfer Offices. Monetize niche lab hardware IP via asset carve-outs and CE-marked productization.

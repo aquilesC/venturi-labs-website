@@ -1,7 +1,49 @@
 {% extends "base.html" %}
+{% block title %}Deep Tech Hardware & Valorisation Guides | {{ SITENAME }}{% endblock title %}
+{% block description %}Curated guides, technical blueprints, and funding playbooks for commercializing scientific instruments, CE marking, NWO grants, and TTO valorisation.{% endblock description %}
 {% block canonical %}resources/{% endblock canonical %}
+{% block og_title %}Deep Tech Hardware & Valorisation Guides | {{ SITENAME }}{% endblock og_title %}
+{% block og_description %}Curated guides, technical blueprints, and funding playbooks for commercializing scientific instruments, CE marking, NWO grants, and TTO valorisation.{% endblock og_description %}
+{% block og_url %}resources/{% endblock og_url %}
+{% block tw_title %}Deep Tech Hardware & Valorisation Guides | {{ SITENAME }}{% endblock tw_title %}
+{% block tw_description %}Curated guides, technical blueprints, and funding playbooks for commercializing scientific instruments, CE marking, NWO grants, and TTO valorisation.{% endblock tw_description %}
 
-{% block title %}Resources - {{ SITENAME }}{% endblock title %}
+{% block structured_data %}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Deep Tech Commercialization & Engineering Resources",
+    "description": "Curated guides, technical blueprints, and funding playbooks for commercializing scientific instruments, CE marking, NWO grants, and TTO valorisation.",
+    "url": "https://www.venturi-labs.eu/resources/",
+    "inLanguage": "en",
+    "isPartOf": {
+        "@type": "WebSite",
+        "name": "Venturi Labs",
+        "url": "https://www.venturi-labs.eu/"
+    }
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.venturi-labs.eu/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources"
+        }
+    ]
+}
+</script>
+{% endblock structured_data %}
 
 {% block content %}
 <!-- 1. The Hero -->
@@ -19,7 +61,21 @@
     </div>
 </section>
 
-<!-- 2. The Category Filter/Navigation -->
+<!-- 2. Curated Category Hubs -->
+<section class="py-5 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Curated categories" class="flex flex-wrap items-center gap-3 font-mono text-xs sm:text-sm">
+            <span class="text-slate-600 dark:text-slate-400 font-bold uppercase tracking-wider mr-2">Browse by Topic:</span>
+            {% for cat, cat_arts in categories %}
+            <a href="{{ SITEURL }}/{{ cat.url }}" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-venturi-cyan hover:text-venturi-cyan transition-colors">
+                {{ cat }} <span class="opacity-70">({{ cat_arts|length }})</span>
+            </a>
+            {% endfor %}
+        </nav>
+    </div>
+</section>
+
+<!-- 3. The Audience Filter/Navigation -->
 <section class="py-6 bg-slate-50 border-b border-slate-200 dark:bg-slate-900/50 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-wrap items-center gap-4 font-mono text-sm" id="audience-filters">
@@ -33,7 +89,7 @@
     </div>
 </section>
 
-<!-- 3. The Article Grid -->
+<!-- 4. The Article Grid -->
 <section class="py-16 bg-slate-50 dark:bg-slate-900/50 min-h-[50vh]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="articles-grid">
@@ -46,7 +102,7 @@
                         {% elif article.category|string == 'TTOs' %}text-ecosystem-emerald
                         {% elif article.category|string == 'Engineering' %}text-architecture-indigo
                         {% else %}text-slate-600 dark:text-slate-400{% endif %}">
-                        {{ article.category }}
+                        <a href="{{ SITEURL }}/{{ article.category.url }}" class="hover:underline">{{ article.category }}</a>
                     </div>
                     
                     <!-- Title -->

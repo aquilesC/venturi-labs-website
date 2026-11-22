@@ -1,5 +1,43 @@
 {% extends "base.html" %}
 
+{% block structured_data %}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Venturi Science Breadboard & Hardware Abstraction Platform",
+    "serviceType": "Modular Scientific Instrument Engineering Platform",
+    "provider": {
+        "@type": "Organization",
+        "name": "Venturi Labs",
+        "url": "https://www.venturi-labs.eu"
+    },
+    "areaServed": "Europe",
+    "url": "https://www.venturi-labs.eu/platform/",
+    "description": "Standardized modular enclosures, Python/PyQt Hardware Abstraction Layer, shared supply chain, and CE-marking frameworks for low-volume scientific instrumentation."
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.venturi-labs.eu/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Platform"
+        }
+    ]
+}
+</script>
+{% endblock structured_data %}
+
 {% block content %}
 <!-- SECTION 1: THE HERO -->
 <section class="on-dark relative pt-32 pb-24 bg-slate-900 border-b border-slate-800 overflow-hidden">
@@ -15,7 +53,7 @@
                 We eradicate the "Platform Tax" of niche instrumentation. By compounding our hardware capabilities, supply chains, and design frameworks, we cut physical R&amp;D time in half.
             </p>
             <div class="flex flex-col sm:flex-row gap-4">
-                <a href="{{ SITEURL }}/contact" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-cyan-700 hover:bg-cyan-800 transition-colors">
+                <a href="{{ SITEURL }}/contact/" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-cyan-700 hover:bg-cyan-800 transition-colors">
                     Discuss Technical Collaboration
                 </a>
                 <a href="#engineering-specs" class="inline-flex items-center justify-center px-6 py-3 border border-slate-600 text-base font-medium rounded-md text-slate-300 hover:text-white hover:border-slate-400 transition-colors">

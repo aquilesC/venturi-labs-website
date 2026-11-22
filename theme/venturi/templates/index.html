@@ -1,6 +1,25 @@
 {% extends "base.html" %}
 
-{% block title %}Venturi Labs | Deep Tech Commercialization & Productization{% endblock title %}
+{% block title %}Scientific Instrument Productization Studio | {{ SITENAME }}{% endblock title %}
+{% block og_title %}Scientific Instrument Productization Studio | {{ SITENAME }}{% endblock og_title %}
+{% block tw_title %}Scientific Instrument Productization Studio | {{ SITENAME }}{% endblock tw_title %}
+
+{% block structured_data %}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Venturi Labs",
+    "url": "https://www.venturi-labs.eu/",
+    "inLanguage": "en",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Venturi Labs",
+        "url": "https://www.venturi-labs.eu"
+    }
+}
+</script>
+{% endblock structured_data %}
 
 {% block content %}
 <!-- Section 1: The Hero -->
@@ -13,10 +32,10 @@
             We bridge the scientific impact gap by transforming niche, trans-disciplinary lab inventions into professional, CE-marked instruments. No startup required.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <a href="{{ SITEURL }}/contact" class="px-6 py-3 bg-cyan-700 text-white font-medium rounded hover:bg-cyan-800 transition-colors w-full sm:w-auto">
+            <a href="{{ SITEURL }}/contact/" class="px-6 py-3 bg-cyan-700 text-white font-medium rounded hover:bg-cyan-800 transition-colors w-full sm:w-auto">
                 Partner with Venturi
             </a>
-            <a href="{{ SITEURL }}/platform" class="px-6 py-3 border border-slate-300 dark:border-slate-700 rounded text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors font-medium w-full sm:w-auto">
+            <a href="{{ SITEURL }}/platform/" class="px-6 py-3 border border-slate-300 dark:border-slate-700 rounded text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors font-medium w-full sm:w-auto">
                 Explore the Architecture
             </a>
         </div>
@@ -128,7 +147,7 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             
             <!-- Card 1 -->
-            <a href="{{ SITEURL }}/universities" class="group block p-8 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded hover:border-venturi-cyan transition-all duration-150 ease-out hover:-translate-y-1 shadow-sm hover:shadow-md">
+            <a href="{{ SITEURL }}/universities/" class="group block p-8 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded hover:border-venturi-cyan transition-all duration-150 ease-out hover:-translate-y-1 shadow-sm hover:shadow-md">
                 <div class="mb-4 text-xs font-mono text-venturi-cyan tracking-wide">// VALORISATION-AS-A-SERVICE</div>
                 <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-venturi-cyan transition-colors">For Tech Transfer Offices (TTOs)</h3>
                 <p class="text-slate-600 dark:text-slate-400 text-sm mb-8 leading-relaxed">
@@ -140,7 +159,7 @@
             </a>
             
             <!-- Card 2 -->
-            <a href="{{ SITEURL }}/researchers" class="group block p-8 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded hover:border-venturi-cyan transition-all duration-150 ease-out hover:-translate-y-1 shadow-sm hover:shadow-md">
+            <a href="{{ SITEURL }}/researchers/" class="group block p-8 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded hover:border-venturi-cyan transition-all duration-150 ease-out hover:-translate-y-1 shadow-sm hover:shadow-md">
                 <div class="mb-4 text-xs font-mono text-venturi-cyan tracking-wide">// SCIENTIST, NOT A CEO</div>
                 <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-venturi-cyan transition-colors">For Principal Investigators</h3>
                 <p class="text-slate-600 dark:text-slate-400 text-sm mb-8 leading-relaxed">
@@ -152,7 +171,7 @@
             </a>
             
             <!-- Card 3 -->
-            <a href="{{ SITEURL }}/platform" class="group block p-8 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded hover:border-venturi-cyan transition-all duration-150 ease-out hover:-translate-y-1 shadow-sm hover:shadow-md">
+            <a href="{{ SITEURL }}/platform/" class="group block p-8 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded hover:border-venturi-cyan transition-all duration-150 ease-out hover:-translate-y-1 shadow-sm hover:shadow-md">
                 <div class="mb-4 text-xs font-mono text-venturi-cyan tracking-wide">// ERADICATING SUPPORT DEBT</div>
                 <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-venturi-cyan transition-colors">The Engineering Platform</h3>
                 <p class="text-slate-600 dark:text-slate-400 text-sm mb-8 leading-relaxed">

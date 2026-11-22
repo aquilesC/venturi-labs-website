@@ -70,7 +70,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 let visibleCount = 0;
 
                 articles.forEach(article => {
-                    if (target === 'all' || article.getAttribute('data-cta-target') === target) {
+                    const targets = (article.getAttribute('data-cta-target') || '')
+                        .split(',')
+                        .map(t => t.trim());
+                    if (target === 'all' || targets.includes(target)) {
                         article.style.display = 'flex';
                         visibleCount++;
                     } else {

@@ -16,6 +16,13 @@
     <lastmod>{{ page.modified|strftime('%Y-%m-%d') if page.modified else page.date|strftime('%Y-%m-%d') if page.date else latest_date }}</lastmod>
   </url>
 {% endfor %}
+{% for category, cat_articles in categories %}
+{% set cat_latest = cat_articles[0] if cat_articles else none %}
+  <url>
+    <loc>{{ SITEURL }}/{{ category.url }}</loc>
+    <lastmod>{{ cat_latest.modified|strftime('%Y-%m-%d') if cat_latest and cat_latest.modified else cat_latest.date|strftime('%Y-%m-%d') if cat_latest and cat_latest.date else latest_date }}</lastmod>
+  </url>
+{% endfor %}
 {% for article in articles %}
   <url>
     <loc>{{ SITEURL }}/{{ article.url }}</loc>

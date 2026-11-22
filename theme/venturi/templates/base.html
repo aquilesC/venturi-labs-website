@@ -12,16 +12,15 @@
 </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{% block title %}{{ (page.title ~ ' - ' ~ SITENAME) if page else SITENAME }}{% endblock title %}</title>
+    <title>{% block title %}{% if page %}{{ page.seo_title if page.seo_title else (page.title ~ ' - ' ~ SITENAME) }}{% else %}{{ SITENAME }}{% endif %}{% endblock title %}</title>
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="{% block description %}{{ article.summary|striptags|e if article else page.summary|striptags|e if page else 'Venturi Labs transforms niche academic lab inventions into professional, commercially available instruments. Accelerate deep tech commercialization without the startup trap.' }}{% endblock description %}" />
-    <meta name="keywords" content="{% block keywords %}{{ article.tags|join(', ')|e if article and article.tags else page.tags|e if page and page.tags else 'Deep Tech, Commercialization, TTO, Principal Investigators, Lab Instruments' }}{% endblock keywords %}" />
+    <meta name="description" content="{% block description %}{% if article %}{{ article.summary|striptags|replace('\n', ' ')|truncate(155, False, '...')|e }}{% elif page %}{{ page.summary|striptags|replace('\n', ' ')|truncate(155, False, '...')|e }}{% else %}Venturi Labs transforms niche academic lab inventions into CE-marked scientific instruments. Commercialize deep tech hardware without the startup trap.{% endif %}{% endblock description %}" />
     <link rel="canonical" href="{{ SITEURL }}/{% block canonical %}{{ article.url if article else page.url if page else '' }}{% endblock canonical %}" />
     
     <!-- Open Graph Tags -->
-    <meta property="og:title" content="{% block og_title %}{{ (article.title|striptags|e ~ ' - ' ~ SITENAME) if article else (page.title|striptags|e ~ ' - ' ~ SITENAME) if page else SITENAME }}{% endblock %}" />
-    <meta property="og:description" content="{% block og_description %}{{ article.summary|striptags|e if article else page.summary|striptags|e if page else 'Venturi Labs transforms niche academic lab inventions into professional, commercially available instruments. Accelerate deep tech commercialization without the startup trap.' }}{% endblock %}" />
+    <meta property="og:title" content="{% block og_title %}{% if article %}{{ (article.seo_title or article.title)|striptags|e }}{% elif page %}{{ (page.seo_title if page.seo_title else (page.title ~ ' - ' ~ SITENAME))|striptags|e }}{% else %}{{ SITENAME }}{% endif %}{% endblock %}" />
+    <meta property="og:description" content="{% block og_description %}{% if article %}{{ article.summary|striptags|replace('\n', ' ')|truncate(155, False, '...')|e }}{% elif page %}{{ page.summary|striptags|replace('\n', ' ')|truncate(155, False, '...')|e }}{% else %}Venturi Labs transforms niche academic lab inventions into CE-marked scientific instruments. Commercialize deep tech hardware without the startup trap.{% endif %}{% endblock %}" />
     <meta property="og:url" content="{{ SITEURL }}/{% block og_url %}{{ article.url if article else page.url if page else '' }}{% endblock %}" />
     <meta property="og:type" content="{% block og_type %}{{ 'article' if article else 'website' }}{% endblock %}" />
     <meta property="og:image" content="{{ SITEURL }}/{% block og_image %}{{ article.image if article and article.image else page.image if page and page.image else 'theme/venturi_logo.jpg' }}{% endblock %}" />
@@ -29,8 +28,8 @@
     
     <!-- Twitter Card Tags -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="{% block tw_title %}{{ (article.title|striptags|e ~ ' - ' ~ SITENAME) if article else (page.title|striptags|e ~ ' - ' ~ SITENAME) if page else SITENAME }}{% endblock %}" />
-    <meta name="twitter:description" content="{% block tw_description %}{{ article.summary|striptags|e if article else page.summary|striptags|e if page else 'Venturi Labs transforms niche academic lab inventions into professional, commercially available instruments. Accelerate deep tech commercialization without the startup trap.' }}{% endblock %}" />
+    <meta name="twitter:title" content="{% block tw_title %}{% if article %}{{ (article.seo_title or article.title)|striptags|e }}{% elif page %}{{ (page.seo_title if page.seo_title else (page.title ~ ' - ' ~ SITENAME))|striptags|e }}{% else %}{{ SITENAME }}{% endif %}{% endblock %}" />
+    <meta name="twitter:description" content="{% block tw_description %}{% if article %}{{ article.summary|striptags|replace('\n', ' ')|truncate(155, False, '...')|e }}{% elif page %}{{ page.summary|striptags|replace('\n', ' ')|truncate(155, False, '...')|e }}{% else %}Venturi Labs transforms niche academic lab inventions into CE-marked scientific instruments. Commercialize deep tech hardware without the startup trap.{% endif %}{% endblock %}" />
     <meta name="twitter:image" content="{{ SITEURL }}/{% block tw_image %}{{ article.image if article and article.image else page.image if page and page.image else 'theme/venturi_logo.jpg' }}{% endblock %}" />
     
     <!-- Favicon -->
@@ -55,10 +54,10 @@
     </script>
     
     {% if FEED_ALL_ATOM %}
-    <link href="{{ FEED_ALL_ATOM }}" type="application/atom+xml" rel="alternate" title="{{ SITENAME }} Full Atom Feed" />
+    <link href="{{ SITEURL }}/{{ FEED_ALL_ATOM }}" type="application/atom+xml" rel="alternate" title="{{ SITENAME }} Full Atom Feed" />
     {% endif %}
-    {% if CATEGORY_FEED_ATOM %}
-    <link href="{{ CATEGORY_FEED_ATOM }}" type="application/atom+xml" rel="alternate" title="{{ SITENAME }} Categories Atom Feed" />
+    {% if CATEGORY_FEED_ATOM and category %}
+    <link href="{{ SITEURL }}/{{ CATEGORY_FEED_ATOM.format(slug=category.slug) }}" type="application/atom+xml" rel="alternate" title="{{ SITENAME }} {{ category }} Atom Feed" />
     {% endif %}
     
     <!-- Organization JSON-LD Schema -->
@@ -94,16 +93,12 @@
             "Lab-to-Market Translation"
         ],
         "slogan": "Building the Deep Tech Product Engine.",
-        "sameAs": [],
         "contactPoint": {
             "@type": "ContactPoint",
             "contactType": "Business Development",
             "url": "https://www.venturi-labs.eu/contact/"
         },
-        "additionalType": [
-            "https://schema.org/ResearchOrganization",
-            "https://schema.org/EngineeringOrganization"
-        ]
+        "additionalType": "https://schema.org/ResearchOrganization"
     }
     </script>
     
@@ -201,6 +196,6 @@
         </div>
     </footer>
     
-    <script src="/theme/js/main.js"></script>
+    <script src="/theme/js/main.js" defer></script>
 </body>
 </html>

@@ -1,36 +1,166 @@
 {% extends "base.html" %}
 
-{% block title %}Category: {{ category }} - {{ SITENAME }}{% endblock title %}
+{% set cat_name = category|string %}
+{% set cat_meta = {
+    'Engineering': {
+        'seo_title': 'Scientific Hardware Engineering & CE Marking | Venturi Labs',
+        'description': 'Systems engineering blueprints for lab instruments: Science Breadboard architecture, Python/PyQt HAL, EMI shielding, CNC, and CE marking.',
+        'eyebrow': '// ENGINEERING BLUEPRINTS',
+        'heading': 'Hardware Engineering & Systems Architecture',
+        'intro': 'Technical deep dives into turning fragile academic prototypes into repeatable, CE-marked scientific instruments—covering modular enclosures, Hardware Abstraction Layers, Python/PyQt control stacks, and low-volume manufacturing.',
+        'cta_label': 'Explore the Venturi Platform',
+        'cta_url': '/platform/'
+    },
+    'Researchers': {
+        'seo_title': 'Commercializing Lab Instruments for PIs | Venturi Labs',
+        'description': 'Practical guides for Principal Investigators and postdocs on commercializing academic hardware, winning grant impact, and escaping the bench trap.',
+        'eyebrow': '// FOR PRINCIPAL INVESTIGATORS',
+        'heading': 'Commercialization Playbooks for Researchers',
+        'intro': 'How Principal Investigators and postdocs turn lab prototypes into globally deployed instruments—without leaving academia to run a startup. Covers TRL 4–8 translation, Serial #001 licensing, and postdoc career pathways.',
+        'cta_label': 'Explore Solutions for Researchers',
+        'cta_url': '/researchers/'
+    },
+    'TTOs': {
+        'seo_title': 'University IP Valorisation & TTO Guides | Venturi Labs',
+        'description': 'Alternatives to university spin-offs for Tech Transfer Offices: asset carve-outs, 4TU deal terms, royalty models, and niche hardware licensing.',
+        'eyebrow': '// FOR TECH TRANSFER OFFICES',
+        'heading': 'IP Valorisation & Asset Carve-Outs for TTOs',
+        'intro': 'Frameworks for Technology Transfer Offices looking to monetize the long tail of academic instrumentation IP—covering asset carve-outs vs. VC spin-offs, 4TU deal structures, TRL 4 audits, and royalty design.',
+        'cta_label': 'See TTO Valorisation Services',
+        'cta_url': '/universities/'
+    },
+    'Grants & Funding': {
+        'seo_title': 'NWO Take-off & Horizon Europe Hardware Grants | Venturi',
+        'description': 'Non-dilutive deep tech grant strategies for Europe: NWO Take-off Phase 1 budgets, Horizon Europe Impact Pathways, EIC Accelerator, and work packages.',
+        'eyebrow': '// NON-DILUTIVE FUNDING',
+        'heading': 'Deep Tech Grants & European Funding Guides',
+        'intro': 'Actionable playbooks for securing non-dilutive hardware funding across the Netherlands and Europe—from NWO Take-off feasibility budgets and Letters of Support to Horizon Europe Impact Pathways and EIC Accelerator proposals.',
+        'cta_label': 'Discuss Your Next Grant Proposal',
+        'cta_url': '/researchers/'
+    },
+    'Insights': {
+        'seo_title': 'Niche Scientific Instrument Economics & GTM | Venturi Labs',
+        'description': 'Commercial strategy for low-volume scientific hardware: pricing 30-unit instruments, direct sales vs. distributors, recurring revenue, and escaping the VC trap.',
+        'eyebrow': '// MARKET & STRATEGY INSIGHTS',
+        'heading': 'Deep Tech Economics & Commercialization Strategy',
+        'intro': 'Analyses of why traditional VC playbooks fail specialized scientific hardware, and how low-volume instrument builders win through disciplined pricing, direct sales, supply chain resilience, and recurring revenue.',
+        'cta_label': 'Learn About Our Product Engine',
+        'cta_url': '/universities/'
+    },
+    'Ecosystem': {
+        'seo_title': 'European Deep Tech Ecosystem & Policy | Venturi Labs',
+        'description': 'Perspectives on Europe\'s deep tech talent retention, public R&D ROI, regional hardware micro-clusters, and circular instrument manufacturing.',
+        'eyebrow': '// DEEP TECH ECOSYSTEM',
+        'heading': 'European Deep Tech Ecosystem & Policy',
+        'intro': 'Structural analysis for regional development boards, policymakers, and ecosystem builders on solving Europe\'s hardware brain drain, improving public R&D ROI, and strengthening local manufacturing micro-clusters.',
+        'cta_label': 'Partner With Venturi Labs',
+        'cta_url': '/contact/'
+    }
+} %}
+{% set meta = cat_meta.get(cat_name, {
+    'seo_title': cat_name ~ ' Guides | ' ~ SITENAME,
+    'description': 'Curated articles, frameworks, and technical guides on ' ~ cat_name ~ ' from ' ~ SITENAME ~ '.',
+    'eyebrow': '// CURATED CATEGORY',
+    'heading': cat_name,
+    'intro': 'Articles, resources, and insights curated under ' ~ cat_name ~ '.',
+    'cta_label': 'Partner With Venturi Labs',
+    'cta_url': '/contact/'
+}) %}
+
+{% block title %}{{ meta.seo_title }}{% endblock title %}
+{% block description %}{{ meta.description }}{% endblock description %}
+{% block canonical %}{{ category.url }}{% endblock canonical %}
+{% block og_title %}{{ meta.seo_title }}{% endblock og_title %}
+{% block og_description %}{{ meta.description }}{% endblock og_description %}
+{% block og_url %}{{ category.url }}{% endblock og_url %}
+{% block tw_title %}{{ meta.seo_title }}{% endblock tw_title %}
+{% block tw_description %}{{ meta.description }}{% endblock tw_description %}
+
+{% block structured_data %}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": {{ meta.heading|tojson }},
+    "description": {{ meta.description|tojson }},
+    "url": {{ (SITEURL ~ '/' ~ category.url)|tojson }},
+    "inLanguage": "en",
+    "isPartOf": {
+        "@type": "WebSite",
+        "name": "Venturi Labs",
+        "url": "https://www.venturi-labs.eu/"
+    }
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.venturi-labs.eu/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": {{ (SITEURL ~ '/resources/')|tojson }}
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": {{ cat_name|tojson }}
+        }
+    ]
+}
+</script>
+{% endblock structured_data %}
 
 {% block content %}
 <!-- 1. The Hero -->
-<section class="on-dark pt-32 pb-24 bg-slate-900 border-b border-slate-800">
+<section class="on-dark pt-32 pb-20 bg-slate-900 border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
-            <span class="inline-block mb-4 font-mono text-sm tracking-wider text-venturi-cyan uppercase">// CATEGORY</span>
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-6 font-sans">
-                {{ category }}
+            <span class="inline-block mb-4 font-mono text-sm tracking-wider text-venturi-cyan uppercase">{{ meta.eyebrow }}</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-6 font-sans">
+                {{ meta.heading }}
             </h1>
-            <p class="text-lg md:text-xl text-slate-300 leading-relaxed font-sans">
-                Articles, resources, and insights categorized under <strong>{{ category }}</strong>.
+            <p class="text-lg md:text-xl text-slate-300 leading-relaxed font-sans mb-8">
+                {{ meta.intro }}
             </p>
+            <a href="{{ SITEURL }}{{ meta.cta_url }}" class="inline-flex items-center px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-medium text-sm rounded transition-colors">
+                {{ meta.cta_label }}
+                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
         </div>
     </div>
 </section>
 
-<!-- 2. The Article Grid -->
+<!-- 2. Curated Category Navigation -->
+<section class="py-5 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Curated categories" class="flex flex-wrap items-center gap-3 font-mono text-xs sm:text-sm">
+            <a href="{{ SITEURL }}/resources/" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-venturi-cyan hover:text-venturi-cyan transition-colors">
+                All Resources
+            </a>
+            {% for cat, cat_arts in categories %}
+            <a href="{{ SITEURL }}/{{ cat.url }}" {% if cat == category %}aria-current="page"{% endif %} class="px-3 py-1.5 rounded-full border transition-colors {% if cat == category %}border-venturi-cyan text-venturi-cyan bg-venturi-cyan/10 font-bold{% else %}border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-venturi-cyan hover:text-venturi-cyan{% endif %}">
+                {{ cat }} <span class="opacity-70">({{ cat_arts|length }})</span>
+            </a>
+            {% endfor %}
+        </nav>
+    </div>
+</section>
+
+<!-- 3. The Article Grid -->
 <section class="py-16 bg-slate-50 dark:bg-slate-900/50 min-h-[50vh]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="mb-12">
-            <a href="{{ SITEURL }}/resources" class="inline-flex items-center text-venturi-cyan hover:text-cyan-600 dark:hover:text-cyan-400 font-mono text-sm transition-colors">
-                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
-                Back to All Resources
-            </a>
-        </div>
-        
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {% for article in articles %}
-            <article class="flex flex-col bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden hover:shadow-md transition-shadow">
+            <article class="flex flex-col bg-white dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden hover:shadow-md transition-shadow">
                 <div class="p-6 flex flex-col flex-grow">
                     <!-- Top metadata -->
                     <div class="font-mono text-xs uppercase tracking-wider font-bold mb-4
@@ -57,7 +187,7 @@
                         {% if article.tags %}
                         <div class="flex flex-wrap gap-2">
                             {% for t in article.tags[:2] %}
-                            <a href="{{ SITEURL }}/{{ t.url }}" class="inline-block px-2 py-1 border border-slate-200 dark:border-slate-600 text-slate-500 dark:text-slate-400 hover:border-venturi-cyan hover:text-venturi-cyan transition-colors font-mono text-[10px] rounded-full">#{{ t }}</a>
+                            <span class="inline-block px-2 py-1 border border-slate-200 dark:border-slate-600 text-slate-500 dark:text-slate-400 font-mono text-[10px] rounded-full">#{{ t }}</span>
                             {% endfor %}
                         </div>
                         {% endif %}
