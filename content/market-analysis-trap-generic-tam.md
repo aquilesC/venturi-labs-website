@@ -25,7 +25,7 @@ Top-down analysis fails because it ignores segmentation and unit economics. The 
 
 ## The Deep Tech Hardware Reality
 
-For physical deep tech, the reality is that the market is often [niche, low-volume, and high-margin]({filename}/low-volume-monetization.md). You might only [sell 30 units a year]({filename}/pricing-niche-hardware.md) to [specialized research institutes or advanced fabs]({filename}/selling-to-fabs-vs-labs.md). At a premium price point, that creates a highly profitable, defensible business—but it is completely obscured by an inflated, generic TAM designed to mimic [software hyper-growth]({filename}/saas-playbooks-kill-hardware.md).
+For physical deep tech, the reality is that the market is often [niche, low-volume, and high-margin]({filename}/low-volume-monetization.md). You might only [sell 30 units a year]({filename}/how-to-price-niche-scientific-instrument.md) to [specialized research institutes or advanced fabs]({filename}/selling-to-fabs-vs-labs.md). At a premium price point, that creates a highly profitable, defensible business—but it is completely obscured by an inflated, generic TAM designed to mimic [software hyper-growth]({filename}/saas-playbooks-kill-hardware.md).
 
 ## How to Build a Bottom-Up Market Analysis
 
@@ -41,7 +41,7 @@ A credible bottom-up market sizing model relies on hard data, not hope.
 
 *   **Lead with the Buyer:** Show exactly who pays, why they buy now, and the specific pain point you target.
 *   **Secure Letters of Intent (LOIs):** Proving that early customers are willing to pay your stated unit price validates your pricing assumptions (see our guides on [securing your first 5 customers with meaningful LOIs]({filename}/securing-first-5-customers.md) and [gathering early industry letters of support]({filename}/letters_support.md)).
-*   **Show Capacity Constraints:** Make sure your sales, marketing, and [low-volume supply chain capabilities]({filename}/supply-chain-low-volume.md) realistically match your projected SOM.
+*   **Show Capacity Constraints:** Make sure your sales, marketing, and [low-volume supply chain capabilities]({filename}/supply-chain-resilience-niche-scientific-instrument.md) realistically match your projected SOM.
 
 ## Owning Your Economics
 
@@ -51,10 +51,9 @@ By embracing a bottom-up market analysis, you are telling the evaluators the tru
 
 * [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
 * [Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process]({filename}/outsourcing-deep-tech-grants.md)
-* [Pricing Niche Hardware: How to Value Instruments When You Only Sell 30 Units a Year]({filename}/pricing-niche-hardware.md)
+* [Pricing Niche Hardware: How to Value Instruments When You Only Sell 30 Units a Year]({filename}/how-to-price-niche-scientific-instrument.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
 * [Securing the First 5 Customers: How to Get Meaningful LOIs for Unfinished Lab Instruments]({filename}/securing-first-5-customers.md)
 * [The VC Funding Mismatch for Deep Tech: Why Niche Hardware Needs a New Model]({filename}/vc-funding-mismatch.md)
-* [Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM]({filename}/market-sizing-niche-scientific-instrument-tam.md)
 
 Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

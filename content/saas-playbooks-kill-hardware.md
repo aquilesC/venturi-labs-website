@@ -40,4 +40,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 
 ## Related Reading
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}recurring-revenue-hardware.md)
-* [Recurring Revenue Models for Niche Scientific Instrument Providers]({filename}/recurring-revenue-models-niche-scientific-instrument.md)
+* [Recurring Revenue Models for Niche Scientific Instrument Providers]({filename}/recurring-revenue-hardware.md)

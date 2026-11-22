@@ -35,7 +35,7 @@ Thermal stability is equally critical. Precision metrology modules bolted onto a
 
 No custom apparatus is permitted to energize on a national laboratory floor without passing a formal Electrical and Mechanical Safety Review. Facility safety officers inspect equipment against strict international directives, most notably [EN 61010-1 safety requirements for measurement equipment]({filename}/ce-marking-requirements.md) and EMC immunity standards (EN 61326-1).
 
-During custom instrument prototyping for big science, compliance cannot be deferred to a post-delivery checklist. Our engineering workflow embeds [CE-marking readiness directly into the prototype build]({filename}/ce-marking-checklist.md):
+During custom instrument prototyping for big science, compliance cannot be deferred to a post-delivery checklist. Our engineering workflow embeds [CE-marking readiness directly into the prototype build]({filename}/ce-marking-requirements.md):
 
 1. **Segregated High-Voltage and Mains Routing:** Clear physical barriers, documented creepage and clearance distances, and UL/CE-certified power supplies with redundant over-current protection.
 2. **Hardwired Fail-Safe Interlocks:** Vacuum gate valves, class-3B/4 laser shutters, and cryogenic heaters must wire directly into hardware safety relays that default to a safe, de-energized state when a facility interlock loop opens.

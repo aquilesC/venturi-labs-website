@@ -29,7 +29,7 @@ Achieving first-pass EN 61326-1 certification during **CE marking for measuring 
 
 ### 1. Conductive EMI Gaskets and Seam Compression
 
-Even bare machined aluminum surfaces only make point-to-point contact right around the fastener locations. To eliminate slots between screws, engineers must route a continuous groove along the perimeter of every removable access panel and install a compressible conductive gasket—such as fabric-over-foam, conductive silver-copper elastomer, or beryllium-copper (BeCu) fingerstock. This maintains low-impedance contact across the entire perimeter while simultaneously satisfying the protective earth bonding rules outlined in [the CE-marking checklist for academic hardware]({filename}/ce-marking-checklist.md).
+Even bare machined aluminum surfaces only make point-to-point contact right around the fastener locations. To eliminate slots between screws, engineers must route a continuous groove along the perimeter of every removable access panel and install a compressible conductive gasket—such as fabric-over-foam, conductive silver-copper elastomer, or beryllium-copper (BeCu) fingerstock. This maintains low-impedance contact across the entire perimeter while simultaneously satisfying the protective earth bonding rules outlined in [the CE-marking checklist for academic hardware]({filename}/ce-marking-requirements.md).
 
 ### 2. Bulkhead Filtering and 360-Degree Shield Termination
 

@@ -39,5 +39,5 @@ Designing royalty structures for hardware asset carve-outs requires TTOs to thin
 Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
-* [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carve-out-model-niche-scientific-instrument-ip.md)
+* [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carveout-vs-spinoff.md)
 * [Managing IP in Custom Instrument Prototyping for Big Science Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)

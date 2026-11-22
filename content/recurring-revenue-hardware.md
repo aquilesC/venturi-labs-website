@@ -50,4 +50,3 @@ Hardware is hard, but it doesn't have to be financially fragile. By architecting
 See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
-* [Recurring Revenue Models for Niche Scientific Instrument Providers]({filename}/recurring-revenue-models-niche-scientific-instrument.md)

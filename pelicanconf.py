@@ -15,10 +15,14 @@ PATH = 'content'
 STATIC_PATHS = [
     'images',
     'extra/robots.txt',
+    'extra/_redirects',
+    'extra/_headers',
 ]
 
 EXTRA_PATH_METADATA = {
     'extra/robots.txt': {'path': 'robots.txt'},
+    'extra/_redirects': {'path': '_redirects'},
+    'extra/_headers': {'path': '_headers'},
 }
 
 # Serve pages at /slug/ instead of /pages/slug.html

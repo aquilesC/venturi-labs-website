@@ -63,6 +63,5 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 ## Related Reading
 * [The "Need for a Commercial Co-Founder" Myth: Why Deep Tech Founders do not Need Commercial Co-Founders]({filename}commercial-co-founder-myth.md)
 * [Distributors vs. Direct Sales: Go-to-Market Strategies for Low-Volume Lab Tools]({filename}distributors-vs-direct-sales.md)
-* [Why Venture Capital Misunderstands the Niche Scientific Instrument Market]({filename}/why-vc-misunderstands-niche-scientific-instrument-market.md)
 * [Why Academic Spin-Offs Fail at CE Marking for Measuring Instruments]({filename}/why-academic-spin-offs-fail-ce-marking-measuring-instruments.md)
 * [How the "Startup Trap" Feeds the Tech Trap in Scientific Hardware]({filename}/how-startup-trap-feeds-tech-trap-scientific-hardware.md)

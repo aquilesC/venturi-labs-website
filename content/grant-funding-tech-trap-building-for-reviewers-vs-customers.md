@@ -29,7 +29,7 @@ When the grant is awarded, the celebration is short-lived. The team is now contr
 
 ## How to Frame Systems Engineering as High-Value Grant Execution
 
-Escaping the grant-driven tech trap does not mean writing boring proposals; it means understanding the [Anatomy of a Winning Deep Tech Grant]({filename}/anatomy-of-a-winning-deep-tech-grant.md) and framing *industrialization risk* with the same rigor as *scientific risk*. Modern innovation agencies (such as the European Innovation Council and national valorization funds) actively want to see technologies cross from the [TRL 4 Tech Trap]({filename}/trl-4-tech-trap-academic-hardware-dies-on-bench.md) to TRL 7—provided you articulate why that transition requires structured deep-tech engineering and [proving additionality in deep tech grants]({filename}/proving-additionality-deep-tech-grants.md).
+Escaping the grant-driven tech trap does not mean writing boring proposals; it means understanding the [Anatomy of a Winning Deep Tech Grant]({filename}/anatomy-of-a-winning-deep-tech-grant.md) and framing *industrialization risk* with the same rigor as *scientific risk*. Modern innovation agencies (such as the European Innovation Council and national valorization funds) actively want to see technologies cross from the [TRL 4 Tech Trap]({filename}/bench-trap.md) to TRL 7—provided you articulate why that transition requires structured deep-tech engineering and [proving additionality in deep tech grants]({filename}/proving-additionality-deep-tech-grants.md).
 
 When [writing grant work packages and execution plans]({filename}/writing-grant-work-packages-execution-plan.md), structure your milestones to prevent your team from retreating into laboratory tinkering:
 
@@ -46,5 +46,5 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 * [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
 * [Demystifying the Execution Plan: Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
-* [The TRL 4 Tech Trap: Why Academic Hardware Dies on the Bench]({filename}/trl-4-tech-trap-academic-hardware-dies-on-bench.md)
+* [The TRL 4 Tech Trap: Why Academic Hardware Dies on the Bench]({filename}/bench-trap.md)
 * [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md)

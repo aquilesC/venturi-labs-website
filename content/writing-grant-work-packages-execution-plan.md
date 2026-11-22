@@ -28,7 +28,7 @@ For [low-volume, niche scientific hardware]({filename}/low-volume-manufacturing.
 
 *   **WP 1: Core Hardware Optimization (The Payload):** Translating the fragile academic prototype into a robust, repeatable physics engine (e.g., standardizing optical mounts, [replacing 3D printed parts with toleranced CNC components]({filename}/3d-printing-to-cnc.md)).
 *   **WP 2: Software Architecture & Control (The HAL):** Ripping out the [chaotic legacy LabVIEW scripts and building a commercial-grade Python/PyQt]({filename}/labview-to-python.md) [Hardware Abstraction Layer]({filename}/hardware-abstraction-layer.md) to ensure stable data acquisition.
-*   **WP 3: Systems Engineering & Compliance (The Platform Tax):** Integrating the hardware and software into a unified chassis. This WP explicitly tackles [the Platform Tax]({filename}/budgeting.md), [EMI shielding]({filename}/ce-marking-checklist.md), [thermal management]({filename}/thermal-management-deep-tech.md), and preparing the technical file for [CE-marking]({filename}/ce-marking-requirements.md).
+*   **WP 3: Systems Engineering & Compliance (The Platform Tax):** Integrating the hardware and software into a unified chassis. This WP explicitly tackles [the Platform Tax]({filename}/budgeting.md), [EMI shielding]({filename}/ce-marking-requirements.md), [thermal management]({filename}/thermal-management-deep-tech.md), and preparing the technical file for [CE-marking]({filename}/ce-marking-requirements.md).
 *   **WP 4: Pilot Deployment & Commercialization:** Deploying "Serial #001" to an early-adopter customer (like a [regional fab or academic lab partner]({filename}/selling-to-fabs-vs-labs.md)) to secure real-world validation and [Letters of Support]({filename}/letters_support.md).
 *   **WP 5: Project Management & Dissemination:** The administrative overhead required to manage the grant, handle consortium reporting, and [protect foreground and background IP]({filename}/navigating-background-ip.md).
 
@@ -50,7 +50,7 @@ A winning matrix breaks risks down into three categories, assigns a probability 
     *   *Mitigation:* Implement active Peltier cooling in WP1. Fallback: revert to the slightly bulkier, but proven, TRL 4 diode architecture while maintaining the software stack.
 2.  **Supply Chain Risks:**
     *   *Risk:* A critical precision-machined component is single-sourced from a specialized vendor with a 6-month lead time (Prob: High, Sev: High).
-    *   *Mitigation:* Identify and vet three alternative [local machine shops]({filename}/micro-cluster-manufacturing.md) during WP3 to ensure [low-volume supply chain resilience]({filename}/supply-chain-low-volume.md). Design the component to standard industrial tolerances rather than bespoke academic catalog specs.
+    *   *Mitigation:* Identify and vet three alternative [local machine shops]({filename}/micro-cluster-manufacturing.md) during WP3 to ensure [low-volume supply chain resilience]({filename}/supply-chain-resilience-niche-scientific-instrument.md). Design the component to standard industrial tolerances rather than bespoke academic catalog specs.
 3.  **Commercial/Regulatory Risks:**
     *   *Risk:* The instrument fails initial [CE-marking pre-compliance testing]({filename}/ce-marking-requirements.md) for electromagnetic emissions (Prob: Med, Sev: Med).
     *   *Mitigation:* Budget for external compliance consultants early in WP3 rather than retrofitting shielding at the end of the project.

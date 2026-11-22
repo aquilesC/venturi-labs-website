@@ -19,18 +19,18 @@ Before quoting a custom instrument, you must identify which procurement threshol
 2. **Restricted / Negotiated Tenders (€50k – €221k+):** In this middle band, procurement officers require formal technical specifications, financial solvency checks, and competitive bidding. However, if your technology relies on unique patented physics or specialized performance that no catalog vendor can match, the facility can issue a "Negotiated Procedure without Prior Publication" based on technical exclusivity.
 3. **Open Public Tenders and In-Kind Contributions (€250k+):** Full turn-key endstations and major diagnostic systems go through formal open tenders involving Preliminary Design Reviews (PDR), Critical Design Reviews (CDR), and bank performance guarantees.
 
-When [pricing niche scientific hardware]({filename}/pricing-niche-hardware.md), understanding these thresholds is vital. Pricing a prototype at €230,000 when the facility's public tender ceiling is €215,000 can inadvertently add nine months of bureaucratic tender review to your sales cycle.
+When [pricing niche scientific hardware]({filename}/how-to-price-niche-scientific-instrument.md), understanding these thresholds is vital. Pricing a prototype at €230,000 when the facility's public tender ceiling is €215,000 can inadvertently add nine months of bureaucratic tender review to your sales cycle.
 
 ## De-Risking Cash Flow and Milestone Structures in Custom Instrument Prototyping for Big Science
 
 The single greatest financial danger in custom instrument prototyping for big science is accepting standard catalog payment terms—such as 100% net-30 upon final Site Acceptance Test (SAT)—for a nine-month custom engineering build.
 
-When you are building a specialized instrument, you must procure long-lead vacuum chambers, specialized optics, precision CNC housings, and low-volume electronics months before delivery. As we highlight in our analysis of [low-volume supply chain management]({filename}/supply-chain-low-volume.md), suppliers demand upfront payment from startups. Furthermore, if your instrument arrives at a synchrotron during an extended beam shutdown, the facility may delay your on-site commissioning (and therefore your SAT sign-off) by six months through no fault of your own.
+When you are building a specialized instrument, you must procure long-lead vacuum chambers, specialized optics, precision CNC housings, and low-volume electronics months before delivery. As we highlight in our analysis of [low-volume supply chain management]({filename}/supply-chain-resilience-niche-scientific-instrument.md), suppliers demand upfront payment from startups. Furthermore, if your instrument arrives at a synchrotron during an extended beam shutdown, the facility may delay your on-site commissioning (and therefore your SAT sign-off) by six months through no fault of your own.
 
 To protect your working capital, every Big Science contract must be structured around objective, vendor-controlled engineering milestones:
 
 * **30% to 40% upon Contract Signature / Kick-Off:** Covers immediate engineering labor and long-lead BOM procurement.
-* **30% upon Critical Design Review (CDR) Freeze:** Triggered by the delivery of CAD models, electrical schematics, and the [CE-marking compliance matrix]({filename}/ce-marking-checklist.md). Crucially, this milestone locks the technical specification, preventing beamline scientists from requesting Mid-Build architecture changes without a paid Change Request.
+* **30% upon Critical Design Review (CDR) Freeze:** Triggered by the delivery of CAD models, electrical schematics, and the [CE-marking compliance matrix]({filename}/ce-marking-requirements.md). Crucially, this milestone locks the technical specification, preventing beamline scientists from requesting Mid-Build architecture changes without a paid Change Request.
 * **20% to 30% upon Factory Acceptance Test (FAT):** Executed at *your* facility using simulated beam triggers and documented test protocols. Passing FAT proves the instrument meets specification before it ever ships.
 * **10% Maximum Holdback for Site Acceptance Test (SAT):** Include a "deemed acceptance" clause stating that if the facility cannot host installation within 60 days of delivery due to beamline scheduling delays, the final milestone automatically releases.
 
@@ -47,6 +47,6 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 ## Related Reading
 * [Best Practices for Big Science Facility Instrument Prototyping]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
 * [Bridging Academia and Fabs via Big Science Hardware]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)
-* [Pricing Niche Hardware: Why Cost-Plus Will Bankrupt Your Spin-Off]({filename}/pricing-niche-hardware.md)
+* [Pricing Niche Hardware: Why Cost-Plus Will Bankrupt Your Spin-Off]({filename}/how-to-price-niche-scientific-instrument.md)
 * [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
-* [Managing the Supply Chain for Low-Volume Scientific Hardware]({filename}/supply-chain-low-volume.md)
+* [Managing the Supply Chain for Low-Volume Scientific Hardware]({filename}/supply-chain-resilience-niche-scientific-instrument.md)

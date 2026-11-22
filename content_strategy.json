@@ -43,7 +43,7 @@
         "content_type": "engineering_articles",
         "mapped_content": [
           "labview-to-python.md",
-          "ce-marking-checklist.md",
+          "ce-marking-requirements.md",
           "hardware-abstraction-layer.md",
           "nwo-takeoff-budget.md"
         ]

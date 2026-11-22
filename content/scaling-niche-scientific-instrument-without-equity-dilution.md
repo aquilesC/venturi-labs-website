@@ -9,7 +9,7 @@ Summary: You do not need to give up 60% of your company to bring a specialized l
 
 When technical founders calculate the capital required to take a prototype off an academic optical table and turn it into a certified, globally supported commercial product, they often assume they have no choice but to surrender 40% to 60% of their equity to seed and Series A investors. 
 
-That assumption only holds if you build your company the expensive way: hiring a standalone engineering team from scratch to reinvent power distribution, motion control, safety interlocks, and graphical user interfaces while carrying heavy corporate overhead. As we demonstrated in our analysis of [why venture capital misunderstands the niche scientific instrument market]({filename}/why-vc-misunderstands-niche-scientific-instrument-market.md), raising institutional equity for a 30-unit-per-year market forces founders onto a hyper-growth treadmill that breaks the business. By combining [capital-efficient hardware startup strategies]({filename}/capital-efficient-hardware-startups.md) with strategic non-dilutive funding and customer engineering advances, you can scale a niche scientific instrument from TRL 4 to global profitability with zero equity dilution.
+That assumption only holds if you build your company the expensive way: hiring a standalone engineering team from scratch to reinvent power distribution, motion control, safety interlocks, and graphical user interfaces while carrying heavy corporate overhead. As we demonstrated in our analysis of [why venture capital misunderstands the niche scientific instrument market]({filename}/startup_trap.md), raising institutional equity for a 30-unit-per-year market forces founders onto a hyper-growth treadmill that breaks the business. By combining [capital-efficient hardware startup strategies]({filename}/capital-efficient-hardware-startups.md) with strategic non-dilutive funding and customer engineering advances, you can scale a niche scientific instrument from TRL 4 to global profitability with zero equity dilution.
 
 ## Stage 1: Slashing Niche Scientific Instrument Capital Needs via 80/20 Engineering
 
@@ -25,7 +25,7 @@ Instead of spending €800,000 of grant or seed money paying engineers to write 
 
 Once your engineering budget is focused strictly on hardening the 20% proprietary physics module, non-dilutive funding instruments can cover nearly 100% of the transition from TRL 4 to Serial #001. As detailed in [mapping the non-dilutive landscape for deep tech]({filename}/mapping-non-dilutive-landscape-deep-tech.md), European and national innovation agencies actively seek out high-additionality scientific tools:
 
-1. **Feasibility & Early Valorisation (€40k – €250k):** Instruments like the [NWO Take-off Phase 1 and Phase 2 budgets]({filename}/nwo-phase-1-budget.md), ERC Proof of Concept (PoC), or national feasibility vouchers fund bottom-up [market sizing for your niche scientific instrument]({filename}/market-sizing-niche-scientific-instrument-tam.md), freedom-to-operate IP checks, and initial DFM industrial design.
+1. **Feasibility & Early Valorisation (€40k – €250k):** Instruments like the [NWO Take-off Phase 1 and Phase 2 budgets]({filename}/nwo-takeoff-budget.md), ERC Proof of Concept (PoC), or national feasibility vouchers fund bottom-up [market sizing for your niche scientific instrument]({filename}/market-analysis-trap-generic-tam.md), freedom-to-operate IP checks, and initial DFM industrial design.
 2. **Industrial Hardening & Pilot Deployment (€300k – €2.5M):** R&D collaboration grants, Eurostars consortia, and targeted [EIC Transition or Accelerator grants]({filename}/eic-accelerator-deep-tech.md) fund the engineering work packages required to take Serial #001 through environmental testing, CE certification, and external beta validation at partner laboratories. To win these awards, structure your [grant work packages and execution plan]({filename}/writing-grant-work-packages-execution-plan.md) around concrete engineering milestones rather than vague academic research questions.
 
 ## Stage 3: Customer-Funded NRE and Advance Deposit Financing
@@ -38,7 +38,7 @@ When you price your niche scientific instrument with a healthy 65%+ gross margin
 * **40% upon Factory Acceptance Test (FAT):** Triggered when the assembled instrument demonstrates passing calibration metrics via live video or test report prior to crating.
 * **20% upon Site Acceptance Test (SAT):** Paid within 30 days of installation at the customer's laboratory.
 
-Furthermore, if a corporate R&D lab or national synchrotron requests a custom sample holder or vacuum load-lock, bill that adaptation upfront as paid NRE. By pairing non-dilutive grants for core R&D with customer-funded deposits for working capital—or executing via an [asset carve-out model]({filename}/asset-carve-out-model-niche-scientific-instrument-ip.md)—founders and universities keep complete control of their cap table while building a profitable global instrument line.
+Furthermore, if a corporate R&D lab or national synchrotron requests a custom sample holder or vacuum load-lock, bill that adaptation upfront as paid NRE. By pairing non-dilutive grants for core R&D with customer-funded deposits for working capital—or executing via an [asset carve-out model]({filename}/asset-carveout-vs-spinoff.md)—founders and universities keep complete control of their cap table while building a profitable global instrument line.
 
 Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).
 
@@ -47,5 +47,5 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 * [Mapping the Non-Dilutive Funding Landscape for Deep Tech Hardware]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
 * [How to Write Grant Work Packages That Score as a Real Execution Plan]({filename}/writing-grant-work-packages-execution-plan.md)
 * [Outsourcing in Deep Tech Grants: Turning Subcontracting into an Unfair Advantage]({filename}/outsourcing-deep-tech-grants.md)
-* [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carve-out-model-niche-scientific-instrument-ip.md)
+* [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carveout-vs-spinoff.md)
 * [Direct Sales Strategies for Your First Niche Scientific Instrument]({filename}/direct-sales-strategies-niche-scientific-instrument.md)

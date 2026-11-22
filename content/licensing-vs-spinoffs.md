@@ -28,12 +28,12 @@ To systematize this decision, TTOs should employ a strategic flowchart that eval
 2.  **Technology Maturity:** How much engineering is required to turn the lab prototype into a scalable product? If the technology is highly speculative, it might struggle to attract the necessary funding as a spin-off.
 3.  **Team Capability:** Does the research team possess the entrepreneurial drive and the operational acumen to build a hardware company? Even the most brilliant researchers can falter when faced with supply chain logistics.
 
-If a spin-off is the chosen path, TTOs must prepare the founders for the funding landscape they are about to enter. Finding the right investors is crucial; TTOs should guide teams away from [high-friction VC funding]({filename}high-friction-vc.md) that applies software metrics to hardware realities.
+If a spin-off is the chosen path, TTOs must prepare the founders for the funding landscape they are about to enter. Finding the right investors is crucial; TTOs should guide teams away from [high-friction VC funding]({filename}/startup_trap.md) that applies software metrics to hardware realities.
 
 Ultimately, the goal is to ensure the technology reaches its highest commercial potential. By rigorously applying this strategic framework, TTOs can navigate the complex choice between licensing and spin-offs, maximizing both financial returns and societal impact.
 
 Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
-* [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carve-out-model-niche-scientific-instrument-ip.md)
+* [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carveout-vs-spinoff.md)
 * [Managing IP in Custom Instrument Prototyping for Big Science Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)

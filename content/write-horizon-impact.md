@@ -72,4 +72,3 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 * [Managing Horizon Europe Consortia: Aligning Academic Research with Industrial Productization]({filename}/managing-horizon-europe-consortia.md)
 * [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}/eic-accelerator-deep-tech.md)
 * [Grant Consortiums and Custom Instrument Prototyping for Big Science]({filename}/grant-consortiums-custom-instrument-prototyping-big-science.md)
-- [Structuring the "Impact" Pathway in Horizon Europe Hardware Proposals]({filename}/impact-pathway.md)

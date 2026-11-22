@@ -69,5 +69,4 @@ Interested in regional deep-tech productization partnerships? [Partner with Vent
 
 ## Related Reading
 
-- [Stopping the Deep Tech Brain Drain: A Strategic Imperative for Regional Ecosystems]({filename}/talent-retation.md)
 - [Building Commercial Pathways for Postdocs]({filename}/paths-postdocs.md)

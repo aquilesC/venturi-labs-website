@@ -35,7 +35,7 @@ By building on a standardized [Science Breadboard]({filename}/breadboard.md) arc
 
 ## Structuring Gross Margins for 20 to 50 Units a Year
 
-Once NRE is contained through architectural reuse, unit economics depend on disciplined [pricing for niche hardware]({filename}/pricing-niche-hardware.md) and ruthless control over fixed corporate overhead.
+Once NRE is contained through architectural reuse, unit economics depend on disciplined [pricing for niche hardware]({filename}/how-to-price-niche-scientific-instrument.md) and ruthless control over fixed corporate overhead.
 
 1. **Target 65%+ Gross Margin on Hardware:** A specialized instrument with a $25,000 BOM and 80 hours of skilled assembly and calibration cannot be sold for $45,000. At 25 units a year, a 35% margin leaves zero runway for application scientists, sales travel, or warranty reserves. Pricing must be anchored to customer ROI—such as post-doc labor saved, fab yield protected, or grant funding unlocked—supporting system prices of $95,000 to $250,000+.
 2. **Eliminate C-Suite Bloat:** A product line generating $3 million to $5 million in annual revenue is a triumph in scientific instrumentation, yet it will bankrupt a venture-backed startup carrying a full-time CEO, CTO, VP of Sales, and leased cleanroom facility. Utilizing an [asset carve-out vs. spin-off]({filename}/asset-carveout-vs-spinoff.md) structure or partnering with a centralized venture studio allows multiple instruments to share fractional executive, legal, procurement, and manufacturing infrastructure.
@@ -46,9 +46,8 @@ When you align your engineering architecture and corporate overhead with the nat
 See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
-* [Pricing Niche Hardware: How to Value Instruments When You Only Sell 30 Units a Year]({filename}/pricing-niche-hardware.md)
+* [Pricing Niche Hardware: How to Value Instruments When You Only Sell 30 Units a Year]({filename}/how-to-price-niche-scientific-instrument.md)
 * [Low-Volume Monetization: Building Profitable Deep Tech Without Mass Production]({filename}/low-volume-monetization.md)
 * [The True Cost of a Hardware MVP: Why Lab Prototypes Deceive Founders]({filename}/true-cost-hardware-mvp.md)
 * [The Science Breadboard: Compounding Engineering for Scientific Hardware]({filename}/breadboard.md)
 * [Asset Carve-Out vs. Spin-Off: A Smarter Path for Niche University IP]({filename}/asset-carveout-vs-spinoff.md)
-* [How to Price a Niche Scientific Instrument for Low-Volume Markets]({filename}/how-to-price-niche-scientific-instrument.md)

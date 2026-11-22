@@ -51,7 +51,7 @@ Our approach to the HAL is rooted in open-hardware philosophy. The abstraction l
 
 When a new academic prototype enters our commercialization pipeline, the PI's specific scientific payload—the novel optical path, the custom microfluidic cartridge, the unique ablation chamber—needs only a set of HAL-compliant drivers to integrate with our existing infrastructure. The PI retains full visibility into how their hardware interfaces with the system. The driver specifications are documented and accessible.
 
-This transparency accelerates collaboration. Academic teams can prototype their driver implementations during the research phase, using our published interface specifications as a design target. By the time the instrument enters formal productization, the software integration is already 80% complete. On the hardware side, the same modular philosophy applies to [CE-marking compliance]({filename}/ce-marking-checklist.md)—standardized enclosures inherit a pre-validated compliance pedigree, just as the HAL inherits a pre-validated software architecture.
+This transparency accelerates collaboration. Academic teams can prototype their driver implementations during the research phase, using our published interface specifications as a design target. By the time the instrument enters formal productization, the software integration is already 80% complete. On the hardware side, the same modular philosophy applies to [CE-marking compliance]({filename}/ce-marking-requirements.md)—standardized enclosures inherit a pre-validated compliance pedigree, just as the HAL inherits a pre-validated software architecture.
 
 ## The Compounding Architecture Advantage
 

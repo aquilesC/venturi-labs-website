@@ -44,7 +44,7 @@ This is the single most capital-efficient decision a hardware PI can make. Inste
 
 **Regulatory Pre-Assessment (10–15%: €5k–€9k)**
 
-Allocate a specific line item for an initial [CE-marking gap analysis]({filename}/ce-marking-checklist.md). This does not mean full compliance testing—that comes in Phase 2 or subsequent funding rounds. But a pre-assessment by a qualified test house identifies the specific standards applicable to your instrument class and flags any design issues that would require expensive remediation later.
+Allocate a specific line item for an initial [CE-marking gap analysis]({filename}/ce-marking-requirements.md). This does not mean full compliance testing—that comes in Phase 2 or subsequent funding rounds. But a pre-assessment by a qualified test house identifies the specific standards applicable to your instrument class and flags any design issues that would require expensive remediation later.
 
 If you are using standardized enclosure infrastructure with pre-validated EMC shielding, this assessment will largely confirm existing compliance. If you are building bespoke, it will generate a list of expensive problems.
 
@@ -75,6 +75,5 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 * [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
 * [Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process]({filename}/outsourcing-deep-tech-grants.md)
 * [Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md)
-* [NWO Take-off Phase 1 Budget Template and Feasibility Study Guide]({filename}/nwo-phase-1-budget.md)
 * [Securing Industry Letters of Support Early: The Key to Winning NWO Grants]({filename}/letters_support.md)
 * [Budgeting the Hidden Costs of CE Marking for Measuring Instruments]({filename}/budgeting-hidden-costs-ce-marking-measuring-instruments.md)

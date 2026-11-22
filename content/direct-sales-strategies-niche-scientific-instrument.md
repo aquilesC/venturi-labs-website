@@ -22,7 +22,7 @@ As we analyze in [distributors vs. direct sales for scientific hardware]({filena
 
 ## The Three-Stage Direct Sales Funnel for Serial #001 to #005
 
-Because you have already mapped the 150 to 250 global labs in your domain using [bottom-up market sizing for a niche scientific instrument]({filename}/market-sizing-niche-scientific-instrument-tam.md), your sales strategy does not require mass marketing. It requires surgical, dataset-driven execution across three stages:
+Because you have already mapped the 150 to 250 global labs in your domain using [bottom-up market sizing for a niche scientific instrument]({filename}/market-analysis-trap-generic-tam.md), your sales strategy does not require mass marketing. It requires surgical, dataset-driven execution across three stages:
 
 ### 1. Convert Conference Poster Sessions into Sample Measurement Runs
 Never pitch hardware specifications in the abstract; pitch experimental data on the buyer's own sample. When presenting at specialized conferences (APS March Meeting, SPIE Photonics West, or EMBL symposia), invite target PIs to send you their hardest, most recalcitrant test sample. 
@@ -48,7 +48,7 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 * [Distributors vs. Direct Sales: Choosing the Right Channel for Scientific Hardware]({filename}/distributors-vs-direct-sales.md)
 * [Selling to Fabs vs. Labs: Navigating Industrial vs. Academic Procurement]({filename}/selling-to-fabs-vs-labs.md)
 * [How to Price a Niche Scientific Instrument for Low-Volume Markets]({filename}/how-to-price-niche-scientific-instrument.md)
-* [Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM]({filename}/market-sizing-niche-scientific-instrument-tam.md)
+* [Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM]({filename}/market-analysis-trap-generic-tam.md)
 * [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Avoiding the Tech Trap: A Customer Discovery Guide for Hardware Founders]({filename}/avoiding-tech-trap-customer-discovery-guide-hardware.md)
 * [Navigating Procurement Cycles in Custom Instrument Prototyping for Big Science]({filename}/navigating-procurement-cycles-custom-instrument-prototyping-big-science.md)

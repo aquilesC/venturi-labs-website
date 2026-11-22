@@ -9,7 +9,7 @@ Summary: When you only manufacture 25 systems a year, a single discontinued DAC 
 
 In high-volume electronics manufacturing, purchasing power is your shield. If you order 250,000 microcontrollers or custom optical filters a year, component distributors allocate dedicated buffer stock and notify your procurement team twelve months before an End-of-Life (EOL) transition. 
 
-When you are manufacturing a niche scientific instrument at a cadence of 20 to 50 units per year, you have zero leverage with global semiconductor foundries or catalog photonics conglomerates. You are buying components in quantities of 10 or 25 from Mouser, DigiKey, or specialized European Photonics catalogs. At this scale, a single out-of-stock low-noise ADC, a sudden 26-week lead time on a piezoelectric nanopositioner, or an unannounced firmware change in a third-party laser driver can halt your entire production line and freeze cash flow for two quarters. Building [supply chain resilience at low volume]({filename}/supply-chain-low-volume.md) is therefore not an administrative purchasing task—it is a core systems engineering discipline.
+When you are manufacturing a niche scientific instrument at a cadence of 20 to 50 units per year, you have zero leverage with global semiconductor foundries or catalog photonics conglomerates. You are buying components in quantities of 10 or 25 from Mouser, DigiKey, or specialized European Photonics catalogs. At this scale, a single out-of-stock low-noise ADC, a sudden 26-week lead time on a piezoelectric nanopositioner, or an unannounced firmware change in a third-party laser driver can halt your entire production line and freeze cash flow for two quarters. Building supply chain resilience at low volume is therefore not an administrative purchasing task—it is a core systems engineering discipline.
 
 ## Why Low-Volume BOMs Break a Niche Scientific Instrument
 
@@ -47,7 +47,6 @@ Before freezing the design of a niche scientific instrument for commercial relea
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
-* [Supply Chain Strategies for Low-Volume Scientific Hardware]({filename}/supply-chain-low-volume.md)
 * [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Designing a Hardware Abstraction Layer (HAL) for Scientific Instruments]({filename}/hardware-abstraction-layer.md)
 * [Micro-Cluster Manufacturing: Why Local Precision Beats Overseas Scale]({filename}/micro-cluster-manufacturing.md)

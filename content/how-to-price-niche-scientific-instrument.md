@@ -17,7 +17,7 @@ When you build Serial #001 in a university lab, your labor, lab space, oscillosc
 
 Beyond the physical components, your gross margin must absorb the "Platform Tax": maintaining a clean Python/PyQt user interface, updating the [Hardware Abstraction Layer]({filename}/hardware-abstraction-layer.md) when a sub-supplier discontinues a motion controller, certifying the system under [CE-marking requirements]({filename}/ce-marking-requirements.md), and providing remote diagnostics. Furthermore, because [selling to fabs vs. labs]({filename}/selling-to-fabs-vs-labs.md) involves technical evaluations that can span six to twelve months, your Customer Acquisition Cost (CAC) per unit is substantial.
 
-If your BOM and assembly labor total $30,000 and you price the system at $55,000, your $25,000 gross contribution will be completely erased by a single on-site installation trip, two firmware customization requests, and standard procurement delays. As detailed in our foundational guide on [pricing niche hardware]({filename}/pricing-niche-hardware.md), sustainable low-volume instrumentation requires gross margins of 65% to 75% above direct COGS and assembly labor.
+If your BOM and assembly labor total $30,000 and you price the system at $55,000, your $25,000 gross contribution will be completely erased by a single on-site installation trip, two firmware customization requests, and standard procurement delays. As detailed in our foundational guide on pricing niche hardware, sustainable low-volume instrumentation requires gross margins of 65% to 75% above direct COGS and assembly labor.
 
 ## Mapping Price Architecture to Institutional Procurement Thresholds
 
@@ -43,9 +43,8 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 
 ## Related Reading
 * [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
-* [Pricing Niche Hardware: How to Value Instruments When You Only Sell 30 Units a Year]({filename}/pricing-niche-hardware.md)
 * [Budgeting for Hardware Valorisation: Navigating the "Platform Tax"]({filename}/budgeting.md)
 * [Securing Your First 5 Customers in Deep Tech Hardware]({filename}/securing-first-5-customers.md)
 * [Selling to Fabs vs. Labs: Navigating Industrial vs. Academic Procurement]({filename}/selling-to-fabs-vs-labs.md)
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)
-* [Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM]({filename}/market-sizing-niche-scientific-instrument-tam.md)
+* [Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM]({filename}/market-analysis-trap-generic-tam.md)

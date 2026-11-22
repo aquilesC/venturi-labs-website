@@ -43,7 +43,7 @@ Designed to stimulate scientifically innovative entrepreneurship, NWO Take-off b
 
 *   **Phase 1 (Feasibility Studies):** Provides up to €60,000 to subsidize commercial feasibility studies, market research, or production process planning over a maximum period of 6 months.
 *   **Phase 2 (Early-Stage Routes):** Offers up to €450,000 in the form of a loan to execute early-stage trajectories based on knowledge innovations over a maximum of 24 months.
-*   **Budgeting Strategy:** Reviewers look for capital efficiency and commercial de-risking rather than continued academic tinkering. For tactical blueprints on structuring your proposal and expenses, consult our [NWO Take-off Phase 1 Budget Template and Feasibility Study Guide]({filename}/nwo-phase-1-budget.md) and our breakdown on [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md). You can also learn how to strengthen your proposal with [pre-award letters of support]({filename}/letters_support.md) and our guide to [de-risking NWO and Horizon Europe grants]({filename}/de-risking-NWO.md).
+*   **Budgeting Strategy:** Reviewers look for capital efficiency and commercial de-risking rather than continued academic tinkering. For tactical blueprints on structuring your proposal and expenses, consult our [NWO Take-off Phase 1 Budget Template and Feasibility Study Guide]({filename}/nwo-takeoff-budget.md) and our breakdown on [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md). You can also learn how to strengthen your proposal with [pre-award letters of support]({filename}/letters_support.md) and our guide to [de-risking NWO and Horizon Europe grants]({filename}/de-risking-NWO.md).
 *   **More Info:** [NWO Take-off Official Page](https://www.nwo.nl/en/researchprogrammes/take-off)
 
 ## 🇩🇪 Germany
@@ -110,8 +110,7 @@ Additionally, if you are considering hiring an agency to navigate this complex a
 * [Demystifying the Execution Plan: Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md)
 * [Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process]({filename}/outsourcing-deep-tech-grants.md)
 * [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}/eic-accelerator-deep-tech.md)
-* [NWO Take-off Phase 1 Budget Template and Feasibility Study Guide]({filename}/nwo-phase-1-budget.md)
-* [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md)
+* [NWO Take-off Phase 1 Budget Template and Feasibility Study Guide]({filename}/nwo-takeoff-budget.md)
 * [The VC Funding Mismatch for Deep Tech: Why Niche Hardware Needs a New Model]({filename}/vc-funding-mismatch.md)
 * [De-Risking NWO & Horizon Europe Grants: A Strategic Approach for TTOs]({filename}/de-risking-NWO.md)
 * [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)

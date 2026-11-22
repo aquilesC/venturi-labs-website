@@ -13,7 +13,7 @@ While the directive itself is a high-level legislative text, engineering complia
 
 ## The Philosophy of EN 61010-1: Single-Fault Safety
 
-The core doctrine of EN 61010-1 is single-fault safety: no single component failure, insulation breakdown, or foreseeable operator error may result in a hazard. To pass [the CE-marking checklist for academic hardware]({filename}/ce-marking-checklist.md), every circuit and mechanical barrier must provide two independent levels of protection between hazardous live parts (>30V RMS / 42.4V peak or >60V DC) and the operator:
+The core doctrine of EN 61010-1 is single-fault safety: no single component failure, insulation breakdown, or foreseeable operator error may result in a hazard. To pass [the CE-marking checklist for academic hardware]({filename}/ce-marking-requirements.md), every circuit and mechanical barrier must provide two independent levels of protection between hazardous live parts (>30V RMS / 42.4V peak or >60V DC) and the operator:
 
 * **Class I Construction (Basic Insulation + Protective Bonding):** Live conductors are separated from the chassis by basic insulation, and every accessible conductive panel is permanently bonded to Protective Earth (PE) so an insulation fault immediately trips the upstream breaker.
 * **Class II Construction (Double or Reinforced Insulation):** Live parts are enclosed in continuous double or reinforced insulation without relying on a chassis earth connection.
@@ -51,6 +51,5 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 * [The Ultimate Guide to CE Marking for Measuring Instruments]({filename}/ultimate-guide-ce-marking-measuring-instruments.md)
 * [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [CE Marking Requirements for Custom Laboratory Equipment and Prototypes]({filename}/ce-marking-requirements.md)
-* [The CE-Marking Checklist for Academic Hardware]({filename}/ce-marking-checklist.md)
 * [Thermal Management for Deep Tech: Cooling Niche Optical and Electronic Payloads]({filename}/thermal-management-deep-tech.md)
 * [Creating the Technical File for CE Marking for Measuring Instruments]({filename}/creating-technical-file-ce-marking-measuring-instruments.md)

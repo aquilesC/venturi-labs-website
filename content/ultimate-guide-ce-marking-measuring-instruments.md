@@ -34,14 +34,13 @@ Passing **CE marking for measuring instruments** on the first chamber visit dema
 
 ## Bypassing the Platform Tax with Pre-Validated Infrastructure
 
-Designing power entry filters, protective earth topologies, and RF-tight enclosures from scratch for a niche instrument selling twenty units per year is an unsustainable allocation of capital—what we term the "Platform Tax." By building your proprietary measurement physics atop [the Science Breadboard architecture]({filename}/breadboard.md), you inherit a pre-validated mechanical chassis, a filtered power distribution backplane, and a documented grounding scheme. Combined with our [CE-marking checklist for academic hardware]({filename}/ce-marking-checklist.md), this modular approach isolates regulatory testing to your novel sensor payload, compressing certification timelines from eighteen months to a matter of weeks and unlocking viable [economics for commercializing a niche scientific instrument]({filename}/economics-commercializing-niche-scientific-instrument.md).
+Designing power entry filters, protective earth topologies, and RF-tight enclosures from scratch for a niche instrument selling twenty units per year is an unsustainable allocation of capital—what we term the "Platform Tax." By building your proprietary measurement physics atop [the Science Breadboard architecture]({filename}/breadboard.md), you inherit a pre-validated mechanical chassis, a filtered power distribution backplane, and a documented grounding scheme. Combined with our [CE-marking checklist for academic hardware]({filename}/ce-marking-requirements.md), this modular approach isolates regulatory testing to your novel sensor payload, compressing certification timelines from eighteen months to a matter of weeks and unlocking viable [economics for commercializing a niche scientific instrument]({filename}/economics-commercializing-niche-scientific-instrument.md).
 
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 
 * [CE Marking Requirements for Custom Laboratory Equipment and Prototypes]({filename}/ce-marking-requirements.md)
-* [The CE-Marking Checklist for Academic Hardware]({filename}/ce-marking-checklist.md)
 * [The Science Breadboard: A Modular Architecture for Deep Tech]({filename}/breadboard.md)
 * [From 3D Printing to CNC: Scaling Hardware Enclosures]({filename}/3d-printing-to-cnc.md)
 * [The True Cost of a Hardware MVP]({filename}/true-cost-hardware-mvp.md)
