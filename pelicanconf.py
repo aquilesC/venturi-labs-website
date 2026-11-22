@@ -1,6 +1,6 @@
 AUTHOR = 'Aquiles'
 SITENAME = 'Venturi Labs'
-SITEURL = 'https://venturi-labs.eu'
+SITEURL = 'https://www.venturi-labs.eu'
 
 DIRECT_TEMPLATES = ['index', 'sitemap', 'resources']
 SITEMAP_SAVE_AS = 'sitemap.xml'

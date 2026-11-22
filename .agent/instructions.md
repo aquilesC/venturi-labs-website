@@ -4,7 +4,7 @@
 
 A marketing & content website for **Venturi Labs**, a Dutch deep-tech productization studio that turns niche academic lab inventions into professional, CE-marked scientific instruments. The site targets three audiences: **TTOs** (Tech Transfer Offices), **Principal Investigators** (PIs/researchers), and **engineers/the deep-tech ecosystem**.
 
-- **Live URL**: `https://venturi-labs.eu`
+- **Live URL**: `https://www.venturi-labs.eu`
 - **Static Site Generator**: [Pelican](https://getpelican.com/) (Python-based)
 - **Styling**: Tailwind CSS (see `tailwind.config.js`)
 - **Theme**: Custom, located at `theme/venturi/`
@@ -16,7 +16,7 @@ A marketing & content website for **Venturi Labs**, a Dutch deep-tech productiza
 ```
 venturi-labs/
 ├── pelicanconf.py              # Dev config (SITEURL, routes, menus, pagination)
-├── publishconf.py              # Production config (extends pelicanconf, sets SITEURL to https://venturi-labs.eu)
+├── publishconf.py              # Production config (extends pelicanconf, sets SITEURL to https://www.venturi-labs.eu)
 ├── requirements.txt            # Python deps (just pelican)
 ├── package.json                # Node deps (tailwindcss)
 ├── tailwind.config.js          # Tailwind config (custom colors, fonts, content paths)
