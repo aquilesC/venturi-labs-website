@@ -1,0 +1,78 @@
+# SEO Improvement Plan — venturi-labs.eu
+
+Audit date: 2026-12-01. Based on a crawl of the production build (`publishconf.py`, 103 pages), live HTTP checks against www.venturi-labs.eu, and a content scan of all 90 articles. No Search Console or analytics data yet. See "Data we still need".
+
+## Baseline (what is already fine)
+
+- 103 pages, all with unique `<title>` (≤ 60 chars) and unique meta descriptions, canonical tags, `lang="en"`, OG/Twitter tags.
+- Schema: Organization (global), BreadcrumbList (101 pages), Article (68) / TechArticle (22), CollectionPage, Service, ContactPage, WebSite.
+- 0 broken internal links; sitemap (102 URLs) identical to the build; robots.txt allows all and points at the sitemap.
+- HTTP → HTTPS and apex → www are 301s; HSTS and security headers set; legacy URLs (`/indexN.html`, `/author/*`, `/tag/*`) 301 to live pages.
+
+## Findings and actions, by impact
+
+Legend: **[auto]** = agent can do independently · **[you]** = needs your decision, access, or dashboard work.
+
+### P0. Broken or blocking
+
+| # | Issue | Action | Owner |
+|---|---|---|---|
+| 1 | Unknown URLs return **404 with an empty body** (0 bytes) for every user agent. `404.html` is deployed (reachable at `/404`, with a 200 status) but Cloudflare isn't serving it. Users following dead links see a blank page. | Check Cloudflare dashboard: Custom Error Rules, Workers routes, Pages project "404 handling". Nothing in `_redirects` explains it. | [you] |
+
+### P1. High impact
+
+| # | Issue | Action | Owner |
+|---|---|---|---|
+| 2 | **51 articles have no `Summary`**, so their meta descriptions are the first paragraph cut off with "...". 8 have no `SEO_Title`. Direct CTR loss in SERPs. | Write a 140–160 char, keyword-led Summary for each; add missing SEO_Titles (≤ 60 chars, keyword first). | [auto] |
+| 3 | **Landing pages don't target the bottom-of-funnel keywords** in `content_strategy.json` ("commercializing scientific instruments", "alternatives to university spin-offs", "hardware valorisation partner", "deep tech venture studio europe"). H1s are slogans with no keywords ("Valorisation-as-a-Service.", "Hardware Acceleration & Synergies.", "Initialize Connection"). | Make each H1 keyword-bearing; keep the slogan as eyebrow/sub-line. Tune `<title>`s; fix `/researchers/` suffix ("\| Venturi" → "\| Venturi Labs"). | [auto], you review |
+| 4 | **Keyword cannibalisation.** Clusters of near-duplicate articles: 8 × "big science instrument prototyping", 7 × "tech trap", 6 × "CE marking for measuring instruments", 4 × spin-off / carve-out / licensing. Google tends to rank one page per cluster and push the others down. | Per cluster: pick one main page, give siblings distinct sub-intents (retitle + re-angle), link siblings → main page with consistent anchors. Merge + 301 the weakest. Proposal in "Cluster proposal" below. | Retitling/linking [auto]; **merges need your OK** |
+| 5 | **AI-writing signals in the prose.** 61 of 90 articles were published on two dates. Per 1,000 words: 4.7 em dashes, 3.9 bold "**Label:**" lead-ins; 93 × "navigate", 48 × "fatal/kill/dies", 29 × "it's not X, it's Y". Risk under helpful-content signals. | Edit the worst offenders first (`hardware-abstraction-layer`, `engineering-rigor-…big-science`, `deep-tech-brain-drain`, `navigating-low-voltage-directive…`, `asset-carveout-vs-spinoff`), then sweep the rest. | [auto] |
+| 6 | **Thin evidence of expertise (E-E-A-T).** 0 images, 0 tables, 1 FAQ, external citations in only 4/90 articles. | Add authoritative citations (EU directives, EN standards, NWO/EIC/Horizon pages), comparison tables where content is comparative, FAQ blocks on the main page of each cluster. Real diagrams/photos and first-hand anecdotes need you. | citations/tables [auto]; experience & visuals [you] |
+
+### P2. Medium impact
+
+| # | Issue | Action | Owner |
+|---|---|---|---|
+| 7 | Weak internal linking to some articles (3–4 inbound links): `4tu-deal-terms…`, `moving-beyond-patent-pray…`, `distributors-vs-direct-sales`, `fractional-founder-pi`, `licensing-vs-spinoffs`, `open-source-hardware-academia`, `royalty-structures-carve-outs`, `saas-playbooks-kill-hardware`, `the-hidden-career-cost…`, `sustainable-deep-tech…`, `maximizing-public-rd-roi…`. `/contact/` has only 8 inbound links. | Add contextual links from related articles; bring each to ≥ 6 inbound. | [auto] |
+| 8 | All pages share the logo as `og:image`. | Per-category OG images (schematic style per design brief) | [you] / later |
+| 9 | No `Modified:` dates; articles never signal freshness. | Add `Modified:` when an article is materially edited (template already supports `dateModified`). | [auto], ongoing |
+
+### P3. Low impact / hygiene
+
+| # | Issue | Action | Owner |
+|---|---|---|---|
+| 10 | Unused 875 KB `theme/venturi/static/Aquiles_Carattino.jpg` deployed (templates use the 1.7 KB webp). | Delete it. | [auto] |
+| 11 | `/platform` → `/platform/` is a 307 (Cloudflare default). Harmless given canonicals. | None. | — |
+| 12 | Render-blocking Google Fonts + gtag in `<head>`; CWV not measured. | Measure with PageSpeed/CrUX once data is available; consider self-hosting fonts. | later |
+
+## Cluster proposal (for item 4, needs your OK before any merge)
+
+| Cluster | Proposed main page | Siblings: keep with distinct angle | Merge candidates |
+|---|---|---|---|
+| Big science prototyping | `best-practices-custom-instrument-prototyping-big-science` | procurement cycles, IP, grant consortiums, remote telemetry, to-standardized-products | `custom-instrument-prototyping-big-science-bridging-academia-fabs`, `engineering-rigor-custom-instrument-prototyping-big-science` → main page |
+| CE marking | `ultimate-guide-ce-marking-measuring-instruments` | technical file, LVD, EMI, modular chassis, hidden costs, when to test | `ce-marking-requirements` → main page |
+| Tech trap | `escaping-tech-trap-why-perfect-prototypes-fail` | customer discovery, grant funding, startup trap, systems engineering | `deep-tech-trap-over-engineering-before-validation`, `identifying-tech-trap-university-spin-offs` (decide after GSC data) |
+| Spin-off alternatives | `asset-carveout-vs-spinoff` | licensing flowchart, royalty structures, 4TU deal terms | none |
+
+Merges are deferred until GSC data shows which URL in each cluster already gets impressions. Merging the wrong way throws away rankings.
+
+## Data we still need
+
+- **Search Console**: Performance export (Queries + Pages, 16 months) and Indexing → Pages report. Enables: striking-distance (positions 8–20) pushes, cannibalisation confirmation, indexation problems.
+- **GA4**: landing-page report (sessions, engagement, conversions to `/contact/`).
+
+Drop CSV exports in `seo-data/` (gitignored) or set up a read-only service account.
+
+## Execution order
+
+1. [auto] Summaries + SEO_Titles for all articles missing them (#2)
+2. [auto] Landing-page H1/title keyword alignment (#3)
+3. [auto] Internal linking for under-linked pages + cluster sibling → main-page links (#7, #4 partial)
+4. [auto] Prose cleanup, worst offenders first, with citations/tables where useful (#5, #6)
+5. [auto] Remove unused image (#10)
+6. [you] Fix the 404 in Cloudflare (#1); provide GSC/GA4 data; approve cluster merges (#4)
+7. Merges + 301s, striking-distance optimisation, once data arrives
+
+## Progress log
+
+- 2026-12-01: Plan written.
