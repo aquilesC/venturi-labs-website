@@ -52,7 +52,7 @@ Adopting a science breadboard architecture is an upfront investment in systems e
 
 When a new academic prototype enters the commercialization pipeline, the engineering team no longer starts from zero. They do not design a new box. They do not write a new UI. They simply design the custom mounting brackets and PCB routing required to secure the new scientific payload onto the standard breadboard interface. 
 
-Physical R&D timelines drop from nine months to four months. Support debt is eradicated because field technicians are servicing a unified platform. By standardizing the infrastructure, engineers are finally free to focus entirely on what actually matters: the science.
+The model targets cutting physical R&D timelines from nine months to four. Support debt shrinks because field technicians service one unified platform instead of a dozen bespoke ones. By standardizing the infrastructure, engineers are finally free to focus entirely on what actually matters: the science.
 
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 

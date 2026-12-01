@@ -50,7 +50,7 @@ This section details your dissemination, communication, and exploitation measure
 > Niche scientific instruments frequently fail to secure the venture capital required for traditional spin-offs due to [limited early-stage Total Addressable Markets (TAM)]({filename}/market-analysis-trap-generic-tam.md). To guarantee the exploitation of the [Instrument Name], our consortium will execute an [asset carve-out strategy]({filename}/asset-carveout-vs-spinoff.md).
 >
 > 1. **IP Management:** The foreground IP generated (the novel sensor architecture) will be licensed directly to the productization execution partner.
-> 2. **Capital Efficiency:** Because the execution partner utilizes a compounding hardware architecture (shared power backplanes, standard EMI shielding, and unified UI frameworks), the cost of commercializing the instrument is reduced by an estimated 60%. This allows the technology to achieve operational profitability at low manufacturing volumes (20-50 units/year).
+> 2. **Capital Efficiency:** Because the execution partner utilizes a compounding hardware architecture (shared power backplanes, standard EMI shielding, and unified UI frameworks), the cost of commercializing the instrument is designed to be a fraction of a standalone build. This allows the technology to achieve operational profitability at low manufacturing volumes (20-50 units/year).
 > 3. **Talent Retention:** The lead academic hardware engineer (Postdoc) will transition into a structured [12-month industrialization sprint]({filename}/1-year-sprint.md) with the product studio, ensuring zero loss of tacit knowledge and anchoring high-value deep tech talent within the regional ecosystem.
 
 ## Why This Approach Wins

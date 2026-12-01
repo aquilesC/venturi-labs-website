@@ -13,7 +13,7 @@ As detailed in [our ultimate regulatory guide for scientific hardware]({filename
 
 ## Why Test House Quotes Represent Only the Tip of the Iceberg
 
-An accredited compliance laboratory charges by the day for chamber time, specialized test engineers, and formal report generation. Their fee assumes that the instrument arriving on their loading dock passes every conducted emission, radiated immunity, dielectric withstand, and single-fault thermal test on the first attempt. In reality, upward of 70% of first-time hardware submissions fail initial EMC or safety screening.
+An accredited compliance laboratory charges by the day for chamber time, specialized test engineers, and formal report generation. Their fee assumes that the instrument arriving on their loading dock passes every conducted emission, radiated immunity, dielectric withstand, and single-fault thermal test on the first attempt. In reality, first-attempt failures at EMC or safety screening are common for instruments that were not designed for compliance from the start.
 
 When an academic TRL 4 prototype fails in an anechoic chamber, the financial meter accelerates across three distinct vectors:
 

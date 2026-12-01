@@ -44,7 +44,7 @@ The academic spin-off should not be the only vehicle for valorisation. If your g
 
 This is the exact gap the centralized product studio model fills. Instead of launching a fragile startup, you partner with a productization engine.
 * **Fractional Advisory:** You remain in academia, joining the project purely as a Scientific Advisor to guide the vision and validate the data. 
-* **Centralized Engineering:** An external engineering team ports your novel science payload onto a pre-existing, standardized hardware and software framework, cutting development time in half.
+* **Centralized Engineering:** An external engineering team ports your novel science payload onto a pre-existing, standardized hardware and software framework, an approach designed to halve development time.
 * **The Asset Carve-Out:** Once the tool is generating reliable revenue, the product is sold as a standalone asset to a major global distributor (e.g., Thermo Fisher, Malvern), triggering royalties for the lab without the friction of an IPO or a startup acquisition.
 
 Your lab’s breakthroughs deserve to reach the commercial market, but they shouldn't require sacrificing your academic career to get there. Keep your focus on the next big paper, and let a dedicated engine handle the industrialization.

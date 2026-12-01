@@ -49,7 +49,7 @@ The PI does not become a CEO. The PI provides the scientific validation, partici
 For TTOs evaluating deep tech transfer structures, the financial comparison between a spin-off and an asset carve-out is stark.
 
 **Spin-off model:**
-The TTO receives equity (typically 5–15%) in a new company with no revenue, no infrastructure, and a high probability of failure. The expected value of this equity, discounted for the ~90% failure rate of deep tech hardware startups, is often close to zero. Royalty income depends entirely on the spin-off surviving long enough to generate sales.
+The TTO receives equity (typically 5–15%) in a new company with no revenue, no infrastructure, and a high probability of failure. The expected value of this equity, discounted for the high failure rate of deep tech hardware startups, is often close to zero. Royalty income depends entirely on the spin-off surviving long enough to generate sales.
 
 **Asset carve-out model:**
 The TTO receives a licensing fee and royalties from an established entity that already has the infrastructure to produce and sell the instrument. Revenue begins when "Serial #001" ships—not when the company achieves profitability. The execution risk is fundamentally lower because the licensee is not building corporate infrastructure; it is adding a product line to an existing operation.
