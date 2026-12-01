@@ -8,7 +8,7 @@ Summary: Asset carve-outs vs. spin-offs for university lab instruments: overhead
 
 When a university Technology Transfer Office identifies a commercially viable piece of scientific instrumentation, the institutional reflex is almost always the same: incorporate a spin-off company.
 
-The TTO drafts articles of incorporation. The PI is named as a founder, typically alongside one or two postdocs. A licensing agreement is negotiated—often an exclusive, worldwide license in exchange for equity and future royalties. The new entity is then pointed toward the venture capital ecosystem and told to raise a seed round.
+The TTO drafts articles of incorporation. The PI is named as a founder, typically alongside one or two postdocs. A licensing agreement is negotiated, often an exclusive, worldwide license in exchange for equity and future royalties. The new entity is then pointed toward the venture capital ecosystem and told to raise a seed round.
 
 For software innovations with massive addressable markets, this playbook can work. For niche scientific hardware that might sell 30–80 units per year, it is a structural trap. The spin-off model imposes an enormous overhead of corporate administration, fundraising, and CEO responsibilities onto researchers whose unique value lies in their scientific and engineering expertise. (For a deeper analysis of why the VC-backed spin-off model fails niche hardware, see [The Startup Trap]({filename}/startup_trap.md).)
 
@@ -22,18 +22,18 @@ A newly incorporated hardware spin-off must immediately fund:
 
 * **Corporate infrastructure:** Office space, legal entity maintenance, accounting, insurance, and employer obligations under Dutch or European labor law
 * **Hiring:** At minimum, a CEO (often the PI, reluctantly), a business development lead, and additional engineering capacity
-* **Redundant R&D:** The new company must independently engineer a commercial enclosure, write a software stack, navigate CE marking, and establish manufacturing supply chains—all from scratch
+* **Redundant R&D:** The new company must independently engineer a commercial enclosure, write a software stack, navigate CE marking, and establish manufacturing supply chains, all from scratch
 * **Fundraising overhead:** Pitching to investors, negotiating term sheets, producing financial projections for a market that defies standard SaaS metrics
 
-Before the spin-off has sold a single instrument, it has consumed €200k–€500k in structural overhead. For a niche product with €15k–€40k unit economics and a 40-unit annual market, the math is fatal. The company needs years of cash-burning operations before it can reach break-even—if it ever does.
+Before the spin-off has sold a single instrument, it has consumed €200k–€500k in structural overhead. For a niche product with €15k–€40k unit economics and a 40-unit annual market, the math does not close. The company needs years of cash-burning operations before it can reach break-even, if it ever does.
 
 The PI, meanwhile, has been transformed from a world-class optical engineer into a distressed startup CEO managing payroll and investor relations.
 
 ## What is an Asset Carve-Out?
 
-An asset carve-out separates the intellectual property from the individual. Instead of licensing the IP to a new, founder-dependent company, the TTO licenses the specific technology—the patent, the know-how, the prototype specifications—directly to an established execution partner.
+An asset carve-out separates the intellectual property from the individual. Instead of licensing the IP to a new, founder-dependent company, the TTO licenses the specific technology (the patent, the know-how, the prototype specifications) directly to an execution partner.
 
-The critical distinction is structural: the execution partner is not a startup. It is an existing entity with a proven track record in industrializing scientific hardware. It already possesses the commercial infrastructure—the engineering team, the manufacturing supply chain, the software architecture, the regulatory compliance framework—that the spin-off would have to build from zero. This is the operational model we describe in detail in [The Valorisation-as-a-Service Framework]({filename}/valorization-as-a-service.md).
+The critical distinction is structural. The execution partner is an entity set up to industrialize scientific hardware across many instruments, so it already holds the commercial infrastructure the spin-off would have to build from zero: the engineering team, the manufacturing supply chain, the software architecture and the regulatory compliance framework. This is the operational model we describe in detail in [The Valorisation-as-a-Service Framework]({filename}/valorization-as-a-service.md).
 
 Under an asset carve-out, the TTO negotiates a licensing agreement with the execution partner. The agreement defines:
 
@@ -52,19 +52,19 @@ For TTOs evaluating deep tech transfer structures, the financial comparison betw
 The TTO receives equity (typically 5–15%) in a new company with no revenue, no infrastructure, and a high probability of failure. The expected value of this equity, discounted for the high failure rate of deep tech hardware startups, is often close to zero. Royalty income depends entirely on the spin-off surviving long enough to generate sales.
 
 **Asset carve-out model:**
-The TTO receives a licensing fee and royalties from an established entity that already has the infrastructure to produce and sell the instrument. Revenue begins when "Serial #001" ships—not when the company achieves profitability. The execution risk is fundamentally lower because the licensee is not building corporate infrastructure; it is adding a product line to an existing operation.
+The TTO receives a licensing fee and royalties from an entity that already has the infrastructure to produce and sell the instrument. Revenue begins when "Serial #001" ships, rather than when a new company reaches profitability. Execution risk is lower because the licensee adds a product line to an existing operation instead of building corporate infrastructure.
 
-Frameworks such as the **4TU.CRIS deal terms** or standard WIPO licensing templates provide well-established precedents for structuring these agreements. The negotiation is faster, the legal costs are lower, and the outcome is more predictable. For practical guidance on structuring the initial budget within this framework, see [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md).
+Frameworks such as the **4TU deal terms** or standard [WIPO licensing guidance](https://www.wipo.int/technology-transfer/en/) provide well-established precedents for structuring these agreements. The negotiation is faster, the legal costs are lower, and the outcome is more predictable. For practical guidance on structuring the initial budget within this framework, see [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md).
 
 ## Protecting the Researcher
 
 Beyond financial mechanics, the asset carve-out model addresses the most human dimension of tech transfer: it protects the researcher.
 
-The spin-off model asks PIs to assume enormous personal risk. They must leave secure academic positions, sacrifice publishing output during critical career stages, and navigate a startup ecosystem that is structurally hostile to niche hardware. When the spin-off fails—as most do—the PI has lost years of academic productivity and often re-enters the research community with diminished momentum. We examine this dynamic in depth in [The Hidden Career Cost of the Academic Spin-off]({filename}/career-cost.md).
+The spin-off model asks PIs to assume enormous personal risk. They must leave secure academic positions, sacrifice publishing output during critical career stages, and navigate a startup ecosystem that is structurally hostile to niche hardware. When the spin-off fails, as most do, the PI has lost years of academic productivity and often re-enters the research community with diminished momentum. We examine this dynamic in depth in [The Hidden Career Cost of the Academic Spin-off]({filename}/career-cost.md).
 
-The carve-out model preserves the PI's academic trajectory. Their invention reaches the market through a professional execution partner. They retain authorship of the underlying science. They can continue to publish, supervise PhD candidates, and pursue their next research breakthrough—all while receiving royalty income from a commercialized product carrying their name.
+The carve-out model preserves the PI's academic trajectory. Their invention reaches the market through a professional execution partner. They retain authorship of the underlying science. They can continue to publish, supervise PhD candidates, and pursue their next research breakthrough while receiving royalty income from a commercialized product carrying their name.
 
-For TTOs whose mandate is to maximize the impact of academic research, the asset carve-out is not a compromise. It is a structurally superior mechanism for getting niche scientific hardware from the lab bench to the global market. At the ecosystem level, this model is also critical for [retaining deep tech engineering talent]({filename}/deep-tech-brain-drain.md) that would otherwise leave hardware entirely.
+For TTOs whose mandate is to maximize the impact of academic research, the asset carve-out is the better-suited mechanism for getting niche scientific hardware from the lab bench to the global market. At the ecosystem level, this model is also critical for [retaining deep tech engineering talent]({filename}/deep-tech-brain-drain.md) that would otherwise leave hardware entirely.
 
 Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
@@ -73,5 +73,5 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 * [Designing Royalty Structures for Hardware Asset Carve-Outs]({filename}royalty-structures-carve-outs.md)
 * [Identifying the Tech Trap in University Spin-offs]({filename}/identifying-tech-trap-university-spin-offs.md)
 * [From Custom Instrument Prototyping for Big Science to Standardized Products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md)
-- [The Status Quo: Why Brilliant Deep Tech IP is Abandoned]({filename}/abandoning-ip.md)
+* [The Status Quo: Why Brilliant Deep Tech IP is Abandoned]({filename}/abandoning-ip.md)
 * [4TU Deal Terms Alternative: Structuring University IP Asset Carve-Outs]({filename}/4TU-deals.md)
