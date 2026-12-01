@@ -7,7 +7,7 @@ slug: systems-engineering-solutions-break-free-tech-trap
 Date: 2026-10-31
 Summary: Systems engineering patterns that turn monolithic academic rigs into modular instruments, from interface control documents to hardware abstraction layers.
 
-Throughout this series, we have examined how the **Tech Trap** seduces academic hardware teams into endless physics optimization ([Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)), how venture capital pressure incentivizes feature bloat ([How the "Startup Trap" Feeds the Tech Trap in Scientific Hardware]({filename}/how-startup-trap-feeds-tech-trap-scientific-hardware.md)), and why prototypes stall horizontally at TRL 4 ([The TRL 4 Tech Trap: Why Academic Hardware Dies on the Bench]({filename}/bench-trap.md)).
+Throughout this series, we have examined how the **Tech Trap** seduces academic hardware teams into endless physics optimization ([Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)), how venture capital pressure incentivizes feature bloat ([The Startup Trap]({filename}/startup_trap.md)), and why prototypes stall horizontally at TRL 4 ([The TRL 4 Tech Trap: Why Academic Hardware Dies on the Bench]({filename}/bench-trap.md)).
 
 However, diagnosing the behavioral root causes of over-engineering is only half the battle. Even when a Principal Investigator and lead postdoc consciously resolve to stop tweaking the physics and ship a minimum viable instrument, they often find themselves physically unable to do so. 
 

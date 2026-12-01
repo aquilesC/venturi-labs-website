@@ -48,7 +48,7 @@ If you decide to hire a grant writing agency, you must treat them as an *acceler
 **How to structure the relationship:**
 
 1.  **You write the User Requirements:** Do not let a consultant guess what the lab needs. You must define the technical milestones and how your prototype crosses the [TRL 4 to TRL 8 chasm]({filename}/surviving-trl5-chasm.md).
-2.  **You dictate the Economics:** If your hardware requires low-volume manufacturing to reach profitability, ensure the consultant builds the financial tables around that reality, rather than forcing a hyper-growth [VC funding model that doesn't fit your physics]({filename}/vc-funding-mismatch.md).
+2.  **You dictate the Economics:** If your hardware requires low-volume manufacturing to reach profitability, ensure the consultant builds the financial tables around that reality, rather than forcing a hyper-growth [VC funding model that doesn't fit your physics]({filename}/startup_trap.md).
 3.  **They format, edit, and align:** Let the agency map your ground-truth business model into the specific bureaucratic templates and character limits required by the funding body.
 
 ## Final Thought

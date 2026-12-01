@@ -62,7 +62,7 @@ The final pillar is unique to public funding and is frequently overlooked. *[Add
 
 Because public grants are non-dilutive taxpayer funds, agencies are legally prohibited from subsidizing projects that private markets are already willing to finance. 
 
-*   **The Deep Tech Valley of Death:** For physical hardware, additionality is usually proven by highlighting the [structural mismatch between traditional venture capital and deep tech timelines]({filename}/vc-funding-mismatch.md). VCs demand hyper-growth and massive early-stage TAMs, making them allergic to niche, low-volume scientific instruments that require intensive upfront engineering (the ["Platform Tax"]({filename}/budgeting.md)) before reaching profitability.
+*   **The Deep Tech Valley of Death:** For physical hardware, additionality is usually proven by highlighting the [structural mismatch between traditional venture capital and deep tech timelines]({filename}/startup_trap.md). VCs demand hyper-growth and massive early-stage TAMs, making them allergic to niche, low-volume scientific instruments that require intensive upfront engineering (the ["Platform Tax"]({filename}/budgeting.md)) before reaching profitability.
 *   **Proving Market Failure:** You must explain why private equity will not touch your [TRL 4-to-7 development phase]({filename}/surviving-trl5-chasm.md) due to high technical risk and extended payback periods. 
 *   **The Catalyst Effect:** Prove that securing this specific grant is the exact catalyst needed to de-risk the technology to a point where private co-investors or industrial clients *will* step in (backed by [pre-award letters of support]({filename}/letters_support.md)). Show how public money crowds in private capital rather than replacing it.
 

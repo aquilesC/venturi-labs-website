@@ -4,6 +4,7 @@ Category: Researchers
 Tags: NWO Grant, Valorisation, Impact Strategy, Letters of Support
 CTA_Target: PI
 Date: 2026-05-19
+slug: securing-industry-letters-of-support-early-the-key-to-winning-nwo-grants
 Summary: Why PIs should secure industry letters of support early for NWO grant proposals, what a strong letter contains, and how to choose a commercialization partner.
 
 Drafting the "Knowledge Utilization" section of a major grant proposal is often left to the final weeks before submission. For Principal Investigators (PIs) developing complex physical hardware, this delay is a critical misstep. 

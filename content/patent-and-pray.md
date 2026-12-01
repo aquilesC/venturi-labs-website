@@ -1,6 +1,7 @@
 Title: Moving Beyond "Patent & Pray": Actionable Impact Metrics for NWO Proposals
 SEO_Title: Beyond Patent & Pray: Actionable NWO Impact Metrics
 Date: 2026-05-19
+slug: moving-beyond-patent-pray-actionable-impact-metrics-for-nwo-proposals
 Category: Researchers
 Tags: NWO Grant, Valorisation, Hardware Deployment, Impact Strategy
 CTA_Target: PI

@@ -15,7 +15,7 @@ However, hidden within this polished document is often a fatal flaw that will im
 
 In the ["Impact" or commercialization section]({filename}/write-horizon-impact.md) of the proposal—one of the [four universal pillars of a winning deep tech grant]({filename}/anatomy-of-a-winning-deep-tech-grant.md)—you will frequently find a claim that your niche scientific instrument is targeting a "€50 Billion Global Semiconductor Market." This massive number represents the Total Addressable Market (TAM). 
 
-Outsourced grant writers often default to this generic approach because [traditional venture capital demands massive markets]({filename}/vc-funding-mismatch.md), and a top-down market analysis is much faster to draft. They copy an industry-wide revenue total from an analyst report—which includes products and buyer types entirely unrelated to your technology—and apply it to your startup. 
+Outsourced grant writers often default to this generic approach because [traditional venture capital demands massive markets]({filename}/startup_trap.md), and a top-down market analysis is much faster to draft. They copy an industry-wide revenue total from an analyst report—which includes products and buyer types entirely unrelated to your technology—and apply it to your startup. 
 
 ## Why Top-Down Fails the "Jury Test"
 
@@ -54,6 +54,6 @@ By embracing a bottom-up market analysis, you are telling the evaluators the tru
 * [Pricing Niche Hardware: How to Value Instruments When You Only Sell 30 Units a Year]({filename}/how-to-price-niche-scientific-instrument.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
 * [Securing the First 5 Customers: How to Get Meaningful LOIs for Unfinished Lab Instruments]({filename}/securing-first-5-customers.md)
-* [The VC Funding Mismatch for Deep Tech: Why Niche Hardware Needs a New Model]({filename}/vc-funding-mismatch.md)
+* [The Startup Trap: Why Venture Capital Fails Niche Scientific Hardware]({filename}/startup_trap.md)
 
 Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

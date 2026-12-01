@@ -17,7 +17,7 @@ In these projects, the academic team shows up to every quarterly review with imp
 
 It is remarkably easy for a licensing manager or investment committee to confuse technical activity with commercial progress. Academic inventors are world-class domain experts; when they tell a TTO committee that the instrument *must* undergo a six-month redesign to reduce thermal drift by 0.05 Kelvin before it can be shown to industrial partners, few generalist case managers have the systems engineering background to challenge them.
 
-Moreover, as we examined in [How the "Startup Trap" Feeds the Tech Trap in Scientific Hardware]({filename}/how-startup-trap-feeds-tech-trap-scientific-hardware.md), institutional pressure to build a "big story" for venture investors often rewards teams for adding complexity. Without a rigorous [TRL 4 technical audit for TTOs]({filename}/trl-4-audit-tto.md), universities routinely approve follow-on funding for physics refinements while the core productization bottlenecks—fragile software, zero regulatory architecture, and unvalidated unit economics—remain completely untouched.
+Moreover, as we examined in [The Startup Trap]({filename}/startup_trap.md), institutional pressure to build a "big story" for venture investors often rewards teams for adding complexity. Without a rigorous [TRL 4 technical audit for TTOs]({filename}/trl-4-audit-tto.md), universities routinely approve follow-on funding for physics refinements while the core productization bottlenecks—fragile software, zero regulatory architecture, and unvalidated unit economics—remain completely untouched.
 
 ## Five Red Flags That a Spin-off Is in the Tech Trap
 
@@ -47,6 +47,6 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 
 * [The TRL 4 Audit: How TTOs Can Evaluate Hardware Readiness]({filename}/trl-4-audit-tto.md)
 * [The Bench Trap: Where Deep Tech Innovation Goes to Die]({filename}/bench-trap.md)
-* [How the "Startup Trap" Feeds the Tech Trap in Scientific Hardware]({filename}/how-startup-trap-feeds-tech-trap-scientific-hardware.md)
+* [The Startup Trap: Why Venture Capital Fails Niche Scientific Hardware]({filename}/startup_trap.md)
 * [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Valorization-as-a-Service: A New Model for Tech Transfer]({filename}/valorization-as-a-service.md)

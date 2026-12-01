@@ -25,7 +25,7 @@ The root of the problem often lies in the funding landscape. Many traditional VC
 
 Hardware spin-offs, particularly those emerging from university labs, have a completely different cash flow profile. They require heavy upfront investment in R&D, prototyping, and manufacturing setup before a single unit is sold. The revenue curve is often flat for a long time, followed by a step-function increase once the product finally ships. 
 
-This creates a severe [VC funding mismatch]({filename}vc-funding-mismatch.md). Investors expecting SaaS-like rapid revenue growth quickly grow impatient when the hardware company is still debugging its beta units a year post-investment. This pressure often forces founders to launch prematurely, resulting in a flawed product that destroys the company's reputation.
+This creates a severe [VC funding mismatch]({filename}/startup_trap.md). Investors expecting SaaS-like rapid revenue growth quickly grow impatient when the hardware company is still debugging its beta units a year post-investment. This pressure often forces founders to launch prematurely, resulting in a flawed product that destroys the company's reputation.
 
 ## Forging a Hardware-Native Playbook
 

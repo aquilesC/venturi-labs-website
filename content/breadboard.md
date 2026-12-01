@@ -4,6 +4,7 @@ Category: Engineering
 Tags: Hardware Architecture, DAQ Systems, Engineering Frameworks, Prototyping
 CTA_Target: Engineering
 Date: 2026-05-19
+slug: the-science-breadboard-approach-eradicating-the-platform-tax
 Summary: The Science Breadboard: a shared power, DAQ and enclosure platform that removes the repeated platform tax from turning lab instruments into products.
 
 Walk into any advanced physics or chemistry lab, and you will see incredible scientific instruments that are completely unscalable. 

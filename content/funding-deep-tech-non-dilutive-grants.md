@@ -7,7 +7,7 @@ slug: funding-deep-tech-non-dilutive-grants
 Date: 2026-10-25
 Summary: A guide to non-dilutive funding for deep tech hardware in Europe: EIC Accelerator, Eurostars, NWO Take-off, EXIST, Innovate UK and how to bridge lab to market.
 
-Securing capital for a deep tech startup—especially hardware—can be a daunting challenge. The high costs of early-stage R&D and the ["Platform Tax"]({filename}/budgeting.md) of engineering physical products often clash with the expectations of [traditional venture capital]({filename}/vc-funding-mismatch.md). While software startups can iterate rapidly on minimal early capital, physical deep tech ventures face longer cycles and significant upfront expenditure before reaching commercial maturity—leading many into the [TRL 5 chasm]({filename}/surviving-trl5-chasm.md). Fortunately, numerous European and national funding bodies offer non-dilutive grants designed specifically to bridge the gap between an academic prototype and a commercially viable product.
+Securing capital for a deep tech startup—especially hardware—can be a daunting challenge. The high costs of early-stage R&D and the ["Platform Tax"]({filename}/budgeting.md) of engineering physical products often clash with the expectations of [traditional venture capital]({filename}/startup_trap.md). While software startups can iterate rapidly on minimal early capital, physical deep tech ventures face longer cycles and significant upfront expenditure before reaching commercial maturity—leading many into the [TRL 5 chasm]({filename}/surviving-trl5-chasm.md). Fortunately, numerous European and national funding bodies offer non-dilutive grants designed specifically to bridge the gap between an academic prototype and a commercially viable product.
 
 For founders seeking a [capital-efficient hardware strategy]({filename}/capital-efficient-hardware-startups.md), non-dilutive grants provide the runway needed to de-risk core technical risks, build compliance-ready prototypes, and establish early customer traction without suffering premature equity dilution.
 
@@ -111,7 +111,7 @@ Additionally, if you are considering hiring an agency to navigate this complex a
 * [Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process]({filename}/outsourcing-deep-tech-grants.md)
 * [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}/eic-accelerator-deep-tech.md)
 * [NWO Take-off Phase 1 Budget Template and Feasibility Study Guide]({filename}/nwo-takeoff-budget.md)
-* [The VC Funding Mismatch for Deep Tech: Why Niche Hardware Needs a New Model]({filename}/vc-funding-mismatch.md)
+* [The Startup Trap: Why Venture Capital Fails Niche Scientific Hardware]({filename}/startup_trap.md)
 * [De-Risking NWO & Horizon Europe Grants: A Strategic Approach for TTOs]({filename}/de-risking-NWO.md)
 * [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
 * [Scaling a Niche Scientific Instrument Without Diluting Founder Equity]({filename}/scaling-niche-scientific-instrument-without-equity-dilution.md)

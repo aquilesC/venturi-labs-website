@@ -4,6 +4,7 @@ Category: Engineering
 Tags: Supply Chain, Hardware Scaling, Vendor Management, Deep Tech
 CTA_Target: Engineering
 Date: 2026-05-19
+slug: low-volume-manufacturing-the-engine-of-deep-tech
 Summary: Why low-volume manufacturing suits scientific instruments: capital-efficient scaling, specialised machine shops and opto-mechanical vendors.
 
 The hardware technology industry is obsessed with economies of scale. The standard playbook dictates that to make a physical product profitable, you must quickly move from expensive prototypes to injection molding and mass manufacturing in the tens of thousands of units. 

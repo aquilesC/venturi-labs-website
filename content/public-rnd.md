@@ -4,6 +4,7 @@ Category: Ecosystem
 Tags: Regional Development, Funding Strategy, HTSM, Capital Efficiency
 CTA_Target: Ecosystem
 Date: 2026-05-19
+slug: maximizing-public-rd-roi-a-new-model-for-deep-tech-ecosystems
 Summary: Why public R&D spending on lab hardware yields few products, and how regional boards can fund shared productization to raise the return on deep tech grants.
 
 European regional development boards and national funding agencies pour billions of euros into advanced scientific research every year. The explicit goal of this capital is to stimulate regional economies, create high-skill jobs, and solve pressing societal challenges through technological innovation.
@@ -53,4 +54,4 @@ Interested in regional deep-tech productization partnerships? [Partner with Vent
 - [Capital Efficient Hardware Startups Without Venture Capital]({filename}/capital-efficient-hardware-startups.md)
 - [The Valorisation-as-a-Service Framework: A New Playbook for TTOs]({filename}/valorization-as-a-service.md)
 - [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
-* [The Deep Tech Brain Drain: Why Europe Loses its Best Hardware Engineers to Software]({filename}/deep-tech-brain-drain.md)
+* [The "Scipreneur" Gap: Why Europe's Hardware Postdocs Leave Deep Tech]({filename}/scipreneur-gap.md)

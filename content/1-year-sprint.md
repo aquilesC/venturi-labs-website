@@ -4,6 +4,7 @@ Category: Researchers
 Tags: Career Pathways, Postdocs, Scipreneur, Productization Sprint
 CTA_Target: PI
 Date: 2026-05-19
+slug: the-1-year-productization-sprint-bridging-the-bench-to-market-gap
 Summary: A 1-year productization sprint keeps the postdoc who built a lab instrument on the project and turns the bench prototype into a product, without a spin-off.
 
 There is a glaring structural flaw in how universities handle the commercialization of physical scientific instruments. When a breakthrough tool is developed—whether it is a custom optical array or a precision microfluidic holder—the focus is entirely on the intellectual property and the patents. 

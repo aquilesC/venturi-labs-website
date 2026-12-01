@@ -4,6 +4,7 @@ Category: Engineering
 Tags: Hardware Abstraction Layer, DAQ Systems, Open Hardware, Software Architecture, Python
 CTA_Target: Engineering
 Date: 2026-06-16
+slug: why-we-built-a-hardware-abstraction-layer-for-niche-instruments
 Summary: Why we built a hardware abstraction layer for niche instruments: decoupling software from sensors and drivers so components can be swapped without a rewrite.
 
 In the world of niche scientific instrumentation, every product is supposedly unique. Each custom metrology tool, each novel spectroscopy platform, each bespoke nanoparticle deposition system is built as if it were the first instrument ever constructed.

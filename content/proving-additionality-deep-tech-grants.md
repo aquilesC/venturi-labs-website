@@ -7,7 +7,7 @@ slug: proving-additionality-deep-tech-grants
 Date: 2026-10-31
 Summary: How to prove additionality and non-bankability in EIC Accelerator and other EU hardware grants by isolating industrialization costs private capital won't fund.
 
-When engineering a piece of breakthrough scientific hardware, academic founders frequently hit a frustrating paradox. To prove their technology works in the real world ([TRL 6 or 7]({filename}/navigating_trl.md)), they need significant capital for productization, [CE-marking]({filename}/ce-marking-requirements.md), and [supply chain mapping]({filename}/supply-chain-resilience-niche-scientific-instrument.md). But when they pitch to [traditional venture capitalists]({filename}/vc-funding-mismatch.md), the answer is almost always a polite refusal, citing that the technology is "too early," "too capital intensive," or "lacks a massive immediate market."
+When engineering a piece of breakthrough scientific hardware, academic founders frequently hit a frustrating paradox. To prove their technology works in the real world ([TRL 6 or 7]({filename}/navigating_trl.md)), they need significant capital for productization, [CE-marking]({filename}/ce-marking-requirements.md), and [supply chain mapping]({filename}/supply-chain-resilience-niche-scientific-instrument.md). But when they pitch to [traditional venture capitalists]({filename}/startup_trap.md), the answer is almost always a polite refusal, citing that the technology is "too early," "too capital intensive," or "lacks a massive immediate market."
 
 This financing gap between an [academic bench prototype (TRL 4)]({filename}/bench-trap.md) and a deployable, scaled system (TRL 7) is universally known as the **[Valley of Death]({filename}/surviving-trl5-chasm.md)**. According to the European Investment Bank (EIB), deep tech startups require up to three and a half times the capital that regular software startups need to hit the same revenue milestones.
 
@@ -56,7 +56,7 @@ Your technology is high-risk, capital-intensive, and unbankable—and that is ex
 * [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
 * [Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
 * [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}/eic-accelerator-deep-tech.md)
-* [The VC Funding Mismatch for Deep Tech: Why Niche Hardware Needs a New Model]({filename}/vc-funding-mismatch.md)
+* [The Startup Trap: Why Venture Capital Fails Niche Scientific Hardware]({filename}/startup_trap.md)
 * [The Market Analysis Trap: Why Generic TAM Destroys Deep Tech Grants]({filename}/market-analysis-trap-generic-tam.md)
 * [The TRL 5 Chasm: How TTOs Can Help Researchers Survive the Deadliest Phase of Deep Tech]({filename}/surviving-trl5-chasm.md)
 * [Grant Funding and the Tech Trap: Building for Reviewers vs. Customers]({filename}/grant-funding-tech-trap-building-for-reviewers-vs-customers.md)

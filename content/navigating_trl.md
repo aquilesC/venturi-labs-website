@@ -4,6 +4,7 @@ Category: Researchers
 Tags: Horizon Europe, TRL, Hardware Scaling, Commercialization
 CTA_Target: PI
 Date: 2026-05-19
+slug: navigating-the-trl-ladder-for-instruments-escaping-the-bench-trap
 Summary: Why TRL 4 to TRL 8 is a non-linear cliff for scientific instruments, and how a systems engineering approach and a reusable architecture bridge the gap.
 
 For researchers applying for EU funding, the Technology Readiness Level (TRL) scale is an unavoidable metric. Originally developed by NASA, the TRL scale has been fully adopted by the European Commission to evaluate the maturity of a project. 

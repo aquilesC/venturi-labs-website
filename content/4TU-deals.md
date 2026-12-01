@@ -4,6 +4,7 @@ Category: TTOs
 Tags: 4TU Deal Terms, Tech Transfer, IP Valorisation, Asset Carve-Out, Spin-off
 CTA_Target: TTO
 Date: 2026-06-30
+slug: 4tu-deal-terms-alternative-structuring-university-ip-asset-carve-outs
 Summary: How TTOs can carve niche instrument IP out to an execution partner through licensing and milestone royalties, compared with standard Dutch 4TU spin-off terms.
 
 ## Rethinking the Standard Spin-off Playbook

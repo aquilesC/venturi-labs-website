@@ -98,7 +98,7 @@ Source: Search Console API (16 months), URL Inspection API on all 102 sitemap UR
 | # | Action | Owner |
 |---|---|---|
 | 13 | In Search Console, **Request indexing** (URL Inspection, ~10/day) for `/`, `/researchers/`, `/universities/`, `/platform/`, and the cluster main pages: `ultimate-guide-ce-marking…`, `best-practices-…big-science`, `escaping-tech-trap…`, `asset-carve-outs-vs-spin-offs…`, `funding-deep-tech-non-dilutive-grants`, `economics-commercializing…` | [you] |
-| 14 | Consolidate the overlapping thesis pieces. Proposal: **Startup/VC** `startup_trap` ← `vc-funding-mismatch`, `how-startup-trap-feeds-tech-trap…`; **talent** `scipreneur-gap` ← `deep-tech-brain-drain` (keep `paths-postdocs` as the TTO angle and `1-year-sprint` as the mechanism). Each merge = content folded in + 301. | approve, then [auto] |
+| 14 | **Done 2026-12-01.** Consolidate the overlapping thesis pieces. Proposal: **Startup/VC** `startup_trap` ← `vc-funding-mismatch`, `how-startup-trap-feeds-tech-trap…`; **talent** `scipreneur-gap` ← `deep-tech-brain-drain` (keep `paths-postdocs` as the TTO angle and `1-year-sprint` as the mechanism). Each merge = content folded in + 301. | approve, then [auto] |
 | 15 | Rewrite the thin articles with real specifics (started: `standardizing-io`, commit `fcfbfb1`). | [auto] |
 | 16 | Brand entity: add `sameAs` (LinkedIn company page, other official profiles) to the Organization JSON-LD; create or verify a Google Business Profile if eligible. | [you] give the URLs, then [auto] |
 
@@ -114,6 +114,8 @@ Source: Search Console API (16 months), URL Inspection API on all 102 sitemap UR
 - 2026-12-01: 39 over-long Summaries (220–375 chars, cut off in SERPs) shortened; `check_site.py` now warns on Summary > 160.
 - 2026-12-01: Cluster sibling → main-page links verified (one missing link added).
 - 2026-12-01: `standardizing-io` rewritten (580 → 1,200 words, connector policy table, standards, EMC and safety).
+- 2026-12-01: #14 done: merged `vc-funding-mismatch` + `how-startup-trap-feeds-tech-trap…` into `startup_trap`, and `deep-tech-brain-drain` into `scipreneur-gap` (retitled toward "deep tech brain drain"; URL unchanged). 301s added, older redirects repointed to avoid chains, all inbound links repointed. Build diff: only the 3 merged URLs removed.
+- 2026-12-01: Pinned explicit `slug:` on the 19 articles that derived their URL from the title, so title edits can no longer change URLs.
 
 ### Next up (auto)
 

@@ -4,6 +4,7 @@ Category: TTOs
 Tags: Talent Retention, Career Pathways, Ecosystem, Scipreneur
 CTA_Target: TTO
 Date: 2026-05-19
+slug: building-commercial-pathways-for-postdocs-how-ttos-can-stop-the-deep-tech-brain-drain
 Summary: How TTOs can build commercial career paths for hardware postdocs, keep the people who built the prototype on the project, and stop the deep tech brain drain.
 
 When Tech Transfer Offices (TTOs) evaluate a newly developed scientific instrument, the conversation naturally centers on intellectual property. Who owns the foreground IP? Are there existing background patents? Can we secure a broad enough claim to attract investors? 
@@ -48,5 +49,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 
 - [The 1-Year Productization Sprint: Bridging the Bench-to-Market Gap]({filename}/1-year-sprint.md)
 - [The "Scipreneur" Gap: Why Brilliant Hardware Postdocs Leave Deep Tech]({filename}/scipreneur-gap.md)
-- [The Deep Tech Brain Drain: Why Europe Loses its Best Hardware Engineers to Software]({filename}/deep-tech-brain-drain.md)
 * [The Fractional Founder: Allowing PIs to Commercialize Hardware Without Leaving Academia]({filename}/fractional-founder-pi.md)
