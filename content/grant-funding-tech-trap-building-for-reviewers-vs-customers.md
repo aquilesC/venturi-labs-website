@@ -48,3 +48,4 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
 * [The TRL 4 Tech Trap: Why Academic Hardware Dies on the Bench]({filename}/bench-trap.md)
 * [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md)
+* [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
