@@ -44,3 +44,4 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 * [Direct Sales Strategies for Your First Niche Scientific Instrument]({filename}/direct-sales-strategies-niche-scientific-instrument.md)
 * [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md)
 * [Avoiding the Tech Trap: A Customer Discovery Guide for Hardware Founders]({filename}/avoiding-tech-trap-customer-discovery-guide-hardware.md)
+* [Distributors vs. Direct Sales: Go-to-Market Strategies for Low-Volume Lab Tools]({filename}/distributors-vs-direct-sales.md)

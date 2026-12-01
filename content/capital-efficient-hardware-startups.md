@@ -54,3 +54,4 @@ Interested in regional deep-tech productization partnerships? [Partner with Vent
 * [The VC Funding Mismatch for Deep Tech: Why Niche Hardware Needs a New Model]({filename}/vc-funding-mismatch.md)
 * [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
 * [Scaling a Niche Scientific Instrument Without Diluting Founder Equity]({filename}/scaling-niche-scientific-instrument-without-equity-dilution.md)
+* [Maximizing Public R&D ROI: A New Model for Deep Tech Ecosystems]({filename}/public-rnd.md)

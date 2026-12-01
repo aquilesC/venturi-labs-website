@@ -78,3 +78,7 @@ Treat compliance not as a final hurdle, but as a foundational design parameter. 
 * [CE Marking for Measuring Instruments: Navigating the Low Voltage Directive]({filename}/navigating-low-voltage-directive-ce-marking-measuring-instruments.md)
 
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
+
+* [Creating the Technical File for CE Marking for Measuring Instruments]({filename}/creating-technical-file-ce-marking-measuring-instruments.md)

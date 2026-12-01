@@ -48,3 +48,4 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 * [Selling to Fabs vs. Labs: Navigating Industrial vs. Academic Procurement]({filename}/selling-to-fabs-vs-labs.md)
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)
 * [Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM]({filename}/market-analysis-trap-generic-tam.md)
+* [Distributors vs. Direct Sales: Go-to-Market Strategies for Low-Volume Lab Tools]({filename}/distributors-vs-direct-sales.md)

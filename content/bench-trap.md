@@ -57,3 +57,5 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 
 ## Related Reading
 * [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
+* [Open Source Hardware in Academia: A Stepping Stone to Commercialization or a Dead End?]({filename}/open-source-hardware-academia.md)
+* [The Status Quo: Why Brilliant Deep Tech IP is Abandoned]({filename}/abandoning-ip.md)

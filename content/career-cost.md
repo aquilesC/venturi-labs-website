@@ -53,3 +53,7 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 
 ## Related Reading
 * [How the "Startup Trap" Feeds the Tech Trap in Scientific Hardware]({filename}/how-startup-trap-feeds-tech-trap-scientific-hardware.md)
+* [Licensing vs. Spin-offs: A Strategic Flowchart for TTOs Evaluating Physical Instruments]({filename}/licensing-vs-spinoffs.md)
+* [The Fractional Founder: Allowing PIs to Commercialize Hardware Without Leaving Academia]({filename}/fractional-founder-pi.md)
+* [The "Need for a Commercial Co-Founder" Myth: Why Deep Tech Founders do not Need Commercial Co-Founders]({filename}/commercial-co-founder-myth.md)
+* [Building Commercial Pathways for Postdocs: How TTOs Can Stop the Deep Tech Brain Drain]({filename}/paths-postdocs.md)

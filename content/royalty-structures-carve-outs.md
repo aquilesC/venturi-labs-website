@@ -43,3 +43,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 ## Related Reading
 * [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carveout-vs-spinoff.md)
 * [Managing IP in Custom Instrument Prototyping for Big Science Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)
+* [4TU Deal Terms Alternative: Structuring University IP Asset Carve-Outs]({filename}/4TU-deals.md)

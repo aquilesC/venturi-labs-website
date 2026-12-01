@@ -27,3 +27,4 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 
 ## Related Reading
 * [Supply Chain Resilience for Niche Scientific Instrument Manufacturing]({filename}/supply-chain-resilience-niche-scientific-instrument.md)
+* [Maximizing Public R&D ROI: A New Model for Deep Tech Ecosystems]({filename}/public-rnd.md)

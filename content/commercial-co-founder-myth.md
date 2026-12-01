@@ -33,3 +33,4 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 
 ## Related Reading
 * [The Fractional Founder: Allowing PIs to Commercialize Hardware Without Leaving Academia]({filename}fractional-founder-pi.md)
+* [Why Software-as-a-Service (SaaS) Playbooks Will Kill Your Hardware Spin-off]({filename}/saas-playbooks-kill-hardware.md)

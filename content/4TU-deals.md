@@ -49,3 +49,5 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 ## Related Reading
 * [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carveout-vs-spinoff.md)
 * [Managing IP in Custom Instrument Prototyping for Big Science Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)
+* [Licensing vs. Spin-offs: A Strategic Flowchart for TTOs Evaluating Physical Instruments]({filename}/licensing-vs-spinoffs.md)
+* [Designing Royalty Structures for Hardware Asset Carve-Outs]({filename}/royalty-structures-carve-outs.md)

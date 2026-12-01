@@ -56,3 +56,6 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 
 ## Related Reading
 * [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
+* [4TU Deal Terms Alternative: Structuring University IP Asset Carve-Outs]({filename}/4TU-deals.md)
+* [The Status Quo: Why Brilliant Deep Tech IP is Abandoned]({filename}/abandoning-ip.md)
+* [Hardware is Hard, But Niche Hardware is Harder: Why We Need Centralized Product Studios]({filename}/niche-hardware-centralized-studios.md)

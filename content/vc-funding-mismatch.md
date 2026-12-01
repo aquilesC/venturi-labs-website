@@ -55,3 +55,4 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 * [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
 * [Why Venture Capital Misunderstands the Niche Scientific Instrument Market]({filename}/startup_trap.md)
 * [How the "Startup Trap" Feeds the Tech Trap in Scientific Hardware]({filename}/how-startup-trap-feeds-tech-trap-scientific-hardware.md)
+* [Why Software-as-a-Service (SaaS) Playbooks Will Kill Your Hardware Spin-off]({filename}/saas-playbooks-kill-hardware.md)

@@ -53,3 +53,4 @@ Interested in regional deep-tech productization partnerships? [Partner with Vent
 - [Capital Efficient Hardware Startups Without Venture Capital]({filename}/capital-efficient-hardware-startups.md)
 - [The Valorisation-as-a-Service Framework: A New Playbook for TTOs]({filename}/valorization-as-a-service.md)
 - [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
+* [The Deep Tech Brain Drain: Why Europe Loses its Best Hardware Engineers to Software]({filename}/deep-tech-brain-drain.md)

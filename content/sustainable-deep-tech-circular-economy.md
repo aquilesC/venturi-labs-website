@@ -24,3 +24,9 @@ The transition to circular deep tech also necessitates innovative business model
 In conclusion, integrating sustainability into the design of niche lab instruments represents a complex but essential evolution in deep tech hardware. By embracing eco-design principles, prioritizing modularity and repairability, and exploring circular business models, the industry can significantly reduce its environmental footprint. Sustainable deep tech is not merely about regulatory compliance; it is about driving innovation, ensuring resource security, and building a resilient, future-proof scientific infrastructure.
 
 Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
+
+## Related Reading
+
+* [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
+* [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)
+* [Beyond the Initial Grant: How to Fund the Ongoing Maintenance Phase of a Deep Tech Instrument]({filename}/funding-maintenance-phase.md)

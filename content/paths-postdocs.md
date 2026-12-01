@@ -49,3 +49,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 - [The 1-Year Productization Sprint: Bridging the Bench-to-Market Gap]({filename}/1-year-sprint.md)
 - [The "Scipreneur" Gap: Why Brilliant Hardware Postdocs Leave Deep Tech]({filename}/scipreneur-gap.md)
 - [The Deep Tech Brain Drain: Why Europe Loses its Best Hardware Engineers to Software]({filename}/deep-tech-brain-drain.md)
+* [The Fractional Founder: Allowing PIs to Commercialize Hardware Without Leaving Academia]({filename}/fractional-founder-pi.md)

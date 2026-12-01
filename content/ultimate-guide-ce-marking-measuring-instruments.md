@@ -49,3 +49,4 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 * [CE Marking for Measuring Instruments: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
 * [Demystifying EMI Shielding in CE Marking for Measuring Instruments]({filename}/demystifying-emi-shielding-ce-marking-measuring-instruments.md)
 * [CE Marking for Measuring Instruments: Navigating the Low Voltage Directive]({filename}/navigating-low-voltage-directive-ce-marking-measuring-instruments.md)
+* [Creating the Technical File for CE Marking for Measuring Instruments]({filename}/creating-technical-file-ce-marking-measuring-instruments.md)

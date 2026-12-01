@@ -32,3 +32,8 @@ This is not to say that OSH is entirely incompatible with commercialization. It 
 Principal Investigators must treat open-source hardware decisions not as ethical imperatives, but as profound strategic business choices. Once a design is in the wild, it cannot be taken back. Before publishing schematics to GitHub, founders must clearly define their moat. If the hardware itself is the primary value driver, open-sourcing it is often a fatal error in the context of venture backing. Venturi Labs advocates for a clear-eyed assessment of defensibility, ensuring that the urge to share does not inadvertently destroy the commercial potential of years of rigorous scientific research.
 
 Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
+
+## Related Reading
+
+* [Licensing vs. Spin-offs: A Strategic Flowchart for TTOs Evaluating Physical Instruments]({filename}/licensing-vs-spinoffs.md)
+* [The Bench Trap: Where Deep Tech Innovation Goes to Die]({filename}/bench-trap.md)

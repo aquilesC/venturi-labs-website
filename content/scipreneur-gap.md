@@ -56,3 +56,5 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 
 ## Related Reading
 * [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
+* [Building Commercial Pathways for Postdocs: How TTOs Can Stop the Deep Tech Brain Drain]({filename}/paths-postdocs.md)
+* [The Deep Tech Brain Drain: Why Europe Loses its Best Hardware Engineers to Software]({filename}/deep-tech-brain-drain.md)

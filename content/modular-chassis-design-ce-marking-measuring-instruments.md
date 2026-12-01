@@ -51,3 +51,4 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 * [From 3D Printing to CNC: Scaling Hardware Enclosures]({filename}/3d-printing-to-cnc.md)
 * [The Science Breadboard: A Modular Architecture for Deep Tech]({filename}/breadboard.md)
 * [How the Science Breadboard Accelerates CE Marking for Measuring Instruments]({filename}/science-breadboard-accelerates-ce-marking-measuring-instruments.md)
+* [Sustainable Deep Tech: Designing Niche Lab Instruments for the Circular Economy]({filename}/sustainable-deep-tech-circular-economy.md)

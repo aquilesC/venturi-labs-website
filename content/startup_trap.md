@@ -66,3 +66,5 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 * [Distributors vs. Direct Sales: Go-to-Market Strategies for Low-Volume Lab Tools]({filename}distributors-vs-direct-sales.md)
 * [Why Academic Spin-Offs Fail at CE Marking for Measuring Instruments]({filename}/why-academic-spin-offs-fail-ce-marking-measuring-instruments.md)
 * [How the "Startup Trap" Feeds the Tech Trap in Scientific Hardware]({filename}/how-startup-trap-feeds-tech-trap-scientific-hardware.md)
+* [Why Software-as-a-Service (SaaS) Playbooks Will Kill Your Hardware Spin-off]({filename}/saas-playbooks-kill-hardware.md)
+* [The Hidden Career Cost of the Academic Spin-off]({filename}/career-cost.md)

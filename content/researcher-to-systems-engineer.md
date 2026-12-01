@@ -28,3 +28,4 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 ## Related Reading
 * [Creating the Technical File for CE Marking for Measuring Instruments]({filename}/creating-technical-file-ce-marking-measuring-instruments.md)
 * [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)
+* [Building Commercial Pathways for Postdocs: How TTOs Can Stop the Deep Tech Brain Drain]({filename}/paths-postdocs.md)

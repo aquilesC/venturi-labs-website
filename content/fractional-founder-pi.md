@@ -38,3 +38,8 @@ University COI policies are often antiquated and designed to prevent any comming
 The Fractional Founder model is not a compromise; it is an optimization for deep tech commercialization. By formally structuring the PI's involvement as a high-level technical visionary while empowering a dedicated commercial leadership team, TTOs can maximize the success rate of hardware spin-outs. This approach respects the PI's academic career while providing the startup with the specific operational expertise required to navigate the perilous journey from lab prototype to commercial product.
 
 Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
+
+## Related Reading
+
+* [Licensing vs. Spin-offs: A Strategic Flowchart for TTOs Evaluating Physical Instruments]({filename}/licensing-vs-spinoffs.md)
+* [The Hidden Career Cost of the Academic Spin-off]({filename}/career-cost.md)

@@ -43,3 +43,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 
 ## Related Reading
 * [Managing IP in Custom Instrument Prototyping for Big Science Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)
+* [Open Source Hardware in Academia: A Stepping Stone to Commercialization or a Dead End?]({filename}/open-source-hardware-academia.md)

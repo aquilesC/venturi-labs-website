@@ -45,3 +45,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 ## Related Reading
 * [Hardware is Hard, But Niche Hardware is Harder: Why We Need Centralized Product Studios]({filename}niche-hardware-centralized-studios.md)
 * [From Custom Instrument Prototyping for Big Science to Standardized Products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md)
+* [4TU Deal Terms Alternative: Structuring University IP Asset Carve-Outs]({filename}/4TU-deals.md)

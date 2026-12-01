@@ -51,3 +51,7 @@ Hardware is hard, but it doesn't have to be financially fragile. By architecting
 See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
+
+* [How to Price a Niche Scientific Instrument for Low-Volume Markets]({filename}/how-to-price-niche-scientific-instrument.md)
+* [Beyond the Initial Grant: How to Fund the Ongoing Maintenance Phase of a Deep Tech Instrument]({filename}/funding-maintenance-phase.md)
+* [Sustainable Deep Tech: Designing Niche Lab Instruments for the Circular Economy]({filename}/sustainable-deep-tech-circular-economy.md)

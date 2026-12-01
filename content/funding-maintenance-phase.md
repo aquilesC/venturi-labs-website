@@ -44,3 +44,4 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 * [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}eic-accelerator-deep-tech.md)
 * [Recurring Revenue Models for Niche Scientific Instrument Providers]({filename}/recurring-revenue-hardware.md)
 * [Remote Telemetry and Custom Instrument Prototyping for Big Science]({filename}/remote-telemetry-custom-instrument-prototyping-big-science.md)
+* [Sustainable Deep Tech: Designing Niche Lab Instruments for the Circular Economy]({filename}/sustainable-deep-tech-circular-economy.md)

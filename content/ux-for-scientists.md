@@ -32,3 +32,8 @@ Furthermore, consider the physical environment in which the software will be use
 Ultimately, investing in UX design for scientific software is an investment in experimental integrity and lab efficiency. By moving away from cluttered, ad-hoc interfaces towards intentionally designed, user-centric applications, engineering teams can empower scientists to focus on what truly matters: analyzing data, drawing conclusions, and pushing the boundaries of discovery, rather than wrestling with their instrumentation software.
 
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
+
+## Related Reading
+
+* [Why We Built a Hardware Abstraction Layer for Niche Instruments]({filename}/hardware-abstraction-layer.md)
+* [The Role of Automated Telemetry in Iterating Early-Stage Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
