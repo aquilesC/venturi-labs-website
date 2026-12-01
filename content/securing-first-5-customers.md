@@ -5,6 +5,7 @@ Tags: LOI, Customers, Deep Tech, Startups
 CTA_Target: PI, TTO
 slug: securing-first-5-customers
 Date: 2026-10-04
+Summary: How to get meaningful letters of intent for unfinished lab instruments: what makes an LOI credible to investors and how to pitch co-development to early users.
 
 For a deep tech startup, the chasm between a working benchtop prototype and a commercialized product is vast, expensive, and fraught with risk. Investors know this, which is why they demand evidence of market traction before writing a seed or Series A check. The paradox is obvious: how do you get customers to commit to buying an instrument that isn’t finished yet? 
 

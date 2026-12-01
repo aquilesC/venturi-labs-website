@@ -1,9 +1,11 @@
 Title: The Status Quo: Why Brilliant Deep Tech IP is Abandoned
+SEO_Title: Why University Deep Tech IP Gets Abandoned
 Category: Insights
 Tags: Intellectual Property, Patent and Pray, Valorisation, Tech Transfer, Deep Tech
 CTA_Target: TTO, PI
 slug: abandoning-ip
 Date: 2026-05-20
+Summary: Why patented university hardware rarely reaches the market: patent-and-pray, tacit knowledge lost when postdocs leave, and how active valorisation works.
 
 Visit any leading European technical university, and you will find an extensive portfolio of patented hardware innovations. The university has invested heavily in securing the intellectual property. The academic papers have been published in top-tier journals. The Principal Investigator (PI) has fulfilled the basic requirements of their grant’s "Knowledge Utilization" clause. 
 

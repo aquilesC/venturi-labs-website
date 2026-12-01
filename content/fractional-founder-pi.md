@@ -5,6 +5,7 @@ Tags: Spin-offs, Principal Investigator, Commercialization, Career
 CTA_Target: TTO
 slug: fractional-founder-pi
 Date: 2026-10-04
+Summary: The fractional founder model lets PIs commercialize hardware without leaving academia. How TTOs can structure spin-outs around a part-time technical founder.
 
 A persistent dilemma plagues university hardware spin-outs: the Principal Investigator (PI) is the singular visionary who truly understands the deep tech, yet asking them to abandon their tenured academic career to become a full-time startup CEO is often unrealistic and counterproductive. Technology Transfer Offices (TTOs) must embrace a new model to bridge this gap: The Fractional Founder.
 

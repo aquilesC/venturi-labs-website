@@ -5,6 +5,7 @@ Tags: Funding, Grants, Maintenance, Hardware, Deep Tech
 CTA_Target: TTO, PI
 slug: funding-maintenance-phase
 Date: 2026-10-04
+Summary: How to fund maintenance, calibration and upgrades of a deep tech instrument after the initial grant ends, moving from grant dependency to sustainable revenue.
 
 Securing the initial grant for a deep tech instrument is a monumental achievement in academic research. However, researchers and Technology Transfer Offices (TTOs) frequently encounter a critical and often under-discussed challenge once the prototype is built: funding the ongoing maintenance, calibration, and iterative improvement of complex hardware. The gap between initial R&D funding and sustainable operational revenue often leads to the infamous "valley of death" for academic instruments. 
 

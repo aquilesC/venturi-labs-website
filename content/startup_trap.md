@@ -5,6 +5,7 @@ Tags: Deep Tech, Spin-offs, Venture Capital, Hardware Economics, Tech Transfer
 CTA_Target: TTO
 Date: 2026-05-19
 Slug: startup-trap
+Summary: Why venture capital fails niche scientific hardware: market-size mismatch, pressure to pivot, forced CEOs and the unfunded platform tax, and how to avoid it.
 
 It is the standard reflex of the modern academic ecosystem. When a university lab engineers a breakthrough physical instrument—a tool that generates pristine data and attracts inquiries from external researchers—the institutional machinery immediately shifts into a single gear: *We need to launch a spin-off.*
 

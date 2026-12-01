@@ -5,6 +5,7 @@ Tags: SaaS, Hardware, Spin-offs, VC Funding, Deep Tech
 CTA_Target: TTO
 slug: saas-playbooks-kill-hardware
 Date: 2026-10-04
+Summary: Why SaaS metrics and lean-startup playbooks fail scientific hardware spin-offs, and what a hardware-native commercialization playbook looks like for TTOs.
 
 In the modern era of venture capital, the Software-as-a-Service (SaaS) playbook is treated as gospel. Metrics like Monthly Recurring Revenue (MRR), Customer Acquisition Cost (CAC), and Lifetime Value (LTV) dominate pitch decks. Investors look for rapid iteration, infinite scalability with zero marginal cost, and exponential growth curves. However, applying these software paradigms to a hardware spin-off is not just misguided—it's a recipe for disaster.
 

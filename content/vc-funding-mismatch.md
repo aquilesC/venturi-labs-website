@@ -4,6 +4,7 @@ Category: Researchers
 Tags: Spin-offs, VC Funding, Deep Tech, Capital Efficiency
 CTA_Target: PI
 Date: 2026-05-19
+Summary: Why the VC model fits niche scientific hardware badly, from market math to the valley of death, and how centralized productization offers an alternative.
 
 When a university lab develops a breakthrough physical instrument—whether it is an advanced metrology system or a novel microfluidic platform—the institutional reflex is almost always the same: launch a spin-off and raise venture capital. 
 

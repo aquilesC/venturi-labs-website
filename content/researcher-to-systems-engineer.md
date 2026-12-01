@@ -5,6 +5,7 @@ Tags: Talent, Engineering, Systems Engineering, Career
 CTA_Target: PI
 slug: researcher-to-systems-engineer
 Date: 2026-10-04
+Summary: A 90-day plan for academic founders moving from researcher to systems engineer: the mindset shift, requirements, interfaces and design for reliability.
 
 The journey from academic researcher to systems engineer is a profound professional transformation, particularly critical for founders navigating the complex landscape of deep tech startups. While academic research is fundamentally driven by discovery, pushing the boundaries of knowledge, and exploring novel phenomena, systems engineering is rooted in application, reliability, and scale. This 90-day transition plan is designed to guide academic founders through this paradigm shift, ensuring they can effectively lead the development of robust, commercial-grade hardware.
 

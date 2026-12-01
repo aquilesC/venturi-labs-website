@@ -5,6 +5,7 @@ Tags: EIC, Grants, Horizon Europe, Funding
 CTA_Target: PI
 slug: eic-accelerator-deep-tech
 Date: 2026-10-04
+Summary: Preparing deep tech hardware for the EIC Accelerator: what Europe's scaling fund expects on market readiness, manufacturing, compliance and the path to scale.
 
 Securing funding for deep tech hardware startups in Europe represents a unique set of challenges, often requiring a strategic pivot from purely academic research to commercial productization. While founders frequently leverage various [non-dilutive grants across Europe]({filename}/funding-deep-tech-non-dilutive-grants.md) to finance early feasibility studies, the European Innovation Council (EIC) Accelerator stands out as a premier scaling vehicle, offering substantial grants and equity investments specifically tailored for high-risk, high-impact innovations. However, adapting a hardware project to align with the stringent criteria of the EIC Accelerator demands a rigorous approach to both business and technical development.
 

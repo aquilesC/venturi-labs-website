@@ -5,6 +5,7 @@ Tags: Go-to-Market, Sales, Distribution, Commercialization
 CTA_Target: PI, TTO
 slug: distributors-vs-direct-sales
 Date: 2026-10-04
+Summary: Distributors or direct sales for low-volume lab instruments? The trade-offs of each channel and a phased, hybrid go-to-market for scientific hardware.
 
 When a deep tech startup finally transitions a scientific instrument from a working prototype to a commercial product, the most pressing question becomes: How do we get this into the hands of customers? For highly specialized, low-volume lab tools, the choice between building a direct sales force and leveraging third-party distributors is one of the most consequential strategic decisions a founder will make.
 

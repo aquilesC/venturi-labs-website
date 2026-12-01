@@ -4,6 +4,7 @@ Category: TTOs
 Tags: IP Licensing, Tech Transfer, Spin-offs, Asset Carve-Out, Deep Tech, Valorisation
 CTA_Target: TTO
 Date: 2026-06-16
+Summary: Asset carve-outs vs. spin-offs for university lab instruments: overhead, financial mechanics and researcher protection compared for TTOs licensing hardware IP.
 
 When a university Technology Transfer Office identifies a commercially viable piece of scientific instrumentation, the institutional reflex is almost always the same: incorporate a spin-off company.
 

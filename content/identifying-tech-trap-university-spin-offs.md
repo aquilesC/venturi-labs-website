@@ -1,4 +1,5 @@
 Title: Identifying the Tech Trap in University Spin-offs
+SEO_Title: Tech Trap Red Flags in University Spin-offs: TTO Guide
 Category: TTOs
 Tags: Spin-offs, Academic Founders, Bench Trap, Tech Trap
 CTA_Target: TTO

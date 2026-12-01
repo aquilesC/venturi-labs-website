@@ -5,6 +5,7 @@ Tags: Licensing, Spin-offs, TTO, Tech Transfer, Hardware
 CTA_Target: TTO
 slug: licensing-vs-spinoffs
 Date: 2026-10-04
+Summary: Licensing or spin-off for a university lab instrument? A decision flowchart for TTOs weighing risk, capital needs and return on physical hardware IP.
 
 Technology Transfer Offices (TTOs) at leading research institutions face a perpetual dilemma when evaluating physical instruments: should we license this technology to an established industry player, or should we encourage the research team to build a spin-off company around it? The answer is rarely straightforward, especially when hardware is involved. Physical instruments require significant capital for manufacturing, supply chain development, and distribution—challenges that software startups simply don't face.
 

@@ -5,6 +5,7 @@ Tags: TRL, TTO, Tech Transfer, Commercial Viability
 CTA_Target: TTO
 slug: trl-4-audit-tto
 Date: 2026-10-04
+Summary: A TRL 4 audit framework for TTOs to assess the commercial viability of lab hardware: engineering maturity, market evidence and a credible path to product.
 
 The Technology Readiness Level (TRL) scale is a standard heuristic in deep tech, but for Technology Transfer Offices (TTOs), TRL 4 represents a critical inflection point. At TRL 4, a technology is typically a "component and/or breadboard validation in a laboratory environment." It works on the bench, but it is far from a commercial product. For TTOs, accurately assessing the commercial viability of hardware at this specific stage is paramount for allocating patent budgets and determining spin-out potential.
 

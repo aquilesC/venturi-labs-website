@@ -5,6 +5,7 @@ Tags: UX, LabVIEW, Python, Software Architecture
 CTA_Target: Engineering
 slug: ux-for-scientists
 Date: 2026-10-04
+Summary: Designing scientific instrument UX beyond cluttered LabVIEW front panels: information hierarchy, operator workflows and maintainable control software.
 
 For decades, the standard in laboratory automation and scientific instrumentation control has been heavily dominated by graphical programming environments, most notably LabVIEW. These tools provided an accessible entry point for scientists and researchers, enabling them to interface with hardware, acquire data, and build control loops without deep expertise in traditional text-based programming languages. However, as experimental setups have grown exponentially in complexity, the limitations of these legacy interfaces have become a significant bottleneck in scientific workflows. 
 

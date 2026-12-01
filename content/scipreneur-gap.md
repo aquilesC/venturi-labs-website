@@ -4,6 +4,7 @@ Category: Researchers
 Tags: Talent Retention, Scipreneur, Deep Tech Ecosystem, Postdocs
 CTA_Target: PI
 Date: 2026-05-19
+Summary: Why hardware PhDs and postdocs leave deep tech for software jobs, and how productization sprints offer a third path between academia and the startup CEO role.
 
 It is a quiet tragedy that plays out in university labs across the continent every semester. A brilliant PhD candidate or Postdoc spends four years designing, wiring, and coding a highly specialized scientific instrument. They successfully defend their thesis, publish in high-impact journals, and then face the reality of the job market. 
 

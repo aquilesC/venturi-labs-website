@@ -4,6 +4,7 @@ Category: TTOs
 Tags: Grant Strategy, Impact KPIs, Horizon Europe, NWO
 CTA_Target: TTO
 Date: 2026-05-19
+Summary: How TTOs can de-risk NWO and Horizon Europe proposals by building the commercialization path before the award to meet Knowledge Utilization and impact criteria.
 
 For European Tech Transfer Offices (TTOs), supporting Principal Investigators (PIs) in securing major funding is a core objective. Grants like the NWO (Dutch Research Council) and Horizon Europe are the lifeblood of deep tech research. However, the evaluation criteria for these massive funding vehicles have shifted dramatically in recent years.
 

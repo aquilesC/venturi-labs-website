@@ -1,9 +1,11 @@
 Title: Designing Royalty Structures for Hardware Asset Carve-Outs
+SEO_Title: Royalty Structures for University Hardware Carve-Outs
 Category: TTOs
 Tags: Royalties, IP Licensing, TTO, Asset Carve-Out
 CTA_Target: TTO
 slug: royalty-structures-carve-outs
 Date: 2026-10-04
+Summary: Royalty structures for hardware asset carve-outs: rates, milestones and sublicensing terms that reward inventors without starving the venture.
 
 For Technology Transfer Offices (TTOs), managing the complex web of intellectual property and maximizing its commercial potential often requires strategic asset carve-outs. When extracting specific hardware assets from larger university portfolios, structuring the accompanying royalty agreements is a delicate balancing act. TTOs must ensure fair compensation for the institution and its inventors while providing the spin-out entity with enough financial breathing room to attract venture capital and reach commercial viability.
 

@@ -4,6 +4,7 @@ Category: Ecosystem
 Tags: Brain Drain, Talent Retention, HTSM, Deep Tech, Regional Development, Manufacturing
 CTA_Target: Ecosystem
 Date: 2026-06-16
+Summary: Why Europe loses hardware PhDs and postdocs to software jobs, what it costs regional ecosystems, and how productization sprints can keep engineers in deep tech.
 
 Europe is quietly losing a generation of its most valuable engineers.
 

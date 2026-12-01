@@ -4,6 +4,7 @@ Category: Researchers
 Tags: Valorisation, Grant Budgeting, NWO Take-off, Hardware Scaling
 CTA_Target: PI
 Date: 2026-05-19
+Summary: How PIs can budget grants for the platform tax of hardware valorisation: the power, enclosure, software and CE-marking costs that bench prototypes leave out.
 
 Translating a software algorithm from an academic server to a commercial cloud environment is largely a matter of computing credits. Translating a physical scientific instrument from a lab bench to a commercial product, however, requires bridging a massive financial chasm.
 

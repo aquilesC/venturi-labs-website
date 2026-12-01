@@ -5,6 +5,7 @@ Tags: Ecosystem, Supply Chain, Manufacturing, Tech Transfer
 CTA_Target: PI
 slug: micro-cluster-manufacturing
 Date: 2026-10-04
+Summary: How regional micro-clusters of machine shops, suppliers and labs support low-volume, fast-iteration deep tech hardware production in Europe.
 
 The realization of deep tech hardware relies fundamentally on robust and adaptable manufacturing ecosystems. While global supply chains offer scale, the unique demands of early-stage deep tech—high complexity, low volume, and rapid iteration—often expose the fragility and inflexibility of these sprawling networks. Enter the "Micro-Cluster Effect": the strategic cultivation of highly localized, specialized manufacturing networks that foster agility, accelerate development, and de-risk supply chain dependencies for deep tech startups.
 

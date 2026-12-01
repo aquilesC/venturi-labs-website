@@ -4,6 +4,7 @@ Category: TTOs
 Tags: Commercialization, IP Strategy, Hardware Spin-offs, Valorisation
 CTA_Target: TTO
 Date: 2026-05-19
+Summary: How TTOs can monetize low-volume scientific hardware patents in the missing middle through centralized productization instead of VC-backed spin-offs.
 
 Every Tech Transfer Office (TTO) has a filing cabinet—either physical or digital—filled with patents for brilliant scientific hardware that has never seen the light of a commercial market. 
 

@@ -5,6 +5,7 @@ Tags: Sustainability, Circular Economy, Hardware, Eco-design
 CTA_Target: PI
 slug: sustainable-deep-tech-circular-economy
 Date: 2026-10-04
+Summary: Eco-design for niche lab instruments: material selection, repairability, modular upgrades and end-of-life recovery for circular scientific hardware.
 
 The development of deep tech hardware, particularly highly specialized niche lab instruments, has historically prioritized performance and precision above all else. However, the growing imperative of sustainability and the transition towards a circular economy demand a fundamental reassessment of how these complex systems are designed, manufactured, and managed throughout their lifecycle. Sustainable deep tech is no longer an optional overlay; it is a core engineering requirement that must be integrated from the earliest stages of conceptual design.
 

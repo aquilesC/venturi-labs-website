@@ -5,6 +5,7 @@ Tags: Horizon Europe, Consortia, Grants, Deep Tech
 CTA_Target: PI
 slug: managing-horizon-europe-consortia
 Date: 2026-10-04
+Summary: Managing Horizon Europe consortia for hardware: aligning academic and industrial partners on IP, timelines and productization from the proposal onward.
 
 Horizon Europe presents an unprecedented opportunity for funding large-scale deep tech innovations, but securing and managing these multi-million euro grants requires navigating the complex dynamics of international consortia. These collaborative projects inherently involve bridging the gap between academic institutions, focused on fundamental research, and industrial partners, driven by commercial productization and market timelines. Successfully managing a Horizon Europe consortium demands exceptional strategic alignment, clear communication, and robust project governance.
 

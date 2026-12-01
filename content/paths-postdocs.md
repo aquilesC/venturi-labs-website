@@ -4,6 +4,7 @@ Category: TTOs
 Tags: Talent Retention, Career Pathways, Ecosystem, Scipreneur
 CTA_Target: TTO
 Date: 2026-05-19
+Summary: How TTOs can build commercial career paths for hardware postdocs, keep the people who built the prototype on the project, and stop the deep tech brain drain.
 
 When Tech Transfer Offices (TTOs) evaluate a newly developed scientific instrument, the conversation naturally centers on intellectual property. Who owns the foreground IP? Are there existing background patents? Can we secure a broad enough claim to attract investors? 
 

@@ -5,6 +5,7 @@ Tags: Deep Tech, Founders, Commercialization, Team Building
 CTA_Target: PI
 slug: commercial-co-founder-myth
 Date: 2026-10-04
+Summary: Why deep tech hardware founders often don't need a commercial co-founder: technical authority sells instruments, and an early equity split can sink the venture.
 
 The conventional wisdom in the startup ecosystem is dogmatic: if you are a technical founder or a Principal Investigator (PI) spinning out deep tech IP, you must urgently find a "commercial co-founder." Venture capitalists and startup incubators consistently push this narrative. The theory is that scientists build the product, while a commercial co-founder with an MBA sells the vision and raises capital.
 

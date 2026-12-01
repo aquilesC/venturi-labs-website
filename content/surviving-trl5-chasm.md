@@ -5,6 +5,7 @@ Tags: TRL, TTO, Deep Tech, Funding, Prototyping
 CTA_Target: TTO
 slug: surviving-trl5-chasm
 Date: 2026-10-04
+Summary: Why TRL 5 is where academic hardware most often stalls, and how TTOs can help researchers move bench prototypes into validation in a relevant environment.
 
 The Technology Readiness Level (TRL) scale, originally developed by NASA, is a ubiquitous framework in university tech transfer. While the scale runs from 1 to 9, any experienced Technology Transfer Office (TTO) knows that the journey is not linear. There is a specific, treacherous segment of this path where most deep tech innovations, particularly physical instruments, go to die: the TRL 5 chasm.
 

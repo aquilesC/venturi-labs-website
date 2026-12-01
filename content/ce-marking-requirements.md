@@ -5,6 +5,7 @@ Tags: Compliance, CE Marking, Engineering, Hardware Scaling
 CTA_Target: Engineering
 slug: ce-marking-requirements
 Date: 2026-05-19
+Summary: CE marking requirements for custom lab equipment: the LVD and EMC directives, EN 61010, and a checklist for taking a TRL 4 bench setup to a certifiable product.
 
 A compliance-driven guide that breaks down the specific European directives (Low Voltage Directive, EMC Directive) relevant to custom scientific hardware. It offers a practical checklist on ground pathways, fuse selection, and thermal calculations needed to take a TRL 4 bench setup and make it legally certifiable.
 

@@ -5,6 +5,7 @@ Tags: Deep Tech, Centralized Studios, Hardware, Productization
 CTA_Target: TTO, PI
 slug: niche-hardware-centralized-studios
 Date: 2026-10-04
+Summary: Why niche scientific hardware is harder than hardware in general, and how centralized product studios share engineering and supply chains across instruments.
 
 The adage "hardware is hard" has become a well-worn Silicon Valley cliché, yet it remains profoundly true—especially in the realm of deep tech. Developing physical products requires significant capital upfront, specialized engineering talent, and complex supply chains. But when the hardware in question targets a highly specialized, niche scientific market, the challenges multiply exponentially. 
 

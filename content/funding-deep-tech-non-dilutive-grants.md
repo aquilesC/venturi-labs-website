@@ -2,7 +2,7 @@ Title: Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe
 SEO_Title: Non-Dilutive Deep Tech Grants in Europe: Complete Guide
 Category: Grants & Funding
 Tags: Venture Capital, Deep Tech, Grants, Hardware Commercialization, Non-Dilutive Funding
-CTA_Target: PI, Postdoc
+CTA_Target: PI, Engineering
 slug: funding-deep-tech-non-dilutive-grants
 Date: 2026-10-25
 Summary: A curated guide to European and national non-dilutive funding opportunities—from EIC Accelerator and Eurostars to NWO Take-off, EXIST, and Innovate UK—enabling deep tech hardware founders to bridge the lab-to-market gap without premature equity dilution.

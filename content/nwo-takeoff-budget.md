@@ -1,8 +1,10 @@
 Title: How to Budget an NWO Take-off Grant for Physical Hardware
+SEO_Title: NWO Take-off Grant Budget for Hardware: Phase 1 Guide
 Category: Researchers
 Tags: NWO Take-off, Grant Budgeting, Deep Tech Prototyping, Valorisation, Hardware Scaling
 CTA_Target: PI
 Date: 2026-06-16
+Summary: How to budget an NWO Take-off Phase 1 grant for physical hardware: avoid redundant R&D, allocate funds to productization and write the budget justification.
 
 The NWO Take-off grant is one of the most valuable funding instruments available to Dutch academic researchers looking to commercialize their innovations. Phase 1 provides up to €40,000–€60,000 for feasibility studies and early commercialization activities. Phase 2 can provide up to €250,000 in the form of a convertible loan.
 

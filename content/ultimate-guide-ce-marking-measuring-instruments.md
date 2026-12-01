@@ -1,4 +1,5 @@
 Title: The Ultimate Guide to CE Marking for Measuring Instruments
+SEO_Title: CE Marking for Measuring Instruments: Complete Guide
 Category: Engineering
 Tags: CE Compliance, Regulatory, Hardware Engineering, CE Marking
 CTA_Target: Engineering

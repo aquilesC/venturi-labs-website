@@ -4,6 +4,7 @@ Date: 2026-05-19
 Category: Researchers
 Tags: NWO Grant, Valorisation, Hardware Deployment, Impact Strategy
 CTA_Target: PI
+Summary: Replace patent-and-pray in NWO proposals with concrete hardware impact metrics for the Knowledge Utilization section, backed by an industry letter of support.
 
 It is the most notoriously difficult hurdle in modern academic funding: the "Knowledge Utilization" section. For researchers drafting NWO (Dutch Research Council) or Horizon Europe proposals, proving the scientific merit of a novel metrology module, microfluidic setup, or spark ablation system is straightforward. Proving its societal and economic impact is another story entirely.
 

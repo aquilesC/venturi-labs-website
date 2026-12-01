@@ -5,6 +5,7 @@ Tags: I/O, Engineering, Prototyping, Hardware Margins
 CTA_Target: Engineering
 slug: standardizing-io
 Date: 2026-10-04
+Summary: How bespoke connectors erode scientific instrument margins through BOM, assembly and field-service costs, and how standardized I/O protects them.
 
 In the intricate dance of hardware development, the physical interfaces between subsystems often receive disproportionately little strategic thought during the initial design phases. Engineers, focused intently on the core functionality of a novel sensor or a high-performance compute module, frequently default to selecting connectors based on immediate availability or isolated component requirements. This ad-hoc approach inevitably leads to a proliferation of bespoke I/O (Input/Output) configurations, a decision that silently but inexorably erodes hardware margins as the product moves toward commercialization.
 

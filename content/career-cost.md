@@ -1,8 +1,10 @@
 Title: The Hidden Career Cost of the Academic Spin-off
+SEO_Title: The Hidden Career Cost of an Academic Spin-off for PIs
 Category: Researchers
 Tags: Academic Spin-off, Deep Tech, VC Funding, Career Strategy
 CTA_Target: PI
 Date: 2026-05-19
+Summary: The hidden career cost of an academic spin-off for PIs: lost research focus, heavy dilution, and the alternative of selling the asset while staying in the lab.
 
 It is a familiar milestone in a successful academic lab: you and your postdocs have engineered a breakthrough. It might be a custom metrology module for semiconductor inspection or a highly precise microfluidic setup. It generates pristine data, other labs are asking to buy a copy, and your university’s Tech Transfer Office (TTO) is excited. 
 

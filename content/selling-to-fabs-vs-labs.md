@@ -5,6 +5,7 @@ Tags: Sales, Fabs, Deep Tech, Commercialization
 CTA_Target: PI, TTO
 slug: selling-to-fabs-vs-labs
 Date: 2026-10-04
+Summary: Selling deep tech instruments to industrial fabs vs. academic labs: how uptime, yield, standardization and procurement differ, and how to bridge the two.
 
 A common trajectory for deep tech startups is to originate in an academic setting, sell early prototypes to university labs, and then attempt to scale by selling into industrial manufacturing facilities (fabs). This transition is notoriously difficult. The chasm between an academic lab and a semiconductor or biomanufacturing fab is not just a difference in budget; it is a fundamental difference in operational philosophy, risk tolerance, and purchasing criteria.
 

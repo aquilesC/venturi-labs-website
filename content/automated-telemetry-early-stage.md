@@ -5,6 +5,7 @@ Tags: Telemetry, Engineering, Iteration, Hardware
 CTA_Target: Engineering
 slug: automated-telemetry-early-stage
 Date: 2026-10-04
+Summary: How automated telemetry speeds up iteration on early-stage scientific instruments: what to log beyond basic data, and how field data drives the next design.
 
 The development of early-stage scientific instruments is fundamentally an iterative process. Engineers and scientists design, build, test, and refine hardware in a continuous cycle, striving for optimal performance and reliability. However, this iteration loop is only as effective as the data driving it. Relying on manual data collection and anecdotal feedback from early deployments is a recipe for slow, unfocused development. To accelerate iteration and build robust hardware, integrating automated telemetry from the outset is crucial.
 

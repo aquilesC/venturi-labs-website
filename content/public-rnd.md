@@ -4,6 +4,7 @@ Category: Ecosystem
 Tags: Regional Development, Funding Strategy, HTSM, Capital Efficiency
 CTA_Target: Ecosystem
 Date: 2026-05-19
+Summary: Why public R&D spending on lab hardware yields few products, and how regional boards can fund shared productization to raise the return on deep tech grants.
 
 European regional development boards and national funding agencies pour billions of euros into advanced scientific research every year. The explicit goal of this capital is to stimulate regional economies, create high-skill jobs, and solve pressing societal challenges through technological innovation.
 

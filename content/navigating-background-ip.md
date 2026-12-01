@@ -5,6 +5,7 @@ Tags: IP, Patents, Tech Transfer, TTO
 CTA_Target: TTO
 slug: navigating-background-ip
 Date: 2026-10-04
+Summary: How TTOs can identify and untangle background IP in university hardware prototypes before licensing or spinning out, so due diligence doesn't stall the deal.
 
 In the realm of deep tech and hardware innovation, a university bench prototype is rarely an immaculate conception. It is almost always built upon a foundation of existing materials, components, and prior research. For Technology Transfer Offices (TTOs), this reality presents a significant challenge: untangling the web of Background Intellectual Property (IP) before a technology can be successfully licensed or spun out.
 
