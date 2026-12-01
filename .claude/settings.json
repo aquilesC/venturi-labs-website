@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python scripts/check_site.py:*)",
+      "Bash(.venv/bin/pelican:*)",
+      "Bash(uv run pelican:*)",
+      "Bash(npm run build:css)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(grep:*)",
+      "Bash(ls:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)"
+    ],
+    "deny": [
+      "Edit(theme/venturi/static/css/main.css)",
+      "Write(theme/venturi/static/css/main.css)"
+    ]
+  }
+}
