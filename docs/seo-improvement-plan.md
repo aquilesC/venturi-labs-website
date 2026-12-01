@@ -81,6 +81,27 @@ Drop CSV exports in `seo-data/` (gitignored) or set up a read-only service accou
 - **Thin, unstructured articles.** 11 articles had no `##` headings (headings added, commit `c125ad5`). Eight of them are 450–700-word five-paragraph essays ("Furthermore…", "In conclusion…"): `3d-printing-to-cnc`, `eic-accelerator-deep-tech`, `managing-horizon-europe-consortia`, `micro-cluster-manufacturing`, `standardizing-io`, `sustainable-deep-tech-circular-economy`, `thermal-management-deep-tech`, `ux-for-scientists`, plus `automated-telemetry-early-stage`, `researcher-to-systems-engineer` and `systems-engineer-day-one`. **These are the top rewrite candidates**: expand with specifics, standards, tables and citations, or merge into stronger pages.
 - `/researchers/` title keeps the "| Venturi" suffix on purpose: "| Venturi Labs" would make it 62 chars.
 
+## Search Console findings (2026-12-01)
+
+Source: Search Console API (16 months), URL Inspection API on all 102 sitemap URLs, both `www` and apex.
+
+- **Traffic is almost all brand.** 16 months: 107 clicks; "venturi labs" makes up ~75 clicks at average position 5.1, spread over 19 URLs. "Venturi lab sa" and similar names compete for the brand. Non-brand visibility is tiny, apart from "niche scientific instrument(s)", where `economics-commercializing-niche-scientific-instrument` ranks 1–4 with 0 clicks from ~300 impressions. Its meta description was cut off; fixed in `8afba59`.
+- **Host migration in progress.** The 2026-11-22 switch to `www` canonical + apex→www 301 is still being processed: 20 URLs are indexed on `www`, 36 are still indexed on the apex host and move across as Google recrawls them. No action needed beyond patience. Sitemap `https://www.venturi-labs.eu/sitemap.xml?v2` was read on 2026-11-27 without errors.
+- **46 of 102 URLs are not indexed on either host.**
+  - **18 "Crawled – currently not indexed"**: Google fetched them and declined. They are mostly the May–June thesis pieces, which argue overlapping points: `abandoning-ip`, `asset-carveout-vs-spinoff`, `paths-postdocs`, `de-risking-NWO`, `nwo-takeoff-budget`, `low-volume-manufacturing`, `1-year-sprint`, `career-cost`, `low-volume-monetization`, `breadboard`, `scipreneur-gap`, `public-rnd`, `patent-and-pray`, `navigating_trl`, `deep-tech-brain-drain`, `valorization-as-a-service`, `hardware-abstraction-layer`, `write-horizon-impact`. This is a quality and duplication signal and the strongest argument for consolidating thesis pieces (#4).
+  - **28 not yet crawled** ("Discovered" or "unknown"): mostly October articles plus 5 category pages. Normal for a young, low-authority site; better internal links (done) and quality help, and so do external links.
+- **Redirects are healthy.** All 115 URLs Google knows about resolve to 200; about half take 2 hops (apex→www, then old slug→new slug), which is fine.
+- **Correction:** the GA4 property first provided (458508482) belongs to **scipreneurs.org**. The "~35 dead legacy URLs" reported from it are scipreneurs.org pages, not venturi-labs.eu. No redirect work is needed. **[you]** Provide the GA4 property that owns measurement ID `G-3HWR0R12MW`.
+
+### Actions from this data
+
+| # | Action | Owner |
+|---|---|---|
+| 13 | In Search Console, **Request indexing** (URL Inspection, ~10/day) for `/`, `/researchers/`, `/universities/`, `/platform/`, and the cluster main pages: `ultimate-guide-ce-marking…`, `best-practices-…big-science`, `escaping-tech-trap…`, `asset-carve-outs-vs-spin-offs…`, `funding-deep-tech-non-dilutive-grants`, `economics-commercializing…` | [you] |
+| 14 | Consolidate the overlapping thesis pieces. Proposal: **Startup/VC** `startup_trap` ← `vc-funding-mismatch`, `how-startup-trap-feeds-tech-trap…`; **talent** `scipreneur-gap` ← `deep-tech-brain-drain` (keep `paths-postdocs` as the TTO angle and `1-year-sprint` as the mechanism). Each merge = content folded in + 301. | approve, then [auto] |
+| 15 | Rewrite the thin articles with real specifics (started: `standardizing-io`, commit `fcfbfb1`). | [auto] |
+| 16 | Brand entity: add `sameAs` (LinkedIn company page, other official profiles) to the Organization JSON-LD; create or verify a Google Business Profile if eligible. | [you] give the URLs, then [auto] |
+
 ## Progress log
 
 - 2026-12-01: Plan written.
@@ -89,6 +110,10 @@ Drop CSV exports in `seo-data/` (gitignored) or set up a read-only service accou
 - 2026-12-01: #7 done: every article has ≥ 3 inbound links from other articles (most ≥ 4); 4 missing reading lists added; empty Related Reading on `recurring-revenue-hardware` filled.
 - 2026-12-01: #10 done: unused JPG removed.
 - 2026-12-01: #5/#6 started: claims scan across all articles; style + accuracy edits on `hardware-abstraction-layer`, `deep-tech-brain-drain`, `asset-carveout-vs-spinoff`.
+- 2026-12-01: Search Console + GA4 API access set up (see "Search Console findings").
+- 2026-12-01: 39 over-long Summaries (220–375 chars, cut off in SERPs) shortened; `check_site.py` now warns on Summary > 160.
+- 2026-12-01: Cluster sibling → main-page links verified (one missing link added).
+- 2026-12-01: `standardizing-io` rewritten (580 → 1,200 words, connector policy table, standards, EMC and safety).
 
 ### Next up (auto)
 
