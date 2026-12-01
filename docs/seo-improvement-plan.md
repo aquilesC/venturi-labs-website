@@ -73,6 +73,26 @@ Drop CSV exports in `seo-data/` (gitignored) or set up a read-only service accou
 6. [you] Fix the 404 in Cloudflare (#1); provide GSC/GA4 data; approve cluster merges (#4)
 7. Merges + 301s, striking-distance optimisation, once data arrives
 
+## Findings added during execution
+
+- **Claims-policy breaches in articles.** Some articles stated model targets or unsourced figures as fact. Examples: driver reuse "across deployed instruments" in the HAL article; "R&D timelines drop from nine months to four"; "upward of 70% of first-time submissions fail"; "eliminates 90% of field-service travel"; "reduced by an estimated 60%". Fixed where found by pattern scan (commit `3a1e5d3`). Every article rewrite should keep checking for this.
+- **Factual errors.** `securing-first-5-customers` expanded NWO as "Novel, Weird, and Obscure" (fixed). `deep-tech-brain-drain` claimed an €85k job triples a postdoc salary (fixed). `asset-carveout-vs-spinoff` cited "4TU.CRIS deal terms", a name found nowhere else (changed to "4TU deal terms"). **[you] please confirm the correct name of the 4TU / Dutch universities' deal-terms framework.**
+- **Third-party grant figures need a fact check.** `funding-deep-tech-non-dilutive-grants` and the NWO Take-off articles quote specific funding caps and percentages (Eurostars, EXIST, Danish programmes, Take-off Phase 1/2). These are verifiable but unverified. [auto with web access]
+- **Thin, unstructured articles.** 11 articles had no `##` headings (headings added, commit `c125ad5`). Eight of them are 450–700-word five-paragraph essays ("Furthermore…", "In conclusion…"): `3d-printing-to-cnc`, `eic-accelerator-deep-tech`, `managing-horizon-europe-consortia`, `micro-cluster-manufacturing`, `standardizing-io`, `sustainable-deep-tech-circular-economy`, `thermal-management-deep-tech`, `ux-for-scientists`, plus `automated-telemetry-early-stage`, `researcher-to-systems-engineer` and `systems-engineer-day-one`. **These are the top rewrite candidates**: expand with specifics, standards, tables and citations, or merge into stronger pages.
+- `/researchers/` title keeps the "| Venturi" suffix on purpose: "| Venturi Labs" would make it 62 chars.
+
 ## Progress log
 
 - 2026-12-01: Plan written.
+- 2026-12-01: #2 done: Summary added to all 51 articles, SEO_Title to all 8; all 90 articles pass `check_site.py --strict`.
+- 2026-12-01: #3 done: landing-page H1s and homepage title carry the target keywords; slogans kept as eyebrows. Not yet visually checked in a browser.
+- 2026-12-01: #7 done: every article has ≥ 3 inbound links from other articles (most ≥ 4); 4 missing reading lists added; empty Related Reading on `recurring-revenue-hardware` filled.
+- 2026-12-01: #10 done: unused JPG removed.
+- 2026-12-01: #5/#6 started: claims scan across all articles; style + accuracy edits on `hardware-abstraction-layer`, `deep-tech-brain-drain`, `asset-carveout-vs-spinoff`.
+
+### Next up (auto)
+
+1. Rewrite the 11 thin articles listed above (deeper, cited, no AI tells).
+2. Style pass on remaining high em-dash articles: `navigating-low-voltage-directive-ce-marking-measuring-instruments`, then sweep the rest (target < 1 em dash and < 1 bold "Label:" lead-in per 1,000 words).
+3. Fact-check third-party grant figures.
+4. Sibling → main-page links within clusters (#4), once you approve the cluster proposal.
