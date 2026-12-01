@@ -9,7 +9,7 @@ Summary: How to get meaningful letters of intent for unfinished lab instruments:
 
 For a deep tech startup, the chasm between a working benchtop prototype and a commercialized product is vast, expensive, and fraught with risk. Investors know this, which is why they demand evidence of market traction before writing a seed or Series A check. The paradox is obvious: how do you get customers to commit to buying an instrument that isn’t finished yet? 
 
-The answer lies in securing meaningful Letters of Intent (LOIs). However, not all LOIs are created equal. A non-binding, vaguely worded email stating a PI "might be interested" is worthless to sophisticated investors. To successfully go about [de-risking NWO]({filename}de-risking-NWO.md) (Novel, Weird, and Obscure) technologies, you must engineer LOIs that demonstrate real commercial pull.
+The answer lies in securing meaningful Letters of Intent (LOIs). However, not all LOIs are created equal. A non-binding, vaguely worded email stating a PI "might be interested" is worthless to sophisticated investors. Whether you are pitching investors or [de-risking an NWO or Horizon Europe proposal]({filename}de-risking-NWO.md), you must engineer LOIs that demonstrate real commercial pull.
 
 ## The Anatomy of a Meaningful LOI
 
