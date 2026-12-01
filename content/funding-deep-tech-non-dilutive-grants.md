@@ -5,7 +5,7 @@ Tags: Venture Capital, Deep Tech, Grants, Hardware Commercialization, Non-Diluti
 CTA_Target: PI, Engineering
 slug: funding-deep-tech-non-dilutive-grants
 Date: 2026-10-25
-Summary: A curated guide to European and national non-dilutive funding opportunities—from EIC Accelerator and Eurostars to NWO Take-off, EXIST, and Innovate UK—enabling deep tech hardware founders to bridge the lab-to-market gap without premature equity dilution.
+Summary: A guide to non-dilutive funding for deep tech hardware in Europe: EIC Accelerator, Eurostars, NWO Take-off, EXIST, Innovate UK and how to bridge lab to market.
 
 Securing capital for a deep tech startup—especially hardware—can be a daunting challenge. The high costs of early-stage R&D and the ["Platform Tax"]({filename}/budgeting.md) of engineering physical products often clash with the expectations of [traditional venture capital]({filename}/vc-funding-mismatch.md). While software startups can iterate rapidly on minimal early capital, physical deep tech ventures face longer cycles and significant upfront expenditure before reaching commercial maturity—leading many into the [TRL 5 chasm]({filename}/surviving-trl5-chasm.md). Fortunately, numerous European and national funding bodies offer non-dilutive grants designed specifically to bridge the gap between an academic prototype and a commercially viable product.
 

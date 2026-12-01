@@ -5,7 +5,7 @@ Tags: Deep Tech, Additionality, Non-Bankability, EIC Accelerator, Tech Transfer,
 CTA_Target: PI, TTO
 slug: proving-additionality-deep-tech-grants
 Date: 2026-10-31
-Summary: How to prove Additionality and Non-Bankability in European deep tech hardware grants like the EIC Accelerator by isolating Valley of Death industrialization costs and turning the VC funding mismatch into your strongest argument for public capital.
+Summary: How to prove additionality and non-bankability in EIC Accelerator and other EU hardware grants by isolating industrialization costs private capital won't fund.
 
 When engineering a piece of breakthrough scientific hardware, academic founders frequently hit a frustrating paradox. To prove their technology works in the real world ([TRL 6 or 7]({filename}/navigating_trl.md)), they need significant capital for productization, [CE-marking]({filename}/ce-marking-requirements.md), and [supply chain mapping]({filename}/supply-chain-resilience-niche-scientific-instrument.md). But when they pitch to [traditional venture capitalists]({filename}/vc-funding-mismatch.md), the answer is almost always a polite refusal, citing that the technology is "too early," "too capital intensive," or "lacks a massive immediate market."
 

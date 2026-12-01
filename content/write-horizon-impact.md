@@ -5,7 +5,7 @@ Tags: Horizon Europe, Impact Pathway, TRL Scale, Grant Writing, Deep Tech
 CTA_Target: PI, TTO
 slug: write-horizon-impact
 Date: 2026-06-29
-Summary: A blueprint for filling out the mandatory "Impact" and "Knowledge Utilization" tables in EU proposals. It provides concrete text templates explaining how an open-hardware or studio-backed productization model proves a definitive pathway from TRL 4 to TRL 8, directly satisfying European Commission reviewers.
+Summary: How to write the Impact and Knowledge Utilization sections of Horizon Europe hardware proposals, with text templates for a credible pathway from TRL 4 to TRL 8.
 
 ## The Evaluation Shift in Horizon Europe
 

@@ -5,7 +5,7 @@ Tags: Remote Diagnostics, Python, Reliability, Big Science
 CTA_Target: Engineering
 slug: remote-telemetry-custom-instrument-prototyping-big-science
 Date: 2026-10-31
-Summary: When a custom instrument fails inside a radiation-locked synchrotron hutch or an overseas national laboratory, flying an engineer on-site to attach an oscilloscope is financially ruinous. Learn how automated flight-recorder telemetry transforms custom instrument prototyping for Big Science.
+Summary: How automated flight-recorder telemetry lets engineers diagnose custom instruments inside synchrotron hutches and remote labs without flying on-site.
 
 Imagine your team has just commissioned a high-precision optical diagnostic system inside a synchrotron experimental hutch or an underground particle physics hall two thousand kilometers away. Three weeks into a critical experimental campaign, the lead beamline scientist emails you at midnight: *"The measurement signal dropped to zero during Run 42, and the stage controller threw an error. What happened?"*
 

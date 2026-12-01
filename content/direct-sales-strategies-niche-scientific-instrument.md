@@ -5,7 +5,7 @@ Tags: B2B Sales, Customer Discovery, LOIs, Niche Scientific Instrument
 CTA_Target: PI, TTO
 slug: direct-sales-strategies-niche-scientific-instrument
 Date: 2026-10-31
-Summary: You cannot sell a €150,000 scientific apparatus through Google Ads or third-party catalog distributors before Serial #005. Learn how to execute peer-to-peer technical sales, structure binding LOIs, and close your first five reference labs.
+Summary: Direct sales for niche scientific instruments: peer-to-peer technical selling, binding letters of intent, and how to close your first five reference labs.
 
 One of the most persistent myths in university technology transfer is that once an engineering team finishes building Serial #001, they can simply hand the product off to an established international distributor and watch the purchase orders roll in. 
 

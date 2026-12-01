@@ -4,7 +4,7 @@ Category: Ecosystem
 Tags: HTSM, Deep Tech, Regional Development, Venture Studio, Capital Efficiency, Hardware Startups
 CTA_Target: Ecosystem
 Date: 2026-06-30
-Summary: A macro-economic whitepaper explaining how regional development boards (like InnovationQuarter, ROM InWest, or NOM) can maximize the return on HTSM (High Tech Systems and Materials) funding. It advocates for funding centralized, shared production clusters and venture studios that aggregate niche hardware supply chains, rather than subsidizing isolated, redundant startups.
+Summary: How regional development boards can raise the return on HTSM funding by backing shared production clusters and studios instead of isolated hardware startups.
 
 ## The Illusion of the Spin-Off Factory
 

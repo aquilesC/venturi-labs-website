@@ -5,7 +5,7 @@ Tags: Grant Writing, Eurostars, EIC Accelerator, Tech Transfer, Deep Tech Strate
 CTA_Target: PI, TTO
 slug: outsourcing-deep-tech-grants
 Date: 2026-10-25
-Summary: Applying for major European non-dilutive grants is grueling. While grant writing consultancies offer administrative polish, completely outsourcing the application creates fatal risks for deep tech hardware. Here is how to balance agencies with founder ownership.
+Summary: Should you outsource a deep tech grant application? What consultancies do well, the risks of handing over the whole proposal, and what founders must own.
 
 Applying for major European non-dilutive funding—such as the [EIC Accelerator]({filename}/eic-accelerator-deep-tech.md), Eurostars, or the [NWO Take-off]({filename}/nwo-takeoff-budget.md)—is a grueling process. (For a full overview of mechanisms and sequencing, see our guide to [non-dilutive grants for deep tech in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md) and [mapping the non-dilutive landscape]({filename}/mapping-non-dilutive-landscape-deep-tech.md).) For a deep tech founder or an academic transitioning from the bench, the sheer volume of administrative requirements, mandatory financial tables, and specific European Commission jargon across the [four universal grant pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md) can feel like an entirely new language. 
 

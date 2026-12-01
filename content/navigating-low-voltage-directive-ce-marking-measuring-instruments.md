@@ -5,7 +5,7 @@ Tags: LVD, Electrical Safety, Instrument Design, CE Marking
 CTA_Target: Engineering
 slug: navigating-low-voltage-directive-ce-marking-measuring-instruments
 Date: 2026-10-31
-Summary: The Low Voltage Directive (2014/35/EU) and harmonized standard EN 61010-1 govern electrical, mechanical, and thermal safety for laboratory hardware. Learn how to engineer protective earth bonding, creepage and clearance, and single-fault tolerance into your measuring instrument.
+Summary: The Low Voltage Directive and EN 61010-1 for measuring instruments: protective earth bonding, creepage and clearance, fusing and single-fault safety.
 
 A common misconception among academic founders is that the European Low Voltage Directive (LVD) 2014/35/EU only applies to high-power industrial machinery, or conversely, that an instrument whose internal electronics operate at 12V or 24V DC is automatically exempt from safety testing. In reality, the LVD covers any electrical equipment designed for use with a voltage rating between 50V and 1000V for alternating current (AC) and between 75V and 1500V for direct current (DC). The moment your analytical instrument plugs into a standard 230V AC European wall outlet—or utilizes internal high-voltage biasing for photomultiplier tubes, piezo actuators, or electrophoresis—navigating the LVD becomes a mandatory pillar of **CE marking for measuring instruments**.
 

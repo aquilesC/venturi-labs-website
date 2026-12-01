@@ -5,7 +5,7 @@ Tags: Science Breadboard, CNC Machining, Hardware, CE Marking
 CTA_Target: Engineering
 slug: modular-chassis-design-ce-marking-measuring-instruments
 Date: 2026-10-31
-Summary: A scientific instrument's mechanical enclosure is not merely an aesthetic shell—it is a primary safety barrier, Faraday cage, and thermal sink. Learn how modular CNC-machined and extrusion-based chassis architectures dramatically simplify EN 61010-1 and EN 61326-1 compliance.
+Summary: How a modular CNC or extrusion chassis acts as safety barrier, Faraday cage and heat sink, simplifying EN 61010-1 and EN 61326-1 compliance for lab instruments.
 
 When hardware engineers and industrial designers approach the productization of a laboratory prototype, they frequently treat the mechanical enclosure as a cosmetic wrapper designed at the very end of the project to make the apparatus look like a commercial product. In precision analytical hardware, this mindset is a costly mistake. Your instrument's chassis is an active electromechanical component: it serves simultaneously as the primary safety barrier under EN 61010-1, the Faraday shield under EN 61326-1, the protective earth return path, and the structural backbone for optical and thermal stability.
 

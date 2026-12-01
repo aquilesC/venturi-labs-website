@@ -5,7 +5,7 @@ Tags: Work Packages, Gantt Charts, Risk Mitigation, EIC Accelerator, Horizon Eur
 CTA_Target: PI, TTO, Engineering
 slug: writing-grant-work-packages-execution-plan
 Date: 2026-10-31
-Summary: A tactical blueprint for structuring the Implementation section of EIC Accelerator and Horizon Europe hardware proposals—covering the Science Breadboard Work Package architecture, Design Freeze milestones, Deliverables vs. Milestones, and realistic risk mitigation matrices.
+Summary: How to structure the implementation section of EIC Accelerator and Horizon Europe hardware proposals: work packages, design-freeze milestones and risk matrices.
 
 When evaluating a deep tech grant—such as the [EIC Accelerator]({filename}/eic-accelerator-deep-tech.md) or a [Horizon Europe collaborative project]({filename}/managing-horizon-europe-consortia.md)—juries apply a brutal heuristic: *Brilliant science is common; brilliant execution is rare.*
 

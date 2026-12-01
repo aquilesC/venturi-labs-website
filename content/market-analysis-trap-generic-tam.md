@@ -5,7 +5,7 @@ Tags: Market Analysis, TAM, Grant Writing, Deep Tech Hardware, EIC Accelerator
 CTA_Target: PI, TTO
 slug: market-analysis-trap-generic-tam
 Date: 2026-10-31
-Summary: Why top-down, artificially inflated Total Addressable Market (TAM) numbers disqualify deep tech hardware grants in front of expert juries, and how to build a defensible bottom-up TAM, SAM, and SOM model rooted in low-volume unit economics.
+Summary: Why inflated top-down TAM figures hurt deep tech hardware grant applications, and how to build a defensible bottom-up TAM, SAM and SOM from unit economics.
 
 When an academic founder or hardware engineer engages an [outsourced grant-writing agency]({filename}/outsourcing-deep-tech-grants.md) to tackle an [EIC Accelerator]({filename}/eic-accelerator-deep-tech.md) or Eurostars application, the draft that comes back often looks spectacular. The narrative is polished, the formatting is compliant, and the market potential is astronomical. 
 

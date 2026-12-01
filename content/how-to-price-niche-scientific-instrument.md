@@ -5,7 +5,7 @@ Tags: Pricing Strategy, B2B Sales, Margins, Niche Scientific Instrument
 CTA_Target: PI, TTO
 slug: how-to-price-niche-scientific-instrument
 Date: 2026-10-31
-Summary: Underpricing Serial #001 is the fastest way to kill a deep tech hardware venture. Learn how to price a niche scientific instrument using grant budget thresholds, value-based anchoring, and paid NRE customization tiers.
+Summary: How to price a niche scientific instrument for low-volume markets: grant budget thresholds, value-based anchoring, and paid NRE customization tiers.
 
 Ask a Principal Investigator or post-doc founder how they arrived at the price for their first commercial prototype, and the answer is almost always the same: they added up the DigiKey, Thorlabs, and CNC machining invoices, multiplied by two, and rounded down to look "friendly" to fellow academics. 
 

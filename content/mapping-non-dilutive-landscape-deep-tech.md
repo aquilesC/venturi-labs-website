@@ -5,7 +5,7 @@ Tags: Non-Dilutive Funding, EIC Accelerator, Eurostars, NWO Take-off, Deep Tech 
 CTA_Target: PI, TTO
 slug: mapping-non-dilutive-landscape-deep-tech
 Date: 2026-10-31
-Summary: A phase-by-phase strategic framework matching your hardware's Technology Readiness Level (TRL) and capital needs to the right European non-dilutive grants—stacking NWO Take-off, EXIST, and ICURe (TRL 3–5), Eurostars and national R&D schemes (TRL 4–7), and the EIC Accelerator (TRL 6–8).
+Summary: Match your hardware's TRL to the right European non-dilutive grant: NWO Take-off, EXIST and ICURe early, Eurostars mid-stage, and the EIC Accelerator to scale.
 
 Europe is arguably the best place in the world to secure [non-dilutive public funding for deep tech]({filename}/funding-deep-tech-non-dilutive-grants.md). Between the European Commission and national agencies, billions of euros are deployed annually to help researchers bridge the ["Valley of Death"]({filename}/surviving-trl5-chasm.md). 
 

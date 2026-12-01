@@ -5,7 +5,7 @@ Tags: Semiconductors, Fabs, Technology Transfer, Big Science
 CTA_Target: PI, TTO
 slug: custom-instrument-prototyping-big-science-bridging-academia-fabs
 Date: 2026-10-31
-Summary: Moving a breakthrough metrology or inspection technology directly from a university optical table into a Tier-1 semiconductor fab is nearly impossible. Discover how custom instrument prototyping for Big Science serves as the ultimate proving ground between academic discovery and industrial cleanrooms.
+Summary: Why Big Science facilities are the proving ground between a university optical table and an industrial fab, and how to build instruments that cross it.
 
 For Principal Investigators and Technology Transfer Offices (TTOs) commercializing novel inspection, spectroscopy, or nanoscale metrology hardware, the ultimate commercial prize is often the industrial manufacturing cleanroom. Yet as we analyze in our guide to [selling deep tech to industrial fabs versus academic labs]({filename}/selling-to-fabs-vs-labs.md), leaping directly from a university breadboard into a high-volume semiconductor or photonics fabrication line is a chasm where most hardware spin-offs perish.
 

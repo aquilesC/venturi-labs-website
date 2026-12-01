@@ -5,7 +5,7 @@ Tags: Non-Dilutive Funding, Bootstrapping, EIC, Niche Scientific Instrument
 CTA_Target: PI, TTO
 slug: scaling-niche-scientific-instrument-without-equity-dilution
 Date: 2026-10-31
-Summary: You do not need to give up 60% of your company to bring a specialized laboratory apparatus from TRL 4 to global commercial sales. Learn how to combine non-dilutive grants, 80/20 architecture reuse, and customer-funded NRE.
+Summary: How to take a specialized lab instrument from TRL 4 to commercial sales without heavy dilution, combining non-dilutive grants, architecture reuse and paid NRE.
 
 When technical founders calculate the capital required to take a prototype off an academic optical table and turn it into a certified, globally supported commercial product, they often assume they have no choice but to surrender 40% to 60% of their equity to seed and Series A investors. 
 

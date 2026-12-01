@@ -5,7 +5,7 @@ Tags: Procurement, B2B Sales, Research Institutes, Big Science
 CTA_Target: PI, TTO
 slug: navigating-procurement-cycles-custom-instrument-prototyping-big-science
 Date: 2026-10-31
-Summary: Selling bespoke scientific hardware to intergovernmental research organizations and national laboratories requires mastering public tender rules, technical specifications, and milestone cash-flow management. Learn how to navigate procurement cycles in custom instrument prototyping for Big Science without bankrupting your venture.
+Summary: How to sell custom instruments to national labs and Big Science facilities: tender rules, technical specifications and milestone payments that protect cash.
 
 For an early-stage hardware spin-off or university engineering group, winning a contract to deliver an instrument to CERN, ESO, ITER, or a national synchrotron is a transformative milestone. It provides prestigious technical validation and substantial non-dilutive revenue. However, many deep tech teams discover too late that the administrative mechanics of custom instrument prototyping for big science can be just as perilous as the physics itself.
 

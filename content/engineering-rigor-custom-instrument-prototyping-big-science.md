@@ -5,7 +5,7 @@ Tags: Systems Engineering, Reliability, DAQ, Big Science
 CTA_Target: Engineering
 slug: engineering-rigor-custom-instrument-prototyping-big-science
 Date: 2026-10-31
-Summary: When an experimental apparatus is bolted onto a particle accelerator or high-field magnet beamline, "good enough for a lab bench" guarantees failure. Explore the deterministic DAQ architectures, thermal budgets, and fault-tolerant systems engineering required in custom instrument prototyping for Big Science.
+Summary: The engineering rigor Big Science instruments need on a beamline or high-field magnet: deterministic DAQ, thermal budgets and fault-tolerant systems design.
 
 There is a profound difference between an instrument that works once for a nature paper and an instrument that works on command inside a national user facility. On a university optical table, environmental variables are benign, runs are short, and the creator of the apparatus is standing three feet away watching the oscilloscope. In a Big Science facility—whether an X-ray free-electron laser (XFEL), a tokamak diagnostic port, or a dilution-refrigerator quantum testbed—the instrument operates unattended in a high-noise, restricted-access environment where every microsecond of trigger jitter or millikelvin of thermal drift corrupts irreproducible experimental data.
 

@@ -5,7 +5,7 @@ Tags: Deep Tech, Grant Writing, EIC Accelerator, Eurostars, Horizon Europe, Non-
 CTA_Target: PI, TTO
 slug: anatomy-of-a-winning-deep-tech-grant
 Date: 2026-10-31
-Summary: Beneath the varying templates of the EIC Accelerator, Eurostars, Horizon Europe, and NWO Take-off lies the same evaluation architecture. Learn how to structure your deep tech hardware proposal around the four universal pillars: Excellence, Impact, Implementation, and Additionality.
+Summary: EIC, Eurostars, Horizon Europe and NWO share one evaluation logic. Build a hardware proposal on excellence, impact, implementation and additionality.
 
 If you strip away the distinct branding, the localized submission portals, and the varying word counts of [European funding instruments]({filename}/funding-deep-tech-non-dilutive-grants.md)—whether you are looking at the [EIC Accelerator]({filename}/eic-accelerator-deep-tech.md), [Eurostars](https://www.eurostars-eureka.eu/), or national schemes like the Dutch [NWO Take-off]({filename}/nwo-takeoff-budget.md)—you find a remarkably uniform piece of bureaucratic engineering. 
 

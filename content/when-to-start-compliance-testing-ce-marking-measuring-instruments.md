@@ -5,7 +5,7 @@ Tags: Project Management, Gantt Charts, Work Packages, CE Marking
 CTA_Target: PI, Engineering
 slug: when-to-start-compliance-testing-ce-marking-measuring-instruments
 Date: 2026-10-31
-Summary: Waiting until Work Package 5 to address regulatory certification guarantees costly redesign loops and missed grant deliverables. Learn how to integrate EN 61010-1 and EN 61326-1 compliance checkpoints across your hardware Gantt chart from TRL 4 through TRL 7.
+Summary: When to start CE compliance testing for a measuring instrument: EN 61010-1 and EN 61326-1 checkpoints across the project plan from TRL 4 through TRL 7.
 
 Review almost any academic hardware commercialization proposal—whether for an EIC Transition grant, an NWO Take-off project, or a seed-stage venture plan—and you will see the exact same structural flaw in the Gantt chart. Work Packages 1 through 4 are dedicated entirely to optical physics, sensor optimization, and algorithm refinement. Then, tucked into the final eight weeks of Work Package 5, sits a single bar labeled "CE Certification and Pilot Deployment."
 

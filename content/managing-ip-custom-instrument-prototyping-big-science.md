@@ -5,7 +5,7 @@ Tags: Foreground IP, Consortium Agreements, Tech Transfer, Big Science
 CTA_Target: TTO, PI
 slug: managing-ip-custom-instrument-prototyping-big-science
 Date: 2026-10-31
-Summary: Collaborative hardware development between university groups, spin-offs, and Big Science facilities frequently creates tangled intellectual property ownership. Learn how Technology Transfer Offices and founders can structure background and foreground IP during custom instrument prototyping for Big Science.
+Summary: How TTOs and founders can structure background and foreground IP when universities, spin-offs and Big Science facilities co-develop custom instruments.
 
 When a university research group or an early-stage hardware spin-off partners with a synchrotron, particle accelerator, or national metrology institute to build a first-of-its-kind diagnostic apparatus, the scientific synergy is obvious. The academic team brings a novel measurement principle; the Big Science facility brings extreme experimental infrastructure, domain specifications, and funding. However, if intellectual property boundaries are not cleanly architected before engineering begins, custom instrument prototyping for big science can accidentally encumber the core technology and render the resulting hardware uninvestable.
 

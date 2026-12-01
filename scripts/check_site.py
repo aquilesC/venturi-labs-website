@@ -32,6 +32,7 @@ REQUIRED = ["Title", "Category", "Tags", "CTA_Target", "Date"]
 CATEGORIES = {"Researchers", "TTOs", "Engineering", "Ecosystem", "Insights", "Grants & Funding"}
 CTA_TOKENS = {"PI", "TTO", "Engineering", "Ecosystem"}  # the /resources/ filter buttons
 SEO_TITLE_MAX = 60
+SUMMARY_MAX = 160  # longer meta descriptions are truncated with '...' in the template and SERPs
 
 FILENAME_LINK = re.compile(r"\{filename\}(/[^)\s#\"']+)")
 ROOT_LINK = re.compile(r"\]\((/[^)\s#]*)")
@@ -103,6 +104,8 @@ def main() -> int:
 
         if len(meta.get("SEO_Title", "")) > SEO_TITLE_MAX:
             warn(path, f"SEO_Title is {len(meta['SEO_Title'])} chars (> {SEO_TITLE_MAX})")
+        if len(meta.get("Summary", "")) > SUMMARY_MAX:
+            warn(path, f"Summary is {len(meta['Summary'])} chars (> {SUMMARY_MAX}); it is cut off as meta description")
 
         slug = meta.get("slug") or meta.get("Slug") or slugify(meta.get("Title", path.stem))
         if slug in slugs:

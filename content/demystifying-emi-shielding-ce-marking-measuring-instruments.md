@@ -5,7 +5,7 @@ Tags: EMI Shielding, Electrical Engineering, Enclosures, CE Marking
 CTA_Target: Engineering
 slug: demystifying-emi-shielding-ce-marking-measuring-instruments
 Date: 2026-10-31
-Summary: Electromagnetic compatibility under EN 61326-1 is a two-way street for scientific instrumentation: containing high-speed digital emissions while protecting sensitive analog sensors from ambient RF noise. Learn the physics of Faraday cages, slot antennas, and EMI gasket selection.
+Summary: EMI shielding for EN 61326-1 compliance: containing digital emissions, protecting analog sensors, and how Faraday cages, slots and gaskets behave.
 
 In the world of precision scientific hardware, electromagnetic interference (EMI) is a uniquely double-edged problem. Standard consumer electronics only need to keep their internal digital switching noise below legal regulatory limits so they do not interfere with nearby radio receivers. A custom analytical instrument, however, frequently houses a high-speed FPGA, switching DC-DC converters, and PWM motor drivers right next to a femtoampere transimpedance amplifier, a photomultiplier tube, or a nanovolt bridge sensor. Consequently, mastering electromagnetic compatibility (EMC) is both a functional prerequisite for measurement accuracy and the toughest technical hurdle in **CE marking for measuring instruments**.
 

@@ -5,7 +5,7 @@ Tags: Horizon Europe, Consortiums, R&D Funding, Big Science
 CTA_Target: PI, TTO
 slug: grant-consortiums-custom-instrument-prototyping-big-science
 Date: 2026-10-31
-Summary: European and national R&D grant consortiums regularly fund millions of euros in novel instrumentation for synchrotrons, quantum testbeds, and metrology facilities. Learn how to structure work packages, budgets, and hardware deliverables so custom instrument prototyping for Big Science produces a deployable asset rather than an orphaned demonstrator.
+Summary: How to structure work packages, budgets and deliverables in grant consortiums so Big Science prototyping yields a deployable asset, not a demonstrator.
 
 Multi-partner research grants—such as Horizon Europe Research Infrastructure calls, EIC Pathfinder/Transition challenges, and national NWO or BMBF consortia—are the primary financial engine behind next-generation scientific hardware. Typically, these consortia unite three archetypes: academic physics groups inventing novel sensing modalities, Big Science facilities (synchrotrons, high-field magnet labs, or national metrology institutes) acting as end-user validation sites, and SMEs tasked with engineering and exploitation.
 

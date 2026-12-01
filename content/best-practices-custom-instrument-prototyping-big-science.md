@@ -5,7 +5,7 @@ Tags: Big Science, Metrology, Engineering Standards, Prototyping
 CTA_Target: Engineering, PI
 slug: best-practices-custom-instrument-prototyping-big-science
 Date: 2026-10-31
-Summary: Deploying experimental hardware into synchrotrons, particle accelerators, and national metrology institutes demands far more than optical breadboard ingenuity. Discover the architectural best practices that make custom instrument prototyping for Big Science reliable, compliant, and field-serviceable.
+Summary: Best practices for custom instrument prototyping for synchrotrons, accelerators and metrology institutes: designs that are reliable, compliant, serviceable.
 
 Delivering a specialized measurement apparatus to a university laboratory is forgiving; delivering one to a synchrotron beamline, a high-field magnet facility, or a fusion research reactor is an unforgiving exercise in systems engineering. In an academic basement, if an optical mount drifts or a USB serial port drops its connection, a graduate student walks into the room and resets the controller. At a Big Science facility—where beamtime is allocated months in advance and costs thousands of euros per hour—a single unrecoverable hardware fault ruins an entire experimental campaign.
 

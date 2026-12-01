@@ -5,7 +5,7 @@ Tags: Lean Startup, Hardware Commercialization, Customer Discovery, Tech Trap
 CTA_Target: PI, TTO
 slug: avoiding-tech-trap-customer-discovery-guide-hardware
 Date: 2026-10-31
-Summary: Asking prospective buyers what specifications they want is the fastest way to trigger a two-year over-engineering spiral. Use this tactical customer discovery framework to uncover workflow bottlenecks and escape the Tech Trap in scientific hardware.
+Summary: Customer discovery for scientific hardware founders: uncover workflow bottlenecks instead of spec wish-lists and avoid the over-engineering Tech Trap.
 
 When academic inventors are told to conduct "customer discovery" for a new scientific instrument, the conversation almost always follows a predictable, disastrous script. 
 

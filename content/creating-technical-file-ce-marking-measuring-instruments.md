@@ -5,7 +5,7 @@ Tags: Documentation, ISO Standards, Quality Management, CE Marking
 CTA_Target: Engineering, TTO
 slug: creating-technical-file-ce-marking-measuring-instruments
 Date: 2026-10-31
-Summary: Passing laboratory EMC and electrical safety tests is only half of European regulatory conformity; you must also compile and maintain a legally binding Technical Construction File (TCF). Learn the exact documentation, risk assessments, and BOM traceability required for scientific hardware.
+Summary: How to compile the CE marking technical file for a measuring instrument: required documents, risk assessment, test reports and BOM traceability, step by step.
 
 When an engineering team finally receives a passing test report from an accredited electromagnetic compatibility (EMC) and safety laboratory, there is a natural temptation to pop the champagne, print a roll of CE stickers, and ship the first commercial unit that afternoon. However, a laboratory test report is not a CE mark. Under European Union Decision No 768/2008/EC and the market surveillance regulations governing the Low Voltage Directive (2014/35/EU), EMC Directive (2014/30/EU), and RoHS Directive (2011/65/EU), a manufacturer cannot legally sign an EU Declaration of Conformity (DoC) or affix the CE mark until they have compiled a comprehensive **Technical Construction File (TCF)**.
 

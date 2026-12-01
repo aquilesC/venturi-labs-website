@@ -5,7 +5,7 @@ Tags: Unit Economics, Deep Tech Business Models, Niche Scientific Instrument, Co
 CTA_Target: PI, TTO
 slug: economics-commercializing-niche-scientific-instrument
 Date: 2026-10-31
-Summary: Commercializing a low-volume physics or life-science apparatus requires abandoning consumer hardware unit economics. Discover how to manage the Platform Tax, structure 80/20 architecture reuse, and build profitable margins at 20 to 50 units per year.
+Summary: Unit economics for niche scientific instruments selling 20 to 50 units a year: the platform tax, architecture reuse and the margins low-volume hardware needs.
 
 When a university research group develops a breakthrough metrology rig, cryogenic probe, or specialized spectroscopy platform, default commercialization advice is calibrated for high-volume electronics or enterprise SaaS. Advisors push for rapid unit-cost reduction, contract manufacturing scale, and hyper-growth headcount. Yet for a niche scientific instrument whose global addressable demand settles between 20 and 50 units per year, mass-market hardware playbooks are a guaranteed path to insolvency.
 

@@ -5,7 +5,7 @@ Tags: Productization Sprint, Scaling, Tech Transfer, Big Science
 CTA_Target: TTO, PI
 slug: custom-instrument-prototyping-big-science-to-standardized-products
 Date: 2026-10-31
-Summary: Many scientific hardware spin-offs get trapped acting as bespoke engineering shops for national laboratories. Discover how to convert one-off custom instrument prototyping for Big Science contracts into a repeatable, high-margin commercial product catalog.
+Summary: How scientific hardware companies turn one-off Big Science prototyping contracts into a repeatable, high-margin catalog product.
 
 Across Europe's premier technical universities and research institutes, dozens of hardware spin-offs follow the exact same trajectory: they spin out with a breakthrough measurement technology, win two or three prestigious contracts to build bespoke instruments for synchrotrons or national metrology labs, and then plateau indefinitely at five employees.
 

@@ -5,7 +5,7 @@ Tags: Spin-offs, Academic Founders, Bench Trap, Tech Trap
 CTA_Target: TTO
 slug: identifying-tech-trap-university-spin-offs
 Date: 2026-10-31
-Summary: Technology Transfer Officers often mistake feverish laboratory engineering for genuine commercial progress. Use this diagnostic framework to spot when a university hardware project has slipped into the Tech Trap before its proof-of-concept funding runs dry.
+Summary: A diagnostic framework for TTOs: five red flags that a university hardware spin-off is busy engineering but stuck in the Tech Trap, and how to intervene.
 
 For a Technology Transfer Officer (TTO) managing dozens of active invention disclosures across physics, engineering, and life sciences, hardware projects that fall into the [Bench Trap]({filename}/bench-trap.md) are relatively easy to spot: the Principal Investigator stops replying to commercialization emails, the postdoc takes an industry job, and the prototype gathers dust.
 

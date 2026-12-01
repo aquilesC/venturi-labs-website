@@ -5,7 +5,7 @@ Tags: Supply Chain, BOM, Low-Volume Manufacturing, Niche Scientific Instrument
 CTA_Target: Engineering
 slug: supply-chain-resilience-niche-scientific-instrument
 Date: 2026-10-31
-Summary: When you only manufacture 25 systems a year, a single discontinued DAC chip or long-lead optical mount can stall revenue for six months. Learn how to architect a resilient BOM and HAL for a niche scientific instrument.
+Summary: At 25 systems a year, one discontinued chip can stall revenue for months. How to design a resilient BOM and hardware abstraction layer for a niche instrument.
 
 In high-volume electronics manufacturing, purchasing power is your shield. If you order 250,000 microcontrollers or custom optical filters a year, component distributors allocate dedicated buffer stock and notify your procurement team twelve months before an End-of-Life (EOL) transition. 
 

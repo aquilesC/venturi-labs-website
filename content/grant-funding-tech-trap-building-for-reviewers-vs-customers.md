@@ -5,7 +5,7 @@ Tags: Grant Writing, Additionality, Commercialization, Tech Trap
 CTA_Target: PI, TTO
 slug: grant-funding-tech-trap-building-for-reviewers-vs-customers
 Date: 2026-10-31
-Summary: Non-dilutive grants are the lifeblood of deep tech hardware, but writing proposals to impress academic peer reviewers often locks teams into building unmarketable features. Learn how to structure grant work packages that fund real systems engineering without falling into the Tech Trap.
+Summary: Writing grants to impress reviewers can lock hardware teams into unmarketable features. How to write work packages that fund real systems engineering.
 
 Non-dilutive funding is an indispensable pillar of scientific hardware commercialization. As we outline in [Mapping the Non-Dilutive Landscape for Deep Tech]({filename}/mapping-non-dilutive-landscape-deep-tech.md), programs like EIC Transition, ERC Proof of Concept, and national maturation funds allow academic teams to bridge the hardware valley of death without surrendering premature equity to mismatched venture funds.
 

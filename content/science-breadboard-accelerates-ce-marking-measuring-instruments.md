@@ -5,7 +5,7 @@ Tags: Standardization, Platform Tax, Tech Transfer, CE Marking
 CTA_Target: Engineering, PI
 slug: science-breadboard-accelerates-ce-marking-measuring-instruments
 Date: 2026-10-31
-Summary: Custom engineering an enclosure, power backplane, and EMI shielding strategy for every low-volume scientific instrument destroys commercialization economics. Discover how the Science Breadboard pre-solves 80% of EN 61010-1 and EN 61326-1 compliance on Day One.
+Summary: How the Science Breadboard's shared enclosure, power backplane and EMI design are built to pre-solve much of EN 61010-1 and EN 61326-1 compliance.
 
 Every novel scientific instrument—whether a time-correlated single-photon counter, an automated impedance spectrometer, or a quantum diamond magnetometry rig—is composed of two fundamentally different engineering layers. Roughly 20% of the apparatus is the defensible scientific core: the custom optical path, the proprietary sensor head, or the specialized analog front-end developed over years of academic research. The remaining 80% is enabling platform infrastructure: the structural chassis, 230V AC power filtration, DC rail regulation, protective earth bonding, Faraday shielding, thermal management, and digital I/O orchestration.
 
