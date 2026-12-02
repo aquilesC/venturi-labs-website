@@ -76,5 +76,5 @@ On a shared instrument platform, much of this work, such as chassis airflow, pow
 
 * [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [CE Marking for Scientific Instruments: LVD, EMC and the Technical File]({filename}/ce-marking-requirements.md)
-* [The Role of Automated Telemetry in Iterating Early-Stage Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
-* [The Engineering Rigor Required in Custom Instrument Prototyping for Big Science]({filename}/engineering-rigor-custom-instrument-prototyping-big-science.md)
+* [Telemetry and Remote Diagnostics for Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
+* [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)

@@ -49,4 +49,4 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 ## Related Reading
 * [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)
 * [Avoiding the Tech Trap: A Customer Discovery Guide for Hardware Founders]({filename}/avoiding-tech-trap-customer-discovery-guide-hardware.md)
-* [Custom Instrument Prototyping for Big Science: Bridging Academia and Fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)
+* [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)

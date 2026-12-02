@@ -86,4 +86,4 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 
 * [Stop Prototyping in LabVIEW: Why Python and PyQt are Mandatory for Commercial Hardware]({filename}/labview-to-python.md)
 * [Why We Built a Hardware Abstraction Layer for Niche Instruments]({filename}/hardware-abstraction-layer.md)
-* [The Role of Automated Telemetry in Iterating Early-Stage Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
+* [Telemetry and Remote Diagnostics for Scientific Instruments]({filename}/automated-telemetry-early-stage.md)

@@ -78,4 +78,4 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 * [Demystifying EMI Shielding in CE Marking for Measuring Instruments]({filename}/demystifying-emi-shielding-ce-marking-measuring-instruments.md)
 * [CE Marking for Measuring Instruments: Navigating the Low Voltage Directive]({filename}/navigating-low-voltage-directive-ce-marking-measuring-instruments.md)
 * [Supply Chain Resilience for Niche Scientific Instrument Manufacturing]({filename}/supply-chain-resilience-niche-scientific-instrument.md)
-* [Best Practices for Custom Instrument Prototyping for Big Science Facilities]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
+* [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)

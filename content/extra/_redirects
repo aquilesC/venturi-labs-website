@@ -82,6 +82,16 @@
 /niche-hardware-centralized-studios /economics-commercializing-niche-scientific-instrument/ 301
 /niche-hardware-centralized-studios/ /economics-commercializing-niche-scientific-instrument/ 301
 
+# 3e. Hub C (Big Science prototyping) consolidation, 2026-12-02
+/custom-instrument-prototyping-big-science-bridging-academia-fabs /best-practices-custom-instrument-prototyping-big-science/ 301
+/custom-instrument-prototyping-big-science-bridging-academia-fabs/ /best-practices-custom-instrument-prototyping-big-science/ 301
+/engineering-rigor-custom-instrument-prototyping-big-science /best-practices-custom-instrument-prototyping-big-science/ 301
+/engineering-rigor-custom-instrument-prototyping-big-science/ /best-practices-custom-instrument-prototyping-big-science/ 301
+/custom-instrument-prototyping-big-science-to-standardized-products /best-practices-custom-instrument-prototyping-big-science/ 301
+/custom-instrument-prototyping-big-science-to-standardized-products/ /best-practices-custom-instrument-prototyping-big-science/ 301
+/remote-telemetry-custom-instrument-prototyping-big-science /automated-telemetry-early-stage/ 301
+/remote-telemetry-custom-instrument-prototyping-big-science/ /automated-telemetry-early-stage/ 301
+
 # 4. Retired thin author & tag archive pages -> Resources hub
 /author/* /resources/ 301
 /tag/* /resources/ 301

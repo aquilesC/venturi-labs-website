@@ -40,13 +40,12 @@ Big Science procurement officers are inherently risk-averse. Even when the lead 
 
 Demonstrating that your organization follows [rigorous Big Science prototyping best practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md) neutralizes procurement objections before they arise. When your technical tender response includes a documented [Python Hardware Abstraction Layer (HAL)]({filename}/hardware-abstraction-layer.md) with native EPICS/TANGO integration, standardized [EN 61010 electrical safety architecture]({filename}/ce-marking-requirements.md), and a clear [systems engineering execution plan]({filename}/systems-engineer-day-one.md), you separate yourself from academic competitors.
 
-By combining disciplined milestone contracting with modular hardware standardization, custom instrument prototyping for big science becomes a predictable, cash-flow-positive engine that funds your transition [from academic research to industrial cleanrooms]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md).
+By combining disciplined milestone contracting with modular hardware standardization, custom instrument prototyping for big science becomes a predictable, cash-flow-positive engine that funds your transition [from academic research to industrial cleanrooms]({filename}/best-practices-custom-instrument-prototyping-big-science.md).
 
 See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
-* [Best Practices for Big Science Facility Instrument Prototyping]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
-* [Bridging Academia and Fabs via Big Science Hardware]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)
+* [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
 * [Pricing Niche Hardware: Why Cost-Plus Will Bankrupt Your Spin-Off]({filename}/how-to-price-niche-scientific-instrument.md)
 * [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Managing the Supply Chain for Low-Volume Scientific Hardware]({filename}/supply-chain-resilience-niche-scientific-instrument.md)

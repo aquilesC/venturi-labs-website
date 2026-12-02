@@ -69,4 +69,4 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 * [From Researcher to Systems Engineer: The 90-Day Transition Plan for Academic Founders]({filename}/researcher-to-systems-engineer.md)
 * [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)
 * [CE Marking Cost and Timeline: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
-* [Best Practices for Custom Instrument Prototyping for Big Science Facilities]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
+* [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)

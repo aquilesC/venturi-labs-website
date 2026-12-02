@@ -78,4 +78,4 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 * [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [Supply Chain Resilience for Niche Scientific Instrument Manufacturing]({filename}/supply-chain-resilience-niche-scientific-instrument.md)
 * [Thermal Management for Deep Tech: Cooling Niche Optical and Electronic Payloads]({filename}/thermal-management-deep-tech.md)
-* [Custom Instrument Prototyping for Big Science: Bridging Academia and Fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)
+* [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)

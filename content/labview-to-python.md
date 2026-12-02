@@ -57,4 +57,4 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 
 ## Related Reading
 * [Designing UX for Scientists: Moving Beyond Cluttered LabVIEW Interfaces]({filename}/ux-for-scientists.md)
-* [The Engineering Rigor Required in Custom Instrument Prototyping for Big Science]({filename}/engineering-rigor-custom-instrument-prototyping-big-science.md)
+* [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
