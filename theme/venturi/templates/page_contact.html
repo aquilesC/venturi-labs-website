@@ -106,6 +106,27 @@
             <script>
               window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
               formspree('initForm', { formElement: '#contact-form', formId: 'meedopvy' });
+
+              // GA4 conversion: fire generate_lead once when Formspree reveals the success message.
+              // Only the inquiry type is sent; never name, email or message.
+              (function () {
+                var success = document.querySelector('[data-fs-success]');
+                if (!success || !window.MutationObserver) return;
+                var sent = false, inquiryType = '';
+                var form = document.getElementById('contact-form');
+                if (form) form.addEventListener('submit', function () {
+                  var type = document.getElementById('inquiry_type');
+                  inquiryType = type ? type.value : '';
+                }, true);
+                new MutationObserver(function () {
+                  // Formspree marks the visible message with data-fs-active (the 'hidden' class stays on).
+                  if (sent || !(success.hasAttribute('data-fs-active') || getComputedStyle(success).display !== 'none')) return;
+                  sent = true;
+                  if (typeof gtag === 'function') {
+                    gtag('event', 'generate_lead', { form_id: 'contact', inquiry_type: inquiryType });
+                  }
+                }).observe(success, { attributes: true, attributeFilter: ['data-fs-active', 'class', 'style', 'hidden'] });
+              })();
             </script>
             <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
             
