@@ -62,5 +62,5 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 * [From 3D Printing to CNC: Scaling Physical Components for Low-Volume Production]({filename}/3d-printing-to-cnc.md)
 * [Sustainable Deep Tech: Designing Niche Lab Instruments for the Circular Economy]({filename}/sustainable-deep-tech-circular-economy.md)
 * [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
-* [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)
+* [The Tech Trap: Why Perfect Prototypes Fail and How to Escape It]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)

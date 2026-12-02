@@ -90,7 +90,7 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 
 ## Related Reading
 * [Designing Royalty Structures for Hardware Asset Carve-Outs]({filename}/royalty-structures-carve-outs.md)
-* [Identifying the Tech Trap in University Spin-offs]({filename}/identifying-tech-trap-university-spin-offs.md)
+* [The Tech Trap: Why Perfect Prototypes Fail and How to Escape It]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
 * [Beyond "Patent & Pray": Why University Hardware IP Is Abandoned]({filename}/patent-and-pray.md)
 * [4TU Deal Terms vs. Asset Carve-Outs: Licensing Niche Instrument IP]({filename}/4TU-deals.md)

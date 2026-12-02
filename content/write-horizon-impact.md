@@ -17,7 +17,7 @@ For deep tech hardware, the most effective way to prove a credible impact pathwa
 
 ## Navigating the Technology Readiness Level (TRL) Scale for Hardware
 
-The European Commission uses the [TRL scale]({filename}/navigating_trl.md) to assess funding eligibility and maturity. In hardware proposals, projects typically follow this arc:
+The European Commission uses the [TRL scale]({filename}/bench-trap.md) to assess funding eligibility and maturity. In hardware proposals, projects typically follow this arc:
 *   **TRL 3-4 (The Starting Point):** Experimental proof of concept; technology validated in the lab. This is your "duct-tape and LabVIEW" prototype. It proves the novel science but is not scalable.
 *   **TRL 5-6 (The Horizon Europe Core):** Technology validated and demonstrated in a relevant environment. This requires standardizing the hardware, integrating proper software (e.g., Python/PyQt), and solving fundamental engineering compliance.
 *   **TRL 7-8 (The Deployment Phase):** System prototype demonstration in an operational environment; system complete and qualified (CE-marked).

@@ -17,7 +17,7 @@ The founders hang up thrilled, return to the laboratory, and spend the next eigh
 
 ## Why Specification-First Discovery Feeds the Tech Trap
 
-As we analyzed in [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md) and [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md), scientists love discussing extreme technical parameters. When you ask another scientist what features would make an instrument "better," their academic imagination takes over. They will gladly invent a wishlist of theoretical specifications without ever connecting those specifications to a funded budget line or an urgent operational bottleneck.
+As we analyzed in [The Tech Trap: Why Perfect Prototypes Fail]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md), scientists love discussing extreme technical parameters. When you ask another scientist what features would make an instrument "better," their academic imagination takes over. They will gladly invent a wishlist of theoretical specifications without ever connecting those specifications to a funded budget line or an urgent operational bottleneck.
 
 This is why relying on polite academic feedback or generic [letters of support]({filename}/letters_support.md) is so dangerous. It masks a lack of commercial urgency as a "missing technical feature," feeding the exact anxieties that keep engineers locked in the tech trap.
 
@@ -45,5 +45,4 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 * [Securing Your First 5 Customers in Deep Tech Hardware]({filename}/securing-first-5-customers.md)
 * [Selling to Fabs vs. Labs: Bridging the Industrial Reliability Gap]({filename}/selling-to-fabs-vs-labs.md)
 * [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)
-* [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
-* [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md)
+* [The Tech Trap: Why Perfect Prototypes Fail and How to Escape It]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)

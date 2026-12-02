@@ -15,7 +15,7 @@ The Implementation section is the structural backbone of your project. Once the 
 
 ## The Shift: From "We Will Try" to "We Will Deliver"
 
-In academia, a research plan is exploratory; you follow the data. In a [commercial productization sprint]({filename}/1-year-sprint.md) ([moving from TRL 4 to TRL 8]({filename}/navigating_trl.md)), a Work Package is a strict, autonomous unit of work with a defined budget, timeline, and outcome.
+In academia, a research plan is exploratory; you follow the data. In a [commercial productization sprint]({filename}/1-year-sprint.md) ([moving from TRL 4 to TRL 8]({filename}/bench-trap.md)), a Work Package is a strict, autonomous unit of work with a defined budget, timeline, and outcome.
 
 Evaluators are highly allergic to "research-speak" in the Implementation section. 
 

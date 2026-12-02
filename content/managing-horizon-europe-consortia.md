@@ -46,7 +46,7 @@ The most effective hardware consortia organize work packages around **interfaces
 3. **Put an integration milestone in the first half of the project.** A rough end-to-end system early exposes integration problems while there is still time and budget to fix them.
 4. **Plan verification as real work.** Factory and site acceptance tests, safety and EMC pre-compliance, and documentation all take months, so give them their own tasks and resources.
 
-These are standard [systems engineering practices]({filename}/systems-engineering-solutions-break-free-tech-trap.md), and evaluators recognize them. [Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md) covers how to present them in the proposal.
+These are standard [systems engineering practices]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md), and evaluators recognize them. [Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md) covers how to present them in the proposal.
 
 ## Coordination and Governance
 

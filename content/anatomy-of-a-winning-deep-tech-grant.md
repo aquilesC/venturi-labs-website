@@ -30,7 +30,7 @@ However, writing an Excellence section for a commercial grant requires a critica
 
 *   **Define the Bottleneck:** You must clearly articulate the current "State-of-the-Art" and explain precisely why it fails. If you are developing a novel optical metrology tool or a specialized nanoparticle deposition system, you must prove that existing methods hit a wall regarding resolution, throughput, or cost.
 *   **Quantify Your Advantage:** Avoid vague superlatives like "significantly faster" or "vastly superior." Evaluators want hard metrics. State that your architecture reduces measurement error by 40% or cuts down calibration time from six hours to ten minutes.
-*   **Acknowledge Technology Readiness Levels (TRLs):** Evaluators need to know where your hardware sits on the [TRL maturity scale]({filename}/navigating_trl.md). If you are applying for a feasibility study, proving you are firmly at [TRL 4 (validated in a lab)]({filename}/trl-4-audit-tto.md) provides the necessary baseline. If you are applying for scaling grants like the EIC Accelerator, you must demonstrate how you will bridge the gap to TRL 6 or 7.
+*   **Acknowledge Technology Readiness Levels (TRLs):** Evaluators need to know where your hardware sits on the [TRL maturity scale]({filename}/bench-trap.md). If you are applying for a feasibility study, proving you are firmly at [TRL 4 (validated in a lab)]({filename}/trl-4-audit-tto.md) provides the necessary baseline. If you are applying for scaling grants like the EIC Accelerator, you must demonstrate how you will bridge the gap to TRL 6 or 7.
 
 ---
 

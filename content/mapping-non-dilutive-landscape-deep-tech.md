@@ -11,7 +11,7 @@ Europe is arguably the best place in the world to secure [non-dilutive public fu
 
 However, this abundance of capital creates a strategic hazard. Many early-stage academic founders fall into the trap of "grant chasing"—applying for whatever funding call happens to be open, twisting their business model to fit the bureaucratic requirements. This is a massive drain on engineering resources and often leads to structural misalignments.
 
-To successfully finance the productization of physical scientific hardware, you must be ruthlessly intentional. You must match your current **[Technology Readiness Level (TRL)]({filename}/navigating_trl.md)** and your **[capital requirements]({filename}/true-cost-hardware-mvp.md)** to the correct funding instrument. 
+To successfully finance the productization of physical scientific hardware, you must be ruthlessly intentional. You must match your current **[Technology Readiness Level (TRL)]({filename}/bench-trap.md)** and your **[capital requirements]({filename}/true-cost-hardware-mvp.md)** to the correct funding instrument. 
 
 Here is a comparative guide to help European hardware founders navigate the non-dilutive landscape and choose the right grant at the right time.
 

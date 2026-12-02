@@ -68,6 +68,6 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 ## Related Reading
 * [Telemetry and Remote Diagnostics for Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
 * [Standardizing I/O: Why Bespoke Connectors Kill Hardware Margins]({filename}/standardizing-io.md)
-* [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)
+* [The Tech Trap: Why Perfect Prototypes Fail and How to Escape It]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
 * [Open Source Hardware in Academia: Commercialization Tradeoffs]({filename}/open-source-hardware-academia.md)

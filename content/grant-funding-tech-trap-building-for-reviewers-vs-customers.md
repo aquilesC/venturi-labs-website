@@ -25,7 +25,7 @@ Fearing this critique, researchers over-correct. They pack the grant application
 * Designing a custom ASIC or cryogenic readout stage when commercial off-the-shelf electronics are more than sufficient for the first 50 commercial units.
 * Promising multi-industry versatility across three disconnected verticals rather than locking down a focused, realistic beachhead market as taught in [The Market Analysis Trap: Why Generic TAM Destroys Deep Tech Grants]({filename}/market-analysis-trap-generic-tam.md).
 
-When the grant is awarded, the celebration is short-lived. The team is now contractually obligated via binding deliverables to execute two years of pre-validation over-engineering—the exact pathology we examined in [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md).
+When the grant is awarded, the celebration is short-lived. The team is now contractually obligated via binding deliverables to execute two years of pre-validation over-engineering—the exact pathology we examined in [The Tech Trap: Why Perfect Prototypes Fail]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md).
 
 ## How to Frame Systems Engineering as High-Value Grant Execution
 
@@ -46,6 +46,5 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 * [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
 * [Demystifying the Execution Plan: Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
-* [The TRL 4 Tech Trap: Why Academic Hardware Dies on the Bench]({filename}/bench-trap.md)
-* [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md)
-* [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
+* [The Bench Trap: Where Deep Tech Innovation Goes to Die]({filename}/bench-trap.md)
+* [The Tech Trap: Why Perfect Prototypes Fail and How to Escape It]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)

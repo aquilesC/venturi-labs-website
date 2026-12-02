@@ -13,7 +13,7 @@ Across Europe, regional development boards have adopted the Silicon Valley playb
 
 The traditional venture capital model is designed for software platforms with massive, easily accessible Total Addressable Markets (TAM). When regional development agencies attempt to fund deep tech hardware using this same framework, the result is structural failure. Niche scientific instruments—such as advanced metrology tools or custom microfluidics systems—may only sell 20 to 50 units a year. While highly profitable on a unit basis, they cannot support the hyper-growth required by venture capital.
 
-Consequently, heavily subsidized hardware spin-offs become trapped in the [Valley of Death]({filename}/navigating_trl.md). They burn through public grants attempting to build basic infrastructure from scratch, failing to reach commercial viability before the capital dries up. To build resilient high-tech manufacturing clusters, ecosystem builders must abandon the [spin-off]({filename}/asset-carveout-vs-spinoff.md) factory mentality and adopt a capital efficient hardware startup model.
+Consequently, heavily subsidized hardware spin-offs become trapped in the [Valley of Death]({filename}/bench-trap.md). They burn through public grants attempting to build basic infrastructure from scratch, failing to reach commercial viability before the capital dries up. To build resilient high-tech manufacturing clusters, ecosystem builders must abandon the [spin-off]({filename}/asset-carveout-vs-spinoff.md) factory mentality and adopt a capital efficient hardware startup model.
 
 ## Redefining Regional Development Deep Tech Funding
 

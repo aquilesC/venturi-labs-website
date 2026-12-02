@@ -42,7 +42,7 @@ To survive the pitch room, founders contort the product:
 * **Milestone distortion.** Instead of raising modest capital to ruggedize the TRL 4 prototype and deliver five units to paying customers, the seed round funds a far more complex "Generation 2" system designed to justify the next valuation.
 * **No room to ship the simple version.** Once money is raised on a platform promise, shipping the focused instrument the lab actually proved would contradict the investment memo.
 
-The engineers then spend their runway building a multi-modal flagship system before the baseline instrument has been tested in the field, as we describe in [The Deep Tech Trap: Over-Engineering Before Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md). The usual result is an unfinished prototype and a cap table nobody wants to extend. For the warning signs a TTO can watch for, see [Identifying the Tech Trap in University Spin-offs]({filename}/identifying-tech-trap-university-spin-offs.md).
+The engineers then spend their runway building a multi-modal flagship system before the baseline instrument has been tested in the field, as we describe in [the tech trap]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md). The usual result is an unfinished prototype and a cap table nobody wants to extend. For the warning signs a TTO can watch for, see [Identifying the Tech Trap in University Spin-offs]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md).
 
 ## The Forced CEO and the Talent Drain
 
@@ -77,6 +77,6 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 * [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Why Software-as-a-Service (SaaS) Playbooks Will Kill Your Hardware Spin-off]({filename}/saas-playbooks-kill-hardware.md)
-* [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
+* [The Tech Trap: Why Perfect Prototypes Fail and How to Escape It]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Capital Efficient Hardware Startups: Building High-Tech Clusters Without Venture Capital]({filename}/capital-efficient-hardware-startups.md)
 * [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)

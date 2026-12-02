@@ -59,6 +59,6 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 ## Related Reading
 
 * [Why Every Academic Hardware Project Needs a Systems Engineer from Day One]({filename}/systems-engineer-day-one.md)
-* [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)
+* [The Tech Trap: Why Perfect Prototypes Fail and How to Escape It]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Creating the Technical File for CE Marking for Measuring Instruments]({filename}/creating-technical-file-ce-marking-measuring-instruments.md)
 * [The "Scipreneur" Gap: Why Hardware Postdocs Leave Deep Tech, and the Career Cost of Spin-offs]({filename}/scipreneur-gap.md)

@@ -51,7 +51,7 @@ True valorisation does not just build products; it builds the engineers capable 
 Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
 
 ## Related Reading
-* [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
+* [The Tech Trap: Why Perfect Prototypes Fail and How to Escape It]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
 - [The Commercial Co-Founder Myth and the Fractional Founder Model]({filename}/commercial-co-founder-myth.md)
 - [The "Scipreneur" Gap: Why Hardware Postdocs Leave Deep Tech, and the Career Cost of Spin-offs]({filename}/scipreneur-gap.md)
