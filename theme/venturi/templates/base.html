@@ -66,8 +66,10 @@
     {
         "@context": "https://schema.org",
         "@type": "Organization",
+        "@id": "https://www.venturi-labs.eu/#organization",
         "name": "Venturi Labs",
         "url": "https://www.venturi-labs.eu",
+        "sameAs": ["https://www.linkedin.com/company/venturi-labs-eu"],
         "logo": "https://www.venturi-labs.eu/theme/venturi_logo.jpg",
         "description": "Venturi Labs transforms niche academic lab inventions into professional, commercially available scientific instruments through centralized productization.",
         "foundingLocation": {
@@ -193,6 +195,7 @@
                 {% for p in pages if p.slug == 'contact' %}
                     <a href="{{ SITEURL }}/{{ p.url }}" class="hover:text-venturi-cyan transition-colors">{{ p.title }}</a>
                 {% endfor %}
+                <a href="https://www.linkedin.com/company/venturi-labs-eu" target="_blank" rel="noopener noreferrer" class="hover:text-venturi-cyan transition-colors">LinkedIn</a>
             </nav>
         </div>
     </footer>

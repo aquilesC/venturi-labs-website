@@ -100,7 +100,7 @@ Source: Search Console API (16 months), URL Inspection API on all 102 sitemap UR
 | 13 | In Search Console, **Request indexing** (URL Inspection, ~10/day) for `/`, `/researchers/`, `/universities/`, `/platform/`, and the cluster main pages: `ultimate-guide-ce-marking…`, `best-practices-…big-science`, `escaping-tech-trap…`, `asset-carve-outs-vs-spin-offs…`, `funding-deep-tech-non-dilutive-grants`, `economics-commercializing…` | [you] |
 | 14 | **Done 2026-12-01.** Consolidate the overlapping thesis pieces. Proposal: **Startup/VC** `startup_trap` ← `vc-funding-mismatch`, `how-startup-trap-feeds-tech-trap…`; **talent** `scipreneur-gap` ← `deep-tech-brain-drain` (keep `paths-postdocs` as the TTO angle and `1-year-sprint` as the mechanism). Each merge = content folded in + 301. | approve, then [auto] |
 | 15 | **Done 2026-12-02.** Rewrite the thin articles with real specifics. | [auto] |
-| 16 | Brand entity: add `sameAs` (LinkedIn company page, other official profiles) to the Organization JSON-LD; create or verify a Google Business Profile if eligible. | [you] give the URLs, then [auto] |
+| 16 | **Done 2026-12-02 (LinkedIn).** Brand entity: add `sameAs` (LinkedIn company page, other official profiles) to the Organization JSON-LD; create or verify a Google Business Profile if eligible. | [you] give the URLs, then [auto] |
 
 ## Progress log
 
