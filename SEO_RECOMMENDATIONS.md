@@ -44,8 +44,8 @@ The full per-URL map (keep / merge-into / delete) is in `../seo-reports/venturi.
 
 Use the same procedure as commit `c8a4bf3`, and merge into URLs that are already indexed.
 
-- [ ] **Hub A, commercialising niche scientific instruments.** Pillar: `economics-commercializing-niche-scientific-instrument` (positions 1–5).
-- [ ] **Hub B, CE marking for scientific and measuring instruments.** Pillar: **`ce-marking-requirements`**. This reverses the old plan; `ultimate-guide` gets 13 impressions at position 21.
+- [x] **Hub A, commercialising niche scientific instruments.** Pillar: `economics-commercializing-niche-scientific-instrument` (positions 1–5). Done 2026-12-02: `low-volume-monetization` and `niche-hardware-centralized-studios` → pillar; `direct-sales-strategies` → `distributors-vs-direct-sales`; `funding-maintenance-phase` → `recurring-revenue-hardware`.
+- [x] **Hub B, CE marking for scientific and measuring instruments.** Pillar: **`ce-marking-requirements`**. This reverses the old plan; `ultimate-guide` gets 13 impressions at position 21. Done 2026-12-02: `ultimate-guide` and `why-academic-spin-offs-fail-ce` → pillar; `budgeting-hidden-costs-ce` → `when-to-start-compliance-testing` (now cost and timeline); `science-breadboard-accelerates-ce` → `modular-chassis` (now design for compliance).
 - [ ] **Hub C, instrument prototyping for Big Science and research institutes.** Pillar: `best-practices-custom-instrument-prototyping-big-science` (position 2.9).
 - [ ] **Hub D, non-dilutive funding for deep-tech hardware (NWO Take-off, Horizon Europe, EIC).** Pillar: `funding-deep-tech-non-dilutive-grants`.
 - [ ] **Hub E, alternatives to university spin-offs (for TTOs).** Pillar: `asset-carve-outs-vs-spin-offs-…`.
@@ -58,10 +58,10 @@ Use the same procedure as commit `c8a4bf3`, and merge into URLs that are already
 - [ ] **New service page** `/instrument-prototyping-services/`: "Custom scientific instrument prototyping and productization for research institutes in Europe".
   - Targets buyer queries that currently land on `/resources` or blog posts at positions 13–75: "turnkey scientific instrument builder", "metrology instrument prototype for research institute", "prototype assembly for large scientific instruments".
   - Add `Service` schema, a scope/process/deliverables table and a contact CTA. No invented track record. *M, H.*
-- [ ] **`economics-commercializing-niche-scientific-instrument`** (positions 1–5, 0 clicks):
+- [x] **`economics-commercializing-niche-scientific-instrument`** (positions 1–5, 0 clicks):
   - Retitle "Niche Scientific Instruments: The Economics of Selling 20–50 Units/Year".
   - Add a comparison table and a short FAQ. *S, M.*
-- [ ] **`ce-marking-requirements`:**
+- [x] **`ce-marking-requirements`:**
   - Retitle "CE Marking for Scientific Instruments: LVD, EMC (EN 61326) & Technical File".
   - Add a requirements table linking EUR-Lex 2014/35/EU and 2014/30/EU, and an FAQ. *S, M.*
 - [ ] **`funding-deep-tech-non-dilutive-grants`** (position 62.7):
