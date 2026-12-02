@@ -99,7 +99,7 @@ Source: Search Console API (16 months), URL Inspection API on all 102 sitemap UR
 |---|---|---|
 | 13 | In Search Console, **Request indexing** (URL Inspection, ~10/day) for `/`, `/researchers/`, `/universities/`, `/platform/`, and the cluster main pages: `ultimate-guide-ce-marking…`, `best-practices-…big-science`, `escaping-tech-trap…`, `asset-carve-outs-vs-spin-offs…`, `funding-deep-tech-non-dilutive-grants`, `economics-commercializing…` | [you] |
 | 14 | **Done 2026-12-01.** Consolidate the overlapping thesis pieces. Proposal: **Startup/VC** `startup_trap` ← `vc-funding-mismatch`, `how-startup-trap-feeds-tech-trap…`; **talent** `scipreneur-gap` ← `deep-tech-brain-drain` (keep `paths-postdocs` as the TTO angle and `1-year-sprint` as the mechanism). Each merge = content folded in + 301. | approve, then [auto] |
-| 15 | Rewrite the thin articles with real specifics (started: `standardizing-io`, commit `fcfbfb1`). | [auto] |
+| 15 | **Done 2026-12-02.** Rewrite the thin articles with real specifics. | [auto] |
 | 16 | Brand entity: add `sameAs` (LinkedIn company page, other official profiles) to the Organization JSON-LD; create or verify a Google Business Profile if eligible. | [you] give the URLs, then [auto] |
 
 ## Progress log
@@ -115,6 +115,9 @@ Source: Search Console API (16 months), URL Inspection API on all 102 sitemap UR
 - 2026-12-01: Cluster sibling → main-page links verified (one missing link added).
 - 2026-12-01: `standardizing-io` rewritten (580 → 1,200 words, connector policy table, standards, EMC and safety).
 - 2026-12-01: #14 done: merged `vc-funding-mismatch` + `how-startup-trap-feeds-tech-trap…` into `startup_trap`, and `deep-tech-brain-drain` into `scipreneur-gap` (retitled toward "deep tech brain drain"; URL unchanged). 301s added, older redirects repointed to avoid chains, all inbound links repointed. Build diff: only the 3 merged URLs removed.
+- 2026-12-02: `4TU-deals` rewritten from official sources (National IP Deal Term Principles).
+- 2026-12-02: #15 done: all 11 thin articles rewritten (450–700 → 750–1,200 words) with standards, tables and citations: `standardizing-io`, `eic-accelerator-deep-tech`, `managing-horizon-europe-consortia`, `thermal-management-deep-tech`, `ux-for-scientists`, `3d-printing-to-cnc`, `automated-telemetry-early-stage`, `systems-engineer-day-one`, `researcher-to-systems-engineer`, `sustainable-deep-tech-circular-economy`, `micro-cluster-manufacturing`. Each has `Modified: 2026-12-02` (or -01).
+- 2026-12-02: Contact form sends GA4 `generate_lead` (tested). Tables hyphenate and scroll on phones; all 92 pages checked for horizontal overflow at 360/390/1280 px.
 - 2026-12-01: Pinned explicit `slug:` on the 19 articles that derived their URL from the title, so title edits can no longer change URLs.
 
 ### Next up (auto)

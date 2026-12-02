@@ -109,6 +109,19 @@
     @apply w-full text-left border-collapse my-8;
   }
   
+  @media (max-width: 640px) {
+    /* phones: break long words (e.g. "industrialization") at syllables, and let a
+       table that is still too wide scroll on its own instead of the whole page */
+    .venturi-prose th,
+    .venturi-prose td {
+      hyphens: auto;
+    }
+    .venturi-prose table {
+      display: block;
+      overflow-x: auto;
+    }
+  }
+
   .venturi-prose th {
     @apply font-bold text-slate-900 dark:text-slate-100 bg-slate-100 dark:bg-slate-800 p-3 border border-slate-200 dark:border-slate-700 font-mono uppercase text-xs tracking-wider;
   }
