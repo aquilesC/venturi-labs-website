@@ -55,7 +55,7 @@ The TTO receives equity (typically 5–15%) in a new company with no revenue, no
 **Asset carve-out model:**
 The TTO receives a licensing fee and royalties from an entity that already has the infrastructure to produce and sell the instrument. Revenue begins when "Serial #001" ships, rather than when a new company reaches profitability. Execution risk is lower because the licensee adds a product line to an existing operation instead of building corporate infrastructure.
 
-Frameworks such as the **4TU deal terms** or standard [WIPO licensing guidance](https://www.wipo.int/technology-transfer/en/) provide well-established precedents for structuring these agreements. The negotiation is faster, the legal costs are lower, and the outcome is more predictable. For practical guidance on structuring the initial budget within this framework, see [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md).
+The 4TU licence templates, written for spin-off deals under the [National IP Deal Term Principles]({filename}/4TU-deals.md), and [WIPO licensing guidance](https://www.wipo.int/technology-transfer/en/) provide well-established precedents for structuring these agreements. The negotiation is faster, the legal costs are lower, and the outcome is more predictable. For practical guidance on structuring the initial budget within this framework, see [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md).
 
 ## Protecting the Researcher
 
@@ -75,4 +75,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 * [Identifying the Tech Trap in University Spin-offs]({filename}/identifying-tech-trap-university-spin-offs.md)
 * [From Custom Instrument Prototyping for Big Science to Standardized Products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md)
 * [The Status Quo: Why Brilliant Deep Tech IP is Abandoned]({filename}/abandoning-ip.md)
-* [4TU Deal Terms Alternative: Structuring University IP Asset Carve-Outs]({filename}/4TU-deals.md)
+* [4TU Deal Terms vs. Asset Carve-Outs: Licensing Niche Instrument IP]({filename}/4TU-deals.md)

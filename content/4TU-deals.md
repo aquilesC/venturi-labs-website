@@ -1,54 +1,83 @@
-Title: 4TU Deal Terms Alternative: Structuring University IP Asset Carve-Outs
-SEO_Title: 4TU Deal Terms Alternative: University IP Asset Carve-Outs
+Title: 4TU Deal Terms vs. Asset Carve-Outs: Licensing Niche Instrument IP
+SEO_Title: 4TU Deal Terms vs. Asset Carve-Outs for Lab Hardware IP
 Category: TTOs
-Tags: 4TU Deal Terms, Tech Transfer, IP Valorisation, Asset Carve-Out, Spin-off
+Tags: 4TU Deal Terms, National IP Deal Term Principles, Tech Transfer, IP Valorisation, Asset Carve-Out, Spin-off
 CTA_Target: TTO
 Date: 2026-06-30
+Modified: 2026-12-02
 slug: 4tu-deal-terms-alternative-structuring-university-ip-asset-carve-outs
-Summary: How TTOs can carve niche instrument IP out to an execution partner through licensing and milestone royalties, compared with standard Dutch 4TU spin-off terms.
+Summary: How the National IP Deal Term Principles used by 4TU shape spin-off deals, and when a licence carve-out to an execution partner suits niche lab hardware better.
 
-## Rethinking the Standard Spin-off Playbook
+The four Dutch universities of technology (TU Delft, Eindhoven University of Technology, the University of Twente and Wageningen University & Research) have worked together on valorisation for years under the 4TU label. One example is the [Thematic Technology Transfer (TTT) programme](https://www.tudelft.nl/2021/valorisatie/4tu-werkt-samen-aan-impact), in which the knowledge transfer offices of TNO and the 4TU help researchers validate ideas and turn them into spin-offs.
 
-Over recent years, the Dutch academic ecosystem has made massive strides in standardizing the commercialization of scientific research. The implementation of the 4tu deal terms university spin off framework (now evolving into the National IP Deal Term Principles) was a watershed moment. It provided clarity, capped university equity shares, and drastically accelerated negotiation timelines for researchers looking to start companies.
+The clearest result of that cooperation for researchers is in how spin-off deals are negotiated. This article explains what the current deal terms do well, where they stop, and when a different vehicle, the asset carve-out, fits niche scientific hardware better.
 
-However, these standardized deal terms were fundamentally designed with a specific business model in mind: the venture-backed, high-growth startup. The framework assumes the spin-off will raise dilutive seed capital, scale aggressively, and eventually reach a high-valuation exit.
+## What the 4TU Deal Terms Are Today
 
-For highly specialized deep tech hardware—such as low-volume optical metrology tools or custom nanoparticle synthesis instruments—this VC-compatible model frequently breaks down. These instruments might only sell 20 to 50 units a year globally. While this represents a highly profitable and scientifically critical business, it lacks the massive Total Addressable Market (TAM) required by venture capitalists. Forcing niche hardware into a traditional spin-off structure often leads to chronic undercapitalization and the eventual abandonment of the IP.
+When people say "4TU deal terms", they now mean the **National IP Deal Term Principles**. The first version was introduced in 2023 by Dutch universities and several university medical centres; version 2.0 followed in November 2025, and since then [all Dutch universities have adopted them](https://www.4tu.nl/en/news/news/3%20years%20National%20Dealterms/). The 4TUs use the Principles for deals with their spin-offs and have jointly developed [standard templates](https://www.4tu.nl/en/knowledge-valorisation/Dealterms/): a term sheet, patent licence agreements and a software licence agreement, based on the MVL-toolkit 2020, plus a shareholders' agreement format developed with Capital Waters.
 
-For Tech Transfer Offices (TTOs) facing this mismatch, there is a highly effective alternative: the [IP Asset Carve-Out]({filename}/asset-carveout-vs-spinoff.md).
+The goals are speed, clarity and equality. According to 4TU, it concluded more than eighty spin-off deals under the national terms in three years, with an **average equity share below 15%**, and IP negotiations that used to take months now often close within weeks. Version 2.0 also [broadened the scope](https://www.utwente.nl/en/news/2025/11/687804/new-national-ip-deal-term-principles-strengthen-ecosystem-for-academic-spin-offs): the terms previously applied only to researchers who left university employment entirely, and are now more widely applicable.
 
-## The Mechanics of the IP Asset Carve-Out
+For a researcher founding a company, this is real progress. The university's share is predictable, the paperwork is standard, and investors know what they are looking at.
 
-An asset carve-out decouples the commercialization of the technology from the creation of a new, high-risk startup. Instead of asking a Principal Investigator (PI) or postdoc to become a startup CEO and raise venture capital to fund basic structural engineering (the ["Platform Tax"]({filename}/budgeting.md)), the TTO licenses the IP directly to an established, external execution partner—like a deep tech venture studio or a [centralized productization partner]({filename}/valorization-as-a-service.md).
+## Where the Deal Terms Stop
 
-This model fundamentally changes the financial and legal trajectory of the intellectual property:
+The Principles answer one question well: *on what terms does a spin-off get access to university IP?* They do not answer an earlier one: *is a new company the right vehicle for this technology at all?*
 
-* **No Forced Entrepreneurship:** The academic inventors are not forced to incorporate a company or dilute their ownership through external funding rounds.
-* **Leveraged Infrastructure:** The external partner already possesses standard DAQ backplanes, CE-compliant enclosures, and Python/PyQt software architectures. The cost to industrialize the novel scientific payload plummets.
-* **Sustained Royalties over High-Risk Equity:** The university trades a high-risk minority equity stake in a fragile startup for a secure, revenue-based royalty stream tied to the actual deployment of the hardware.
+For most software and many hardware inventions, the answer is yes. For highly specialized instruments, such as a low-volume optical metrology tool or a custom nanoparticle synthesis system, it often is not. Such instruments might sell 20 to 50 units a year worldwide. That can be a healthy, profitable business, but a new company built around it still has to fund everything from scratch: a CEO, an entity, a supply chain, CE marking, and the [Platform Tax]({filename}/budgeting.md) of enclosures, power, DAQ and software. Equity in such a company is worth something only if it can raise the money to get there, which is exactly what niche hardware struggles to do (see [The Startup Trap]({filename}/startup_trap.md)).
 
-## Structuring the University IP Licensing Agreement Template
+Fair, fast spin-off terms do not change those economics. When the spin-off is the wrong vehicle, the TTO needs a different instrument.
 
-To execute a successful carve-out, TTOs must adapt their standard legal frameworks. When drafting the university ip licensing agreement template for a centralized productization partner, several key mechanics differ from a standard spin-off license:
+## The Asset Carve-Out as an Alternative Vehicle
 
-* **Milestone-Driven Exclusivity:** Instead of granting immediate, permanent exclusivity in exchange for equity, the license should tie exclusivity to strict productization milestones. For example, the execution partner maintains exclusivity only if they achieve a CE-marked TRL 8 prototype within 18 months and deploy "Serial #001" within 24 months.
-* **Royalty Structures Scaled to Volume:** Because the hardware is low-volume but high-margin, royalties should be structured to support the upfront engineering costs. A common approach is a tiered royalty structure: lower percentages on the first 5-10 units to allow the execution partner to recoup their investment in the platform architecture, scaling up as the instrument reaches profitability.
-* **Foreground IP Separation:** The agreement must clearly delineate between the core scientific payload (the university's IP) and the standard infrastructure (the execution partner's IP). If the execution partner writes a universal UI to operate the university's novel sensor, the partner retains the copyright to the UI, while the university retains the patent on the sensor.
+An [asset carve-out]({filename}/asset-carveout-vs-spinoff.md) decouples commercialization from company creation. Instead of founding a spin-off, the TTO licenses the specific technology directly to an existing execution partner, such as a [centralized productization studio]({filename}/valorization-as-a-service.md) that industrializes many instruments on shared infrastructure.
 
-## Achieving a Non-Dilutive Exit in Tech Transfer
+Compared with the spin-off route, this changes three things:
 
-The ultimate advantage of the asset carve-out is that it provides a non dilutive exit tech transfer pathway.
+* **No forced entrepreneurship.** The inventors do not have to incorporate, become CEOs or raise venture capital. They can stay in research, or be hired by the partner to lead the product without personal financial risk.
+* **Shared infrastructure.** The partner amortizes enclosures, DAQ backplanes, Python/PyQt software and CE-marking work across products, so only the novel scientific payload needs new engineering.
+* **Royalties instead of equity.** The university exchanges a minority stake in a fragile new company for royalty income tied to actual unit sales.
 
-In a standard spin-off, the university and the academic founders are constantly diluted by successive funding rounds. If the niche hardware company fails to achieve venture-scale hyper-growth, it struggles to raise follow-on capital, leading to down-rounds or complete failure.
+| | Spin-off under the national deal terms | Licence carve-out to an execution partner |
+|---|---|---|
+| Vehicle | New company founded around the IP | Existing company adds a product line |
+| University compensation | Equity (4TU average below 15%), often combined with licence terms | Licence fees, milestone payments and royalties |
+| Who carries industrialization cost | The spin-off, usually funded by investors | The partner, spread across several instruments |
+| Inventor's role | Founder, often full-time | Scientific advisor or hired product lead |
+| Best fit | Technologies with a large or fast-growing market | Niche instruments selling tens of units a year |
 
-In the carve-out model, there is no dilution because there is no external venture capital. The execution partner funds the industrialization sprint by aggregating the engineering costs across multiple university instruments. The university receives a clean, predictable royalty stream based on gross sales, while the academic inventors are often hired by the partner as "valorising agents" to oversee the transition without taking on personal financial risk.
+## Structuring the Carve-Out Licence
 
-By looking beyond the standard 4TU deal terms and embracing asset carve-outs, TTOs can rescue "un-fundable" niche hardware from the academic bench. It ensures that public R&D investment translates into globally deployable technology, generating steady returns without the friction of the [startup trap]({filename}/startup_trap.md).
+A carve-out is an ordinary licence to an existing company, so the spin-off templates do not apply directly. The 4TU patent and software licence templates are still a useful starting point for structure and wording. Three mechanics deserve particular attention:
+
+* **Milestone-driven exclusivity.** Tie exclusivity to productization milestones rather than granting it outright. For example, exclusivity could depend on a CE-marked, field-ready instrument within 18 months and delivery of "Serial #001" within 24 months, with reversion to the university if the milestones are missed.
+* **Royalties scaled to volume.** Low-volume, high-margin hardware has heavy upfront engineering. A tiered structure, with a lower rate on the first units and a higher rate once the instrument is established, keeps the partner able to invest while protecting the university's long-term return. [Designing Royalty Structures for Hardware Asset Carve-Outs]({filename}/royalty-structures-carve-outs.md) covers the options.
+* **Clear foreground IP boundaries.** Separate the scientific payload (the university's IP) from the partner's platform. If the partner writes the control software or designs the enclosure, it keeps that IP, while the university keeps the patent on the sensor or method.
+
+## Choosing Between the Two Routes
+
+The deal terms and the carve-out are complements, not competitors. The decision comes first; the terms follow from it:
+
+1. **Will a new company be investable on its own?** If the market supports venture-scale growth and a founder is ready to go full-time, use the national deal terms and the 4TU templates.
+2. **Is the market real but small?** If the instrument is valuable to a few hundred labs or fabs worldwide, a carve-out to an execution partner is likely to reach the market faster and with less risk.
+3. **Is the IP entangled?** Check [background IP]({filename}/navigating-background-ip.md) and any consortium rights before either route.
+
+Our [Licensing vs. Spin-offs flowchart]({filename}/licensing-vs-spinoffs.md) walks through these questions in more detail.
+
+The national deal terms made the spin-off route in the Netherlands faster and fairer. For niche scientific hardware, the next step is making sure the spin-off is chosen because it fits the technology, not because it is the only route the system offers.
 
 Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
+## Sources
+
+* 4TU, [Dealterms: building together a transparent and efficient ecosystem for academic spin-offs](https://www.4tu.nl/en/knowledge-valorisation/Dealterms/)
+* 4TU, [Three years of National Deal Terms applied by 4TU: results and ambitions](https://www.4tu.nl/en/news/news/3%20years%20National%20Dealterms/)
+* University of Twente, [New National IP Deal Term Principles strengthen ecosystem for academic spin-offs](https://www.utwente.nl/en/news/2025/11/687804/new-national-ip-deal-term-principles-strengthen-ecosystem-for-academic-spin-offs) (18 November 2025)
+* TU Delft, [4TU werkt samen aan impact](https://www.tudelft.nl/2021/valorisatie/4tu-werkt-samen-aan-impact) (4 October 2021)
+
 ## Related Reading
-* [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carveout-vs-spinoff.md)
-* [Managing IP in Custom Instrument Prototyping for Big Science Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)
+
+* [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
 * [Licensing vs. Spin-offs: A Strategic Flowchart for TTOs Evaluating Physical Instruments]({filename}/licensing-vs-spinoffs.md)
 * [Designing Royalty Structures for Hardware Asset Carve-Outs]({filename}/royalty-structures-carve-outs.md)
+* [Managing IP in Custom Instrument Prototyping for Big Science Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)

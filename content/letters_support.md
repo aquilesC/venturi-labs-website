@@ -39,7 +39,7 @@ To secure these detailed commitments, you must partner with an entity equipped f
 
 Historically, PIs have sought letters from massive legacy distributors or venture capital firms. However, these entities rarely commit to the messy, hands-on engineering required to turn a "duct-tape and LabVIEW" prototype into a stable product. They want to buy or fund a finished asset, not build it.
 
-An ideal **NWO grant commercialization partner** acts as a centralized productization engine. You need a partner whose core business model aligns with low-volume, high-value manufacturing and who can utilize standardized frameworks (like the 4TU deal terms) for rapid IP licensing. 
+An ideal **NWO grant commercialization partner** acts as a centralized productization engine. You need a partner whose core business model aligns with low-volume, high-value manufacturing and who can work from standard licence templates (such as those 4TU publishes alongside the national IP deal terms) for rapid IP licensing. 
 
 By partnering with a dedicated product studio, you secure more than just a signature on a PDF. You secure a dedicated engineering team, a compounded hardware supply chain, and a guaranteed pathway to impact—all without ever having to leave academia to become a startup CEO. 
 
