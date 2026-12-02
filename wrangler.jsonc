@@ -17,9 +17,12 @@
   // Only the custom domain should be indexable: no *.workers.dev copy of the site.
   "workers_dev": false,
   "preview_urls": false,
-  // The apex (venturi-labs.eu) is NOT attached here: it 301s to www via a
-  // Cloudflare Redirect Rule, otherwise it would serve a duplicate site.
+  // Both hostnames must be listed: wrangler deploy detaches (and deletes the
+  // DNS record of) any custom domain missing here. The apex is attached only
+  // so it resolves; the Redirect Rule in the Cloudflare dashboard 301s it to
+  // www before it reaches the Worker.
   "routes": [
-    { "pattern": "www.venturi-labs.eu", "custom_domain": true }
+    { "pattern": "www.venturi-labs.eu", "custom_domain": true },
+    { "pattern": "venturi-labs.eu", "custom_domain": true }
   ]
 }
