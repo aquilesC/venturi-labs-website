@@ -101,6 +101,20 @@ Body conventions: start with prose (no H1 — the template renders it), sections
 - **Voice**: articles are written as Venturi Labs ("we"), peer-to-peer, highly specific engineering/TTO terminology, confident but understated. See `.agents/product-marketing.md`.
 - **Schema**: add page-specific JSON-LD via `{% block structured_data %}`.
 
+## Owner Decisions (2026-12-02; full log in `../DECISIONS.md`)
+
+- **D1: author, not founder.** Aquiles Carattino is not publicly the founder of Venturi Labs (it conflicts with his full-time employment).
+  - Never call him founder or co-founder, and never add a `founder` property to the Organization JSON-LD.
+  - Don't create an /about/ page that presents him as the person behind the company.
+  - **Allowed (links are one-way, Venturi → him):**
+    - The article author byline and bio card may link to `https://www.aquiles.me/`.
+    - JSON-LD `author` may be `{"@type":"Person","@id":"https://www.aquiles.me/#person","name":"Aquiles Carattino","url":"https://www.aquiles.me/","sameAs":["https://www.linkedin.com/in/aquic/"]}`.
+    - Author boxes may cite his own experience (Dispertech, NWO Take-off, Python for the Lab).
+  - www.aquiles.me will **not** link back to Venturi.
+- **D3: consolidation approved.** Merge 87 → ~48 articles into 5 topic hubs using the map in `../seo-reports/venturi.md` §4.2. The CE-marking pillar is `ce-marking-requirements`. For each merge, fold in the useful paragraphs, add a 301 in `content/extra/_redirects` and repoint internal links (same procedure as commit `c8a4bf3`). **Don't use the `new-article` skill or publish new articles until the consolidation is done.**
+- **D4: AI crawlers allowed.** robots.txt allows all search and training bots; Cloudflare must not block AI bots.
+- **D6:** LinkedIn is the only social profile. Use `https://www.linkedin.com/in/aquic/`.
+
 ## Skills
 
 In `.agents/skills/` (exposed to Claude Code through `.claude/skills/` symlinks):

@@ -1,0 +1,86 @@
+# SEO recommendations: venturi-labs.eu
+
+*From the December 2026 follow-up audit (builds on `docs/seo-improvement-plan.md`). Evidence, the per-URL merge map and query data: [`../seo-reports/venturi.md`](../seo-reports/venturi.md). Owner decisions: [`../DECISIONS.md`](../DECISIONS.md). Repo rules: [`AGENTS.md`](AGENTS.md).*
+
+## Where it stands
+
+- **A new site (May 2026).** Impressions are growing: 892 in Oct, 1,460 in Nov. Clicks are not: 58 in Oct, 7 in Nov.
+- **October's clicks were almost all brand searches.** 45 were for "venturi labs", and they stopped around 24 Oct. That points to outreach rather than a regression.
+- **November's growth was long-tail articles with 0 clicks.** About 22 newly indexed articles produced ~550 non-brand impressions. GA's November growth is bot traffic.
+- **Indexing:** 54 of 99 sitemap URLs are indexed, 17 are crawled but not indexed, and 28 have never been crawled, including 4 of the 5 category pages.
+- **Quality risk: medium-high.** 60 of 87 articles were published on two days, with templated titles, no images and primary sources in only 3.
+
+## Decisions that apply
+
+- **D1: author, not founder.**
+  - Never describe Aquiles as founder, and no `founder` in the schema.
+  - The author byline and bio may link to `https://www.aquiles.me/` and use the shared Person `@id`.
+  - www.aquiles.me will **not** link back.
+- **D3: consolidation approved.** Pause new articles until it's done (don't use the `new-article` skill).
+- **D4:** allow all AI search and training bots.
+- **D6:** LinkedIn only: `https://www.linkedin.com/in/aquic/`.
+
+## 1. Quick fixes
+
+- [ ] **Empty 404 body:** `/nonexistent-xyz/` returns 0 bytes. Find the Cloudflare Worker, route or rule responsible and make `404.html` serve with status 404 (open since the first plan). *S, M.*
+- [ ] **Claims policy:** the homepage (`index.html:179`) and platform page (`page_platform.html:231`) state "9 → 4 months time-to-market" and "break-even on the first unit" as fact. Reword them as design goals or remove them. *S, M.*
+- [ ] **Author entity (D1):**
+  - `theme/venturi/templates/article.html:19-23`: `author` = `{"@type":"Person","@id":"https://www.aquiles.me/#person","name":"Aquiles Carattino","url":"https://www.aquiles.me/","sameAs":["https://www.linkedin.com/in/aquic/"]}`.
+  - Bio card (`article.html:141-157`): link the name to www.aquiles.me and keep LinkedIn as the second link.
+  - Give the Organization JSON-LD (`base.html:65-104`) an `@id`, but **no** `founder`. *S, M.*
+- [ ] **`llms.txt`** (404 today): `content/extra/llms.txt` with a description (product studio for niche academic instruments; status: model/in formation), services, one line per hub pillar, and contact. Follow the claims policy. *S, L–M.*
+- [ ] **301s for slashless landing pages** (`/resources`, `/platform`, `/researchers`, `/universities`, `/contact`): Cloudflare serves a 307 today. *S, L.*
+- [ ] **GA4:** stop the tag firing on localhost, add a key event for the contact form, and filter bots. *S, L.*
+
+## 2. Consolidation: 87 → ~48 articles in 5 hubs (D3)
+
+The full per-URL map (keep / merge-into / delete) is in `../seo-reports/venturi.md` §4.2. For each merge:
+1. Fold the useful paragraphs into the surviving page.
+2. Add a 301 in `content/extra/_redirects`.
+3. Repoint internal links.
+4. Run `scripts/check_site.py --strict`.
+
+Use the same procedure as commit `c8a4bf3`, and merge into URLs that are already indexed.
+
+- [ ] **Hub A, commercialising niche scientific instruments.** Pillar: `economics-commercializing-niche-scientific-instrument` (positions 1–5).
+- [ ] **Hub B, CE marking for scientific and measuring instruments.** Pillar: **`ce-marking-requirements`**. This reverses the old plan; `ultimate-guide` gets 13 impressions at position 21.
+- [ ] **Hub C, instrument prototyping for Big Science and research institutes.** Pillar: `best-practices-custom-instrument-prototyping-big-science` (position 2.9).
+- [ ] **Hub D, non-dilutive funding for deep-tech hardware (NWO Take-off, Horizon Europe, EIC).** Pillar: `funding-deep-tech-non-dilutive-grants`.
+- [ ] **Hub E, alternatives to university spin-offs (for TTOs).** Pillar: `asset-carve-outs-vs-spin-offs-…`.
+- [ ] **Tech-trap articles:** fold into A and E. Keep an Engineering hub (LabVIEW → Python, HAL, standardising I/O, low-volume manufacturing).
+- [ ] **Category pages → real topic hubs:** add a unique intro, a reading path and an FAQ, and link them from the homepage (`category.html`, `resources.html`, `index.html`). *M, M.*
+- [ ] **Old plan items still open:** two of the three cluster merges (big-science, CE marking).
+
+## 3. Content upgrades (on the surviving pillars)
+
+- [ ] **New service page** `/instrument-prototyping-services/`: "Custom scientific instrument prototyping and productization for research institutes in Europe".
+  - Targets buyer queries that currently land on `/resources` or blog posts at positions 13–75: "turnkey scientific instrument builder", "metrology instrument prototype for research institute", "prototype assembly for large scientific instruments".
+  - Add `Service` schema, a scope/process/deliverables table and a contact CTA. No invented track record. *M, H.*
+- [ ] **`economics-commercializing-niche-scientific-instrument`** (positions 1–5, 0 clicks):
+  - Retitle "Niche Scientific Instruments: The Economics of Selling 20–50 Units/Year".
+  - Add a comparison table and a short FAQ. *S, M.*
+- [ ] **`ce-marking-requirements`:**
+  - Retitle "CE Marking for Scientific Instruments: LVD, EMC (EN 61326) & Technical File".
+  - Add a requirements table linking EUR-Lex 2014/35/EU and 2014/30/EU, and an FAQ. *S, M.*
+- [ ] **`funding-deep-tech-non-dilutive-grants`** (position 62.7):
+  - Narrow it to "Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars".
+  - Fact-check the grant figures (Eurostars, EXIST, Take-off caps). *M, M.*
+- [ ] **On each pillar:** primary-source citations and one table or diagram. The Article `image` is always the logo today. *M, H.*
+- [ ] **"From experience" author boxes** (Dispertech, NWO Take-off, Python for the Lab): allowed under D1 as the author's personal experience, never as founder or company track record. **Confirm the wording with Aquiles before publishing.** *M, H.*
+- [ ] Confirm the correct name of the 4TU deal-terms framework (open since the first plan).
+
+## 4. Manual tasks
+
+- [ ] **Search Console:**
+  - Resubmit `https://www.venturi-labs.eu/sitemap.xml` (drop the `?v2` entry).
+  - Request indexing for the 6 pillars and the `www` homepage (about 10 a day).
+- [ ] **Brand profiles:** create a LinkedIn company page and other official profiles for `sameAs`. Without the hub linking here, brand disambiguation has to come from these.
+- [ ] **EU/NL ecosystem listings** (Venturi has zero external referrers today): EIC/EEN/EIT service-provider directories, Techleap.nl, YES!Delft, RVO, university TTO "service providers for spin-outs" pages. *M, H.*
+- [ ] **Talks and posts at TTO events** (ASTP, 4TU/SURF networks).
+- [ ] **Cloudflare:** "Block AI bots" off; AI Crawl Control set to allow; Crawler Hints on (D4).
+
+## Success measures
+
+- ≥ 80% of the sitemap indexed.
+- Non-brand clicks above 0 for the pillar queries.
+- The service page ranking for "scientific instrument prototyping Europe"-type queries.
