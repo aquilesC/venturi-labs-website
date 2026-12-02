@@ -24,7 +24,7 @@ Background IP refers to any intellectual property that is necessary to practice 
 To effectively navigate this minefield, TTOs must move beyond a reactive stance and implement rigorous IP tracking and analysis protocols.
 
 ### 1. The Comprehensive IP Audit
-When an invention disclosure for a promising hardware asset is submitted, the TTO must conduct a comprehensive IP audit. This involves interviewing the Principal Investigator (PI) not just about the new invention, but about every component, material, and foundational concept used to build the prototype. The goal is to map the entire "IP stack" of the technology. For context on when to pivot, you might find our insights on [abandoning IP]({filename}/abandoning-ip.md) useful.
+When an invention disclosure for a promising hardware asset is submitted, the TTO must conduct a comprehensive IP audit. This involves interviewing the Principal Investigator (PI) not just about the new invention, but about every component, material, and foundational concept used to build the prototype. The goal is to map the entire "IP stack" of the technology. For context on when to pivot, you might find our insights on [abandoning IP]({filename}/patent-and-pray.md) useful.
 
 ### 2. Mapping MTA and Sponsored Research Obligations
 TTOs must cross-reference the components identified in the IP audit with existing MTAs, Non-Disclosure Agreements (NDAs), and Sponsored Research Agreements (SRAs). This requires a robust, centralized database that allows licensing officers to instantly see the contractual encumbrances attached to a specific lab or project. Identifying a restrictive MTA early allows the TTO to either renegotiate the terms or instruct the researchers to engineer around the encumbered material.

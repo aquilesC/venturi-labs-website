@@ -64,7 +64,7 @@ A quick self-check before investing months in an application:
 3. Do you have a costed path to certification and production?
 4. Is there a company, or a clear plan to form one, with a team that covers engineering, operations and sales?
 
-If the answer to the first question is no, a feasibility instrument such as [NWO Take-off]({filename}/nwo-takeoff-budget.md) or Eurostars is likely a better fit for now. If the fourth is the sticking point because the technology does not justify a standalone company, consider whether a [productization partner]({filename}/valorization-as-a-service.md) is the better route to market.
+If the answer to the first question is no, a feasibility instrument such as [NWO Take-off]({filename}/nwo-takeoff-budget.md) or Eurostars is likely a better fit for now. If the fourth is the sticking point because the technology does not justify a standalone company, consider whether a [productization partner]({filename}/pages/universities.md) is the better route to market.
 
 Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
 

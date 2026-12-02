@@ -48,7 +48,7 @@ The third month links engineering decisions to customers and costs:
 
 ## Where to Learn More
 
-Structured resources help: the INCOSE Systems Engineering Handbook is the standard reference, and short courses on systems engineering, FMEA and design for manufacture are widely available. The fastest learning, however, comes from working next to experienced engineers on a real product, which is why we built our productization model around postdocs leading their own instrument with an engineering team around them (see [Building Commercial Pathways for Postdocs]({filename}/paths-postdocs.md)).
+Structured resources help: the INCOSE Systems Engineering Handbook is the standard reference, and short courses on systems engineering, FMEA and design for manufacture are widely available. The fastest learning, however, comes from working next to experienced engineers on a real product, which is why we built our productization model around postdocs leading their own instrument with an engineering team around them (see [Building Commercial Pathways for Postdocs]({filename}/scipreneur-gap.md)).
 
 ## What Does Not Change
 
@@ -61,5 +61,4 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 * [Why Every Academic Hardware Project Needs a Systems Engineer from Day One]({filename}/systems-engineer-day-one.md)
 * [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)
 * [Creating the Technical File for CE Marking for Measuring Instruments]({filename}/creating-technical-file-ce-marking-measuring-instruments.md)
-* [Building Commercial Pathways for Postdocs: How TTOs Can Stop the Deep Tech Brain Drain]({filename}/paths-postdocs.md)
-* [The "Scipreneur" Gap: Why Europe's Hardware Postdocs Leave Deep Tech]({filename}/scipreneur-gap.md)
+* [The "Scipreneur" Gap: Why Hardware Postdocs Leave Deep Tech, and the Career Cost of Spin-offs]({filename}/scipreneur-gap.md)

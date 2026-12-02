@@ -55,4 +55,4 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 * [Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md)
 * [De-Risking NWO & Horizon Europe Grants: A Strategic Approach for TTOs]({filename}/de-risking-NWO.md)
-* [Moving Beyond "Patent & Pray": Actionable Impact Metrics for NWO Proposals]({filename}/patent-and-pray.md)
+* [Beyond "Patent & Pray": Why University Hardware IP Is Abandoned]({filename}/patent-and-pray.md)

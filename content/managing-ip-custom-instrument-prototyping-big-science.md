@@ -40,8 +40,7 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 
 ## Related Reading
 * [Navigating Background IP: How to Prevent University Hold-Ups]({filename}/navigating-background-ip.md)
-* [Asset Carve-Out vs. Traditional Spin-Off: Choosing the Right Vehicle]({filename}/asset-carveout-vs-spinoff.md)
+* [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Structuring Royalties in Deep Tech Hardware Carve-Outs]({filename}/royalty-structures-carve-outs.md)
-* [Licensing vs. Spin-Offs: When Not to Incorporate a Hardware Startup]({filename}/licensing-vs-spinoffs.md)
 * [Navigating Procurement Cycles in Custom Instrument Prototyping for Big Science]({filename}/navigating-procurement-cycles-custom-instrument-prototyping-big-science.md)
 * [Grant Consortiums and Custom Instrument Prototyping for Big Science]({filename}/grant-consortiums-custom-instrument-prototyping-big-science.md)

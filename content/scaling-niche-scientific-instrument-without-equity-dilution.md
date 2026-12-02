@@ -47,5 +47,5 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 * [Mapping the Non-Dilutive Funding Landscape for Deep Tech Hardware]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
 * [How to Write Grant Work Packages That Score as a Real Execution Plan]({filename}/writing-grant-work-packages-execution-plan.md)
 * [Outsourcing in Deep Tech Grants: Turning Subcontracting into an Unfair Advantage]({filename}/outsourcing-deep-tech-grants.md)
-* [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carveout-vs-spinoff.md)
+* [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)

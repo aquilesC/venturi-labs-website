@@ -60,6 +60,6 @@ Your technology is high-risk, capital-intensive, and unbankable—and that is ex
 * [The Market Analysis Trap: Why Generic TAM Destroys Deep Tech Grants]({filename}/market-analysis-trap-generic-tam.md)
 * [The TRL 5 Chasm: How TTOs Can Help Researchers Survive the Deadliest Phase of Deep Tech]({filename}/surviving-trl5-chasm.md)
 * [Grant Funding and the Tech Trap: Building for Reviewers vs. Customers]({filename}/grant-funding-tech-trap-building-for-reviewers-vs-customers.md)
-* [Moving Beyond "Patent & Pray": Actionable Impact Metrics for NWO Proposals]({filename}/patent-and-pray.md)
+* [Beyond "Patent & Pray": Why University Hardware IP Is Abandoned]({filename}/patent-and-pray.md)
 
 Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

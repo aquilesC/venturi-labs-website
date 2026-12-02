@@ -113,7 +113,7 @@ Additionally, if you are considering hiring an agency to navigate this complex a
 * [NWO Take-off Phase 1 Budget Template and Feasibility Study Guide]({filename}/nwo-takeoff-budget.md)
 * [The Startup Trap: Why Venture Capital Fails Niche Scientific Hardware]({filename}/startup_trap.md)
 * [De-Risking NWO & Horizon Europe Grants: A Strategic Approach for TTOs]({filename}/de-risking-NWO.md)
-* [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
+* [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Scaling a Niche Scientific Instrument Without Diluting Founder Equity]({filename}/scaling-niche-scientific-instrument-without-equity-dilution.md)
 
 Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

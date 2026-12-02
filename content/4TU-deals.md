@@ -30,7 +30,7 @@ Fair, fast spin-off terms do not change those economics. When the spin-off is th
 
 ## The Asset Carve-Out as an Alternative Vehicle
 
-An [asset carve-out]({filename}/asset-carveout-vs-spinoff.md) decouples commercialization from company creation. Instead of founding a spin-off, the TTO licenses the specific technology directly to an existing execution partner, such as a [centralized productization studio]({filename}/valorization-as-a-service.md) that industrializes many instruments on shared infrastructure.
+An [asset carve-out]({filename}/asset-carveout-vs-spinoff.md) decouples commercialization from company creation. Instead of founding a spin-off, the TTO licenses the specific technology directly to an existing execution partner, such as a [centralized productization studio]({filename}/pages/universities.md) that industrializes many instruments on shared infrastructure.
 
 Compared with the spin-off route, this changes three things:
 
@@ -62,7 +62,7 @@ The deal terms and the carve-out are complements, not competitors. The decision 
 2. **Is the market real but small?** If the instrument is valuable to a few hundred labs or fabs worldwide, a carve-out to an execution partner is likely to reach the market faster and with less risk.
 3. **Is the IP entangled?** Check [background IP]({filename}/navigating-background-ip.md) and any consortium rights before either route.
 
-Our [Licensing vs. Spin-offs flowchart]({filename}/licensing-vs-spinoffs.md) walks through these questions in more detail.
+The [licence, spin-off or carve-out decision framework]({filename}/asset-carveout-vs-spinoff.md) walks through these questions in more detail.
 
 The national deal terms made the spin-off route in the Netherlands faster and fairer. For niche scientific hardware, the next step is making sure the spin-off is chosen because it fits the technology, not because it is the only route the system offers.
 
@@ -77,7 +77,6 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 
 ## Related Reading
 
-* [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
-* [Licensing vs. Spin-offs: A Strategic Flowchart for TTOs Evaluating Physical Instruments]({filename}/licensing-vs-spinoffs.md)
+* [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Designing Royalty Structures for Hardware Asset Carve-Outs]({filename}/royalty-structures-carve-outs.md)
 * [Managing IP in Custom Instrument Prototyping for Big Science Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)

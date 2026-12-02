@@ -53,5 +53,5 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 ## Related Reading
 * [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
-- [The Fractional Founder: Allowing PIs to Commercialize Hardware Without Leaving Academia]({filename}/fractional-founder-pi.md)
-- [Building Commercial Pathways for Postdocs]({filename}/paths-postdocs.md)
+- [The Commercial Co-Founder Myth and the Fractional Founder Model]({filename}/commercial-co-founder-myth.md)
+- [The "Scipreneur" Gap: Why Hardware Postdocs Leave Deep Tech, and the Career Cost of Spin-offs]({filename}/scipreneur-gap.md)

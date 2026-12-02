@@ -51,7 +51,7 @@ A new company needs a CEO, and for niche hardware TTOs usually face two weak opt
 1. **Make the inventor the CEO.** The PI or lead postdoc, whose real strength might be sub-nanometer metrology or microfluidics, spends their days on term sheets, investor updates and supply chain logistics. Their research stalls, and the company lacks B2B sales experience anyway.
 2. **Hire an external "business" CEO.** An underfunded, high-risk hardware company rarely attracts experienced hardware executives. It often ends up with a software leader who underestimates the physics, and strategy drifts away from engineering reality.
 
-The personal cost of the first option is large enough to deserve its own article: [The Hidden Career Cost of the Academic Spin-off]({filename}/career-cost.md). The [commercial co-founder myth]({filename}/commercial-co-founder-myth.md) makes the second option look more necessary than it is.
+The personal cost of the first option is covered in [the career cost of spin-offs]({filename}/scipreneur-gap.md). The [commercial co-founder myth]({filename}/commercial-co-founder-myth.md) makes the second option look more necessary than it is.
 
 ## Starving on the Platform Tax
 
@@ -65,7 +65,7 @@ The model is also redundant at the system level. If a university produces ten ha
 
 Low-volume scientific hardware does not need to be forced through a venture-scale company. Two changes break the pattern:
 
-1. **Change the vehicle.** An [asset carve-out instead of a spin-off]({filename}/asset-carveout-vs-spinoff.md), or a partnership under a [Valorisation-as-a-Service]({filename}/valorization-as-a-service.md) model, licenses the technology to an execution partner. A specialized instrument is allowed to stay a specialized, profitable instrument, with no pressure to invent platform features for generalist investors.
+1. **Change the vehicle.** An [asset carve-out instead of a spin-off]({filename}/asset-carveout-vs-spinoff.md), or a partnership under a [Valorisation-as-a-Service]({filename}/pages/universities.md) model, licenses the technology to an execution partner. A specialized instrument is allowed to stay a specialized, profitable instrument, with no pressure to invent platform features for generalist investors.
 2. **Share the infrastructure.** A product studio with a compounding hardware and software architecture, where DAQ backplanes, UI frameworks and CE-ready enclosures are shared across products, only has to engineer the novel part of each instrument. That is how the model is designed to make the economics of 20 to 50 units a year work, with [non-dilutive grants]({filename}/funding-deep-tech-non-dilutive-grants.md) covering early de-risking instead of equity.
 
 Your lab's breakthrough does not need a billion-euro TAM to have impact or to be commercially viable. It needs an execution model that fits the reality of niche hardware.
@@ -75,7 +75,7 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 ## Related Reading
 
 * [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
-* [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
+* [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Why Software-as-a-Service (SaaS) Playbooks Will Kill Your Hardware Spin-off]({filename}/saas-playbooks-kill-hardware.md)
 * [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Capital Efficient Hardware Startups: Building High-Tech Clusters Without Venture Capital]({filename}/capital-efficient-hardware-startups.md)

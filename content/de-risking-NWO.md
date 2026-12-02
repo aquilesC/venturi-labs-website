@@ -55,4 +55,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)
 * [Securing the First 5 Customers: How to Get Meaningful LOIs for Unfinished Lab Instruments]({filename}/securing-first-5-customers.md)
 * [Grant Consortiums and Custom Instrument Prototyping for Big Science]({filename}/grant-consortiums-custom-instrument-prototyping-big-science.md)
-- [Moving Beyond "Patent & Pray": Actionable Impact Metrics for NWO Proposals]({filename}/patent-and-pray.md)
+- [Beyond "Patent & Pray": Why University Hardware IP Is Abandoned]({filename}/patent-and-pray.md)

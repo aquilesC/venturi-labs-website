@@ -26,7 +26,7 @@ The current approach to regional development deep tech funding often inadvertent
 
 This is the ["Platform Tax"]({filename}/budgeting.md)—and paying it ten times over destroys the Return on Investment (ROI) of public capital.
 
-Instead of funding isolated companies, regional boards must shift their capital allocation toward centralized execution engines. By funding [deep tech venture studios]({filename}/valorization-as-a-service.md) and shared production clusters, the ecosystem can aggregate these costs. A venture studio solves the "Platform Tax" once—developing a universal Python/PyQt software architecture, standardized DAQ backplanes, and modular CE-compliant enclosures—and applies it across multiple academic innovations.
+Instead of funding isolated companies, regional boards must shift their capital allocation toward centralized execution engines. By funding [deep tech venture studios]({filename}/pages/universities.md) and shared production clusters, the ecosystem can aggregate these costs. A venture studio solves the "Platform Tax" once—developing a universal Python/PyQt software architecture, standardized DAQ backplanes, and modular CE-compliant enclosures—and applies it across multiple academic innovations.
 
 ## Core Pillars of the Capital Efficient Hardware Startup Model
 
@@ -53,6 +53,6 @@ Interested in regional deep-tech productization partnerships? [Partner with Vent
 ## Related Reading
 * [Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [The Startup Trap: Why Venture Capital Fails Niche Scientific Hardware]({filename}/startup_trap.md)
-* [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
+* [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Scaling a Niche Scientific Instrument Without Diluting Founder Equity]({filename}/scaling-niche-scientific-instrument-without-equity-dilution.md)
 * [Maximizing Public R&D ROI: A New Model for Deep Tech Ecosystems]({filename}/public-rnd.md)

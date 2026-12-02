@@ -36,7 +36,7 @@ When a TTO identifies a promising physical asset stuck in the tech trap, simply 
 To rescue the asset before the funding clock expires, TTOs must change the execution architecture:
 
 * **Mandate an Architectural Freeze on the Physics:** Require the team to lock the core 20% scientific payload at its current functional specification for a set 90-day customer validation window. Any proposed physics "upgrade" must be justified by a signed customer requirement or paid pilot agreement.
-* **Plug Into Pre-Engineered Infrastructure:** Stop funding postdocs to design amateur power supplies, enclosures, and GUIs from scratch. By utilizing a [Valorization-as-a-Service]({filename}/valorization-as-a-service.md) studio and mounting the lab's core module onto the **Venturi Core** [Science Breadboard]({filename}/breadboard.md), the university immediately provides the 80% industrial backbone the prototype is missing.
+* **Plug Into Pre-Engineered Infrastructure:** Stop funding postdocs to design amateur power supplies, enclosures, and GUIs from scratch. By utilizing a [Valorization-as-a-Service]({filename}/pages/universities.md) studio and mounting the lab's core module onto the **Venturi Core** [Science Breadboard]({filename}/breadboard.md), the university immediately provides the 80% industrial backbone the prototype is missing.
 * **Shift Milestones from Specs to Deployments:** Structure PoC grant tranches around systems integration milestones—such as passing pre-compliance EMC scans, completing an automated 72-hour burn-in test, and shipping a turnkey beta unit to an external pilot site.
 
 By replacing open-ended laboratory tinkering with a structured systems engineering framework, TTOs protect their valorization budgets and transform stalled prototypes into licensable, revenue-generating products.
@@ -49,4 +49,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 * [The Bench Trap: Where Deep Tech Innovation Goes to Die]({filename}/bench-trap.md)
 * [The Startup Trap: Why Venture Capital Fails Niche Scientific Hardware]({filename}/startup_trap.md)
 * [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
-* [Valorization-as-a-Service: A New Model for Tech Transfer]({filename}/valorization-as-a-service.md)
+* [Valorisation-as-a-Service for Universities and TTOs]({filename}/pages/universities.md)
