@@ -14,9 +14,9 @@ The model: about 20% of each instrument is the novel science from the lab (optic
 
 - [The economics of commercializing a niche scientific instrument](https://www.venturi-labs.eu/economics-commercializing-niche-scientific-instrument/): unit economics for instruments selling 20 to 50 units a year.
 - [CE marking for scientific instruments](https://www.venturi-labs.eu/ce-marking-requirements/): which directives apply (LVD, EMC, RoHS), EN 61010-1, EN 61326-1 and a certification checklist.
-- [Custom instrument prototyping for Big Science facilities](https://www.venturi-labs.eu/best-practices-custom-instrument-prototyping-big-science/): building reliable, compliant, serviceable instruments for synchrotrons, accelerators and metrology institutes.
-- [Non-dilutive funding for deep-tech hardware in Europe](https://www.venturi-labs.eu/funding-deep-tech-non-dilutive-grants/): NWO Take-off, EIC Accelerator, Eurostars and related grants.
-- [Asset carve-outs vs. spin-offs](https://www.venturi-labs.eu/asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments/): an alternative to spin-offs for tech transfer offices licensing lab instruments.
+- [Custom instrument prototyping for Big Science facilities](https://www.venturi-labs.eu/best-practices-custom-instrument-prototyping-big-science/): building reliable, compliant instruments for synchrotrons, accelerators and metrology institutes, and turning one-off builds into products.
+- [Non-dilutive funding for deep-tech hardware in Europe](https://www.venturi-labs.eu/funding-deep-tech-non-dilutive-grants/): NWO Take-off, Eurostars, EIC Transition and Accelerator, WBSO and EXIST compared, and how to sequence them by TRL.
+- [Asset carve-outs vs. spin-offs](https://www.venturi-labs.eu/asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments/): licence, spin-off or carve-out: alternatives to university spin-offs for tech transfer offices.
 - [LabVIEW to Python and PyQt](https://www.venturi-labs.eu/stop-prototyping-in-labview-why-python-and-pyqt-are-mandatory-for-commercial-hardware/): software architecture for commercial scientific instruments.
 - [All resources](https://www.venturi-labs.eu/resources/)
 

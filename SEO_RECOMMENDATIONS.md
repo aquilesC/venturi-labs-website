@@ -36,6 +36,8 @@
 
 ## 2. Consolidation: 87 → ~48 articles in 5 hubs (D3)
 
+*Status 2026-12-02: 87 → 59 articles. The remaining gap to ~48 is the Engineering spokes the map marked for merging that were rewritten on 2026-12-02; the owner has to decide whether to keep them.*
+
 The full per-URL map (keep / merge-into / delete) is in `../seo-reports/venturi.md` §4.2. For each merge:
 1. Fold the useful paragraphs into the surviving page.
 2. Add a 301 in `content/extra/_redirects`.
@@ -46,12 +48,12 @@ Use the same procedure as commit `c8a4bf3`, and merge into URLs that are already
 
 - [x] **Hub A, commercialising niche scientific instruments.** Pillar: `economics-commercializing-niche-scientific-instrument` (positions 1–5). Done 2026-12-02: `low-volume-monetization` and `niche-hardware-centralized-studios` → pillar; `direct-sales-strategies` → `distributors-vs-direct-sales`; `funding-maintenance-phase` → `recurring-revenue-hardware`.
 - [x] **Hub B, CE marking for scientific and measuring instruments.** Pillar: **`ce-marking-requirements`**. This reverses the old plan; `ultimate-guide` gets 13 impressions at position 21. Done 2026-12-02: `ultimate-guide` and `why-academic-spin-offs-fail-ce` → pillar; `budgeting-hidden-costs-ce` → `when-to-start-compliance-testing` (now cost and timeline); `science-breadboard-accelerates-ce` → `modular-chassis` (now design for compliance).
-- [ ] **Hub C, instrument prototyping for Big Science and research institutes.** Pillar: `best-practices-custom-instrument-prototyping-big-science` (position 2.9).
-- [ ] **Hub D, non-dilutive funding for deep-tech hardware (NWO Take-off, Horizon Europe, EIC).** Pillar: `funding-deep-tech-non-dilutive-grants`.
-- [ ] **Hub E, alternatives to university spin-offs (for TTOs).** Pillar: `asset-carve-outs-vs-spin-offs-…`.
-- [ ] **Tech-trap articles:** fold into A and E. Keep an Engineering hub (LabVIEW → Python, HAL, standardising I/O, low-volume manufacturing).
+- [x] **Hub C, instrument prototyping for Big Science and research institutes.** Pillar: `best-practices-custom-instrument-prototyping-big-science` (position 2.9). Done 2026-12-02: `bridging-academia-fabs`, `engineering-rigor`, `to-standardized-products` → pillar; `remote-telemetry` → `automated-telemetry-early-stage`; `grant-consortiums-big-science` → `managing-horizon-europe-consortia`.
+- [x] **Hub D, non-dilutive funding for deep-tech hardware (NWO Take-off, Horizon Europe, EIC).** Pillar: `funding-deep-tech-non-dilutive-grants`. Done 2026-12-02: `mapping-non-dilutive-landscape`, `anatomy-of-a-winning-deep-tech-grant`, `outsourcing-deep-tech-grants` → pillar; `de-risking-NWO`, `budgeting` → `nwo-takeoff-budget`.
+- [x] **Hub E, alternatives to university spin-offs (for TTOs).** Pillar: `asset-carve-outs-vs-spin-offs-…`. Done 2026-12-02: `licensing-vs-spinoffs` → pillar; `abandoning-ip` → `patent-and-pray`; `valorization-as-a-service` → `/universities/`; `fractional-founder-pi` → `commercial-co-founder-myth`; `paths-postdocs`, `career-cost` → `scipreneur-gap`.
+- [x] **Tech-trap articles:** fold into A and E. Keep an Engineering hub (LabVIEW → Python, HAL, standardising I/O, low-volume manufacturing). Done 2026-12-02: `navigating_trl` → `bench-trap`; `deep-tech-trap-over-engineering`, `identifying-tech-trap`, `systems-engineering-solutions` → `escaping-tech-trap`. Engineering spokes rewritten on 2026-12-02 (3D printing, thermal, micro-cluster, UX, circular economy, systems-engineer pair) were kept standalone.
 - [ ] **Category pages → real topic hubs:** add a unique intro, a reading path and an FAQ, and link them from the homepage (`category.html`, `resources.html`, `index.html`). *M, M.*
-- [ ] **Old plan items still open:** two of the three cluster merges (big-science, CE marking).
+- [x] **Old plan items still open:** two of the three cluster merges (big-science, CE marking). Done.
 
 ## 3. Content upgrades (on the surviving pillars)
 
@@ -64,7 +66,7 @@ Use the same procedure as commit `c8a4bf3`, and merge into URLs that are already
 - [x] **`ce-marking-requirements`:**
   - Retitle "CE Marking for Scientific Instruments: LVD, EMC (EN 61326) & Technical File".
   - Add a requirements table linking EUR-Lex 2014/35/EU and 2014/30/EU, and an FAQ. *S, M.*
-- [ ] **`funding-deep-tech-non-dilutive-grants`** (position 62.7):
+- [x] **`funding-deep-tech-non-dilutive-grants`** (position 62.7): Done 2026-12-02 (figures checked against NWO, RVO, EIC, EXIST pages).
   - Narrow it to "Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars".
   - Fact-check the grant figures (Eurostars, EXIST, Take-off caps). *M, M.*
 - [ ] **On each pillar:** primary-source citations and one table or diagram. The Article `image` is always the logo today. *M, H.*
