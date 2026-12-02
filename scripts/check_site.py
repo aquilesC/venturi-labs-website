@@ -148,7 +148,9 @@ def main() -> int:
                 if len(parts) >= 2 and not line.lstrip().startswith("#"):
                     if parts[1].startswith("/") and not resolves(parts[1]):
                         errors.append(f"_redirects:{n}: target {parts[1]} does not exist in the build")
-                    if resolves(parts[0]) and parts[0] != "/":
+                    # "/x /x/ 301" only canonicalises the slashless URL; it can't shadow /x/.
+                    trailing_slash = parts[1] == parts[0].rstrip("/") + "/" != parts[0]
+                    if resolves(parts[0]) and parts[0] != "/" and not trailing_slash:
                         errors.append(f"_redirects:{n}: source {parts[0]} is a live page (redirect would shadow it)")
 
     n_warn = sum(len(v) for v in warnings.values())

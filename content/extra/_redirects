@@ -65,3 +65,10 @@
 # 4. Retired thin author & tag archive pages -> Resources hub
 /author/* /resources/ 301
 /tag/* /resources/ 301
+
+# 5. Slashless landing pages: 301 instead of the asset server's default 307
+/resources /resources/ 301
+/platform /platform/ 301
+/researchers /researchers/ 301
+/universities /universities/ 301
+/contact /contact/ 301

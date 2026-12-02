@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="{{ DEFAULT_LANG }}">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3HWR0R12MW"></script>
+    <!-- Google tag (gtag.js): production host only, so local and preview builds don't pollute GA4 -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-3HWR0R12MW');
+  if (location.hostname === 'www.venturi-labs.eu') {
+    var ga = document.createElement('script');
+    ga.async = true;
+    ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-3HWR0R12MW';
+    document.head.appendChild(ga);
+    gtag('js', new Date());
+    gtag('config', 'G-3HWR0R12MW');
+  }
 </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />

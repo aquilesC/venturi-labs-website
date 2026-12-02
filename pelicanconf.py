@@ -18,12 +18,14 @@ STATIC_PATHS = [
     'extra/robots.txt',
     'extra/_redirects',
     'extra/_headers',
+    'extra/llms.txt',
 ]
 
 EXTRA_PATH_METADATA = {
     'extra/robots.txt': {'path': 'robots.txt'},
     'extra/_redirects': {'path': '_redirects'},
     'extra/_headers': {'path': '_headers'},
+    'extra/llms.txt': {'path': 'llms.txt'},
 }
 
 # Serve pages at /slug/ instead of /pages/slug.html

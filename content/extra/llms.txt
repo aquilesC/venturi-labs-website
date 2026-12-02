@@ -1,0 +1,26 @@
+# Venturi Labs
+
+> Venturi Labs is a product studio in Amsterdam, the Netherlands, for niche academic scientific instruments. It is designed to turn lab prototypes that would sell 20 to 50 units a year into CE-marked commercial instruments without creating a university spin-off. Venturi Labs is in formation: the model and its targets are described on the site, and it does not publish customer or partner names.
+
+The model: about 20% of each instrument is the novel science from the lab (optics, fluidics, algorithms); the remaining 80% comes from a shared core (a Python/PyQt hardware abstraction layer, a common DAQ and power backplane, modular enclosures designed with CE marking in mind, a shared supply chain and remote telemetry). Quantitative figures on the site, such as a shorter time-to-market, are design goals of this model, not a track record.
+
+## Services
+
+- [For researchers (PIs)](https://www.venturi-labs.eu/researchers/): letters of support for NWO and Horizon Europe proposals, licensing of lab instruments, productization without the PI becoming a CEO.
+- [For universities and TTOs](https://www.venturi-labs.eu/universities/): licensing and asset carve-outs for the long tail of hardware IP that would not support a spin-off.
+- [Engineering platform](https://www.venturi-labs.eu/platform/): the shared hardware and software architecture used to take bench prototypes (TRL 4) to certifiable products.
+
+## Guides
+
+- [The economics of commercializing a niche scientific instrument](https://www.venturi-labs.eu/economics-commercializing-niche-scientific-instrument/): unit economics for instruments selling 20 to 50 units a year.
+- [CE marking requirements for laboratory equipment](https://www.venturi-labs.eu/ce-marking-requirements/): LVD and EMC directives, EN 61010 and a certification checklist.
+- [Custom instrument prototyping for Big Science facilities](https://www.venturi-labs.eu/best-practices-custom-instrument-prototyping-big-science/): building reliable, compliant, serviceable instruments for synchrotrons, accelerators and metrology institutes.
+- [Non-dilutive funding for deep-tech hardware in Europe](https://www.venturi-labs.eu/funding-deep-tech-non-dilutive-grants/): NWO Take-off, EIC Accelerator, Eurostars and related grants.
+- [Asset carve-outs vs. spin-offs](https://www.venturi-labs.eu/asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments/): an alternative to spin-offs for tech transfer offices licensing lab instruments.
+- [LabVIEW to Python and PyQt](https://www.venturi-labs.eu/stop-prototyping-in-labview-why-python-and-pyqt-are-mandatory-for-commercial-hardware/): software architecture for commercial scientific instruments.
+- [All resources](https://www.venturi-labs.eu/resources/)
+
+## Contact
+
+- [Contact form](https://www.venturi-labs.eu/contact/)
+- [LinkedIn](https://www.linkedin.com/company/venturi-labs-eu)

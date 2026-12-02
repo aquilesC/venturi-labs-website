@@ -22,15 +22,17 @@
 
 ## 1. Quick fixes
 
-- [ ] **Empty 404 body:** `/nonexistent-xyz/` returns 0 bytes. Find the Cloudflare Worker, route or rule responsible and make `404.html` serve with status 404 (open since the first plan). *S, M.*
-- [ ] **Claims policy:** the homepage (`index.html:179`) and platform page (`page_platform.html:231`) state "9 → 4 months time-to-market" and "break-even on the first unit" as fact. Reword them as design goals or remove them. *S, M.*
-- [ ] **Author entity (D1):**
+- [x] **Empty 404 body:** `/nonexistent-xyz/` returns 0 bytes. Fixed by `not_found_handling: "404-page"` in `wrangler.jsonc` (verified with `wrangler dev`; live after the next deploy). *S, M.*
+- [x] **Claims policy:** the homepage (`index.html:179`) and platform page (`page_platform.html:231`) state "9 → 4 months time-to-market" and "break-even on the first unit" as fact. Reword them as design goals or remove them. *S, M.*
+- [x] **Author entity (D1):**
   - `theme/venturi/templates/article.html:19-23`: `author` = `{"@type":"Person","@id":"https://www.aquiles.me/#person","name":"Aquiles Carattino","url":"https://www.aquiles.me/","sameAs":["https://www.linkedin.com/in/aquic/"]}`.
   - Bio card (`article.html:141-157`): link the name to www.aquiles.me and keep LinkedIn as the second link.
   - Give the Organization JSON-LD (`base.html:65-104`) an `@id`, but **no** `founder`. *S, M.*
-- [ ] **`llms.txt`** (404 today): `content/extra/llms.txt` with a description (product studio for niche academic instruments; status: model/in formation), services, one line per hub pillar, and contact. Follow the claims policy. *S, L–M.*
-- [ ] **301s for slashless landing pages** (`/resources`, `/platform`, `/researchers`, `/universities`, `/contact`): Cloudflare serves a 307 today. *S, L.*
+- [x] **`llms.txt`** (404 today): `content/extra/llms.txt` with a description (product studio for niche academic instruments; status: model/in formation), services, one line per hub pillar, and contact. Follow the claims policy. *S, L–M.*
+- [x] **301s for slashless landing pages** (`/resources`, `/platform`, `/researchers`, `/universities`, `/contact`): Cloudflare serves a 307 today. *S, L.*
 - [ ] **GA4:** stop the tag firing on localhost, add a key event for the contact form, and filter bots. *S, L.*
+  - Done in code: the tag loads only on `www.venturi-labs.eu`; `generate_lead` already fires on contact-form success.
+  - Still manual in GA4 admin: mark `generate_lead` as a key event and add bot/internal-traffic filters.
 
 ## 2. Consolidation: 87 → ~48 articles in 5 hubs (D3)
 
