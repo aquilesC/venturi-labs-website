@@ -19,7 +19,7 @@ However, licensing has its drawbacks. The returns are usually capped at a modest
 
 Encouraging a spin-off can lead to substantial financial returns and significant economic development for the local ecosystem. A spin-off retains complete control over the technology's trajectory and can pivot more agilely than a corporate behemoth. 
 
-Yet, hardware spin-offs face a brutal reality. They must secure early-stage funding in an environment dominated by software investors. The capital required to build a physical product is immense. TTOs must critically assess the founding team's ability to navigate the complexities of hardware development. As we've seen in [the choice between asset carve-outs and full spin-offs]({filename}asset-carveout-vs-spinoff.md), structuring the new entity correctly from day one is critical to its survival.
+Yet, hardware spin-offs face a brutal reality. They must secure early-stage funding in an environment dominated by software investors. The capital required to build a physical product is immense. TTOs must critically assess the founding team's ability to navigate the complexities of hardware development. As we've seen in [the choice between asset carve-outs and full spin-offs]({filename}/asset-carveout-vs-spinoff.md), structuring the new entity correctly from day one is critical to its survival.
 
 ## A Strategic Framework for Decision Making
 

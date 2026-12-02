@@ -44,7 +44,6 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 ## Related Reading
 * [Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
-* [The True Cost of a Hardware MVP: A Financial Breakdown for Principal Investigators]({filename}true-cost-hardware-mvp.md)
+* [The True Cost of a Hardware MVP: A Financial Breakdown for Principal Investigators]({filename}/true-cost-hardware-mvp.md)
 * [Pricing Niche Hardware: How to Value Instruments When You Only Sell 30 Units a Year]({filename}/how-to-price-niche-scientific-instrument.md)
-* [How to Price a Niche Scientific Instrument for Low-Volume Markets]({filename}/how-to-price-niche-scientific-instrument.md)
-* [Budgeting the Hidden Costs of CE Marking for Measuring Instruments]({filename}/budgeting-hidden-costs-ce-marking-measuring-instruments.md)
+* [CE Marking Cost and Timeline: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)

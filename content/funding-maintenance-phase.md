@@ -26,7 +26,7 @@ Transforming the instrument into a shared resource or core facility within a res
 Industry partners are often eager to access state-of-the-art academic instruments for their own R&D, avoiding the capital expenditure of building it themselves. Establishing public-private partnerships allows institutions to secure maintenance funding through service agreements, pilot projects, or joint ventures. This external validation also serves as a strong signal of commercial viability.
 
 3. **Follow-on Funding and Translational Grants**
-Many funding bodies are beginning to recognize the importance of maintenance and commercialization in realizing the true value of their initial investments. By aligning the instrument's ongoing development with an [impact pathway]({filename}/write-horizon-impact.md), teams can position themselves for follow-on translational grants specifically designed for de-risking and scaling. You can learn more about strategic alignment in our guide on [de-risking NWO applications]({filename}de-risking-NWO.md).
+Many funding bodies are beginning to recognize the importance of maintenance and commercialization in realizing the true value of their initial investments. By aligning the instrument's ongoing development with an [impact pathway]({filename}/write-horizon-impact.md), teams can position themselves for follow-on translational grants specifically designed for de-risking and scaling. You can learn more about strategic alignment in our guide on [de-risking NWO applications]({filename}/de-risking-NWO.md).
 
 4. **Spin-offs and Licensing**
 For highly scalable instruments, spinning out a startup or licensing the technology to an established manufacturer may be the most viable path to long-term sustainability. A dedicated commercial entity can attract venture capital or [non-dilutive funding tailored for hardware startups]({filename}/funding-deep-tech-non-dilutive-grants.md), ensuring the instrument receives the resources necessary for commercial-grade manufacturing, customer support, and continuous improvement.
@@ -41,7 +41,7 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 
 ## Related Reading
 * [Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md)
-* [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}eic-accelerator-deep-tech.md)
+* [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}/eic-accelerator-deep-tech.md)
 * [Recurring Revenue Models for Niche Scientific Instrument Providers]({filename}/recurring-revenue-hardware.md)
 * [Remote Telemetry and Custom Instrument Prototyping for Big Science]({filename}/remote-telemetry-custom-instrument-prototyping-big-science.md)
 * [Sustainable Deep Tech: Designing Niche Lab Instruments for the Circular Economy]({filename}/sustainable-deep-tech-circular-economy.md)

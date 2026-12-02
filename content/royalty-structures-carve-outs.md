@@ -13,7 +13,7 @@ For Technology Transfer Offices (TTOs), managing the complex web of intellectual
 
 Unlike software, hardware commercialization is inherently capital-intensive and time-consuming. The journey from a bench prototype to a manufacturable product involves significant engineering risk, supply chain development, and rigorous testing. Therefore, when a TTO structures a royalty agreement for a hardware asset carve-out, applying a standard software-style revenue share is often a recipe for failure.
 
-Hardware companies typically operate on thinner gross margins than SaaS businesses, particularly in their early stages. Imposing a heavy royalty burden top-line revenue can severely hamper a hardware startup's ability to achieve profitability and scale. If you are comparing strategies, you might want to consider the differences detailed in our guide on [asset carve-outs versus spin-offs]({filename}asset-carveout-vs-spinoff.md).
+Hardware companies typically operate on thinner gross margins than SaaS businesses, particularly in their early stages. Imposing a heavy royalty burden top-line revenue can severely hamper a hardware startup's ability to achieve profitability and scale. If you are comparing strategies, you might want to consider the differences detailed in our guide on [asset carve-outs versus spin-offs]({filename}/asset-carveout-vs-spinoff.md).
 
 ## Structuring Strategic Royalties
 

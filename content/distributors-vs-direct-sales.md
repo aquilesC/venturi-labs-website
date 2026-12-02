@@ -9,7 +9,7 @@ Summary: Distributors or direct sales for low-volume lab instruments? The trade-
 
 When a deep tech startup finally transitions a scientific instrument from a working prototype to a commercial product, the most pressing question becomes: How do we get this into the hands of customers? For highly specialized, low-volume lab tools, the choice between building a direct sales force and leveraging third-party distributors is one of the most consequential strategic decisions a founder will make.
 
-Choosing the wrong channel can lead to burned capital, stagnant growth, and ultimately falling into the classic [startup trap]({filename}startup_trap.md) of building a great product that no one buys.
+Choosing the wrong channel can lead to burned capital, stagnant growth, and ultimately falling into the classic [startup trap]({filename}/startup_trap.md) of building a great product that no one buys.
 
 ## The Appeal and Peril of Distributors
 

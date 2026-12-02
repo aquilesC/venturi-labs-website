@@ -51,4 +51,4 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 * [Designing a Hardware Abstraction Layer (HAL) for Scientific Instruments]({filename}/hardware-abstraction-layer.md)
 * [Micro-Cluster Manufacturing: Why Local Precision Beats Overseas Scale]({filename}/micro-cluster-manufacturing.md)
 * [The Science Breadboard: Compounding Engineering for Scientific Hardware]({filename}/breadboard.md)
-* [CE-Marking and EN 61010-1 Requirements for Laboratory Equipment]({filename}/ce-marking-requirements.md)
+* [CE Marking for Scientific Instruments: LVD, EMC and the Technical File]({filename}/ce-marking-requirements.md)

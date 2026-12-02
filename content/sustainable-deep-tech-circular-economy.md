@@ -72,7 +72,7 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 
 ## Related Reading
 
-* [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
+* [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)
 * [Beyond the Initial Grant: How to Fund the Ongoing Maintenance Phase of a Deep Tech Instrument]({filename}/funding-maintenance-phase.md)
 * [Standardizing I/O: Why Bespoke Connectors Kill Hardware Margins]({filename}/standardizing-io.md)

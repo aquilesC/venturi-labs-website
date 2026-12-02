@@ -27,7 +27,7 @@ When auditing your hardware portfolio or reviewing applications for internal mat
 2. **Non-Modular Monolithic Rebuilds:** Instead of isolating the 20% novel sensor or optical assembly behind a clean mechanical and electrical interface, every minor physics tweak requires tearing down the entire prototype and rewiring the power and data acquisition harness from scratch.
 3. **Zero Progression in the Software Stack:** The team has spent €150,000 upgrading electro-optical components, yet the instrument is still controlled by a brittle, undocumented script that only one PhD student knows how to boot, showing no progress from [LabVIEW to Python]({filename}/labview-to-python.md) or toward a structured [Hardware Abstraction Layer]({filename}/hardware-abstraction-layer.md).
 4. **Superficial Letters of Support Instead of Technical Specs:** When asked for market validation, the inventors present polite, non-binding [letters of support]({filename}/letters_support.md) from academic colleagues rather than agreed-upon acceptance test criteria from industrial buyers.
-5. **Avoidance of Environmental and Regulatory Reality:** The team obsesses over sub-nanometer resolution on a floating optical table while completely ignoring [why academic spin-offs fail CE marking for measuring instruments]({filename}/why-academic-spin-offs-fail-ce-marking-measuring-instruments.md), EMC shielding, and serviceability.
+5. **Avoidance of Environmental and Regulatory Reality:** The team obsesses over sub-nanometer resolution on a floating optical table while completely ignoring [why academic spin-offs fail CE marking for measuring instruments]({filename}/ce-marking-requirements.md), EMC shielding, and serviceability.
 
 ## How TTOs Can Intervene and Restructure the Sprint
 

@@ -48,7 +48,7 @@ More importantly, it provides a structured career pathway to hire the graduating
 See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
-* [Open Source Hardware in Academia: A Stepping Stone to Commercialization or a Dead End?]({filename}open-source-hardware-academia.md)
-* [Navigating Background IP: How TTOs Can Untangle the Patents Behind Bench Prototypes]({filename}navigating-background-ip.md)
+* [Open Source Hardware in Academia: A Stepping Stone to Commercialization or a Dead End?]({filename}/open-source-hardware-academia.md)
+* [Navigating Background IP: How TTOs Can Untangle the Patents Behind Bench Prototypes]({filename}/navigating-background-ip.md)
 * [Identifying the Tech Trap in University Spin-offs]({filename}/identifying-tech-trap-university-spin-offs.md)
 * [Moving Beyond "Patent & Pray": Actionable Impact Metrics for NWO Proposals]({filename}/patent-and-pray.md)

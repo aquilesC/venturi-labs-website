@@ -47,7 +47,7 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 
 ## Related Reading
 * [Systems Engineering Solutions to Break Free from the Tech Trap]({filename}/systems-engineering-solutions-break-free-tech-trap.md)
-* [The Ultimate Guide to CE Marking for Measuring Instruments]({filename}/ultimate-guide-ce-marking-measuring-instruments.md)
+* [CE Marking for Scientific Instruments: LVD, EMC and the Technical File]({filename}/ce-marking-requirements.md)
 * [From 3D Printing to CNC: When to Upgrade Your Prototype's Mechanical Housing]({filename}/3d-printing-to-cnc.md)
 * [The Role of Automated Telemetry in Iterating Early-Stage Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
 * [From Researcher to Systems Engineer: The Mindset Shift Required for Hardware Commercialization]({filename}/researcher-to-systems-engineer.md)

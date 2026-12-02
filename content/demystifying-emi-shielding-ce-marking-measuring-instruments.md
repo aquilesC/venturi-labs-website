@@ -9,7 +9,7 @@ Summary: EMI shielding for EN 61326-1 compliance: containing digital emissions, 
 
 In the world of precision scientific hardware, electromagnetic interference (EMI) is a uniquely double-edged problem. Standard consumer electronics only need to keep their internal digital switching noise below legal regulatory limits so they do not interfere with nearby radio receivers. A custom analytical instrument, however, frequently houses a high-speed FPGA, switching DC-DC converters, and PWM motor drivers right next to a femtoampere transimpedance amplifier, a photomultiplier tube, or a nanovolt bridge sensor. Consequently, mastering electromagnetic compatibility (EMC) is both a functional prerequisite for measurement accuracy and the toughest technical hurdle in **CE marking for measuring instruments**.
 
-Under the European EMC Directive (2014/30/EU) and its harmonized standard for laboratory equipment, **EN 61326-1**, every instrument must pass two rigorous sets of evaluations: **Emissions** (radiated and conducted noise leaving the apparatus) and **Immunity** (the instrument's ability to maintain specified measurement performance when bombarded by external RF fields, electrostatic discharge, and mains surges). As we noted in [our foundational guide to instrument compliance]({filename}/ultimate-guide-ce-marking-measuring-instruments.md), more than half of all initial test-house failures stem directly from inadequate EMI shielding and grounding architecture.
+Under the European EMC Directive (2014/30/EU) and its harmonized standard for laboratory equipment, **EN 61326-1**, every instrument must pass two rigorous sets of evaluations: **Emissions** (radiated and conducted noise leaving the apparatus) and **Immunity** (the instrument's ability to maintain specified measurement performance when bombarded by external RF fields, electrostatic discharge, and mains surges). As we noted in [our foundational guide to instrument compliance]({filename}/ce-marking-requirements.md), more than half of all initial test-house failures stem directly from inadequate EMI shielding and grounding architecture.
 
 ## Why Academic Enclosures Act as Slot Antennas
 
@@ -41,15 +41,14 @@ Inside the instrument, sensitive analog acquisition boards should be physically 
 
 ## Eliminating EMI Guesswork with the Science Breadboard
 
-Engineering custom Faraday cages, calculating gasket compression tolerances, and debugging common-mode bulkhead emissions from scratch is a major driver when [budgeting the hidden costs of hardware compliance]({filename}/budgeting-hidden-costs-ce-marking-measuring-instruments.md). By adopting [the Science Breadboard architecture]({filename}/breadboard.md), your engineering team starts with a pre-validated, RF-tight extrusion chassis featuring continuous EMI gasketing, isolated analog/digital compartments, and a filtered universal DAQ backplane. You solve **CE marking for measuring instruments** at the structural level before writing a single line of firmware or populating your sensor board.
+Engineering custom Faraday cages, calculating gasket compression tolerances, and debugging common-mode bulkhead emissions from scratch is a major driver when [budgeting the hidden costs of hardware compliance]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md). By adopting [the Science Breadboard architecture]({filename}/breadboard.md), your engineering team starts with a pre-validated, RF-tight extrusion chassis featuring continuous EMI gasketing, isolated analog/digital compartments, and a filtered universal DAQ backplane. You solve **CE marking for measuring instruments** at the structural level before writing a single line of firmware or populating your sensor board.
 
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 
-* [The Ultimate Guide to CE Marking for Measuring Instruments]({filename}/ultimate-guide-ce-marking-measuring-instruments.md)
-* [Budgeting the Hidden Costs of CE Marking for Measuring Instruments]({filename}/budgeting-hidden-costs-ce-marking-measuring-instruments.md)
-* [CE Marking for Measuring Instruments: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
+* [CE Marking for Scientific Instruments: LVD, EMC and the Technical File]({filename}/ce-marking-requirements.md)
+* [CE Marking Cost and Timeline: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
 * [From 3D Printing to CNC: Scaling Hardware Enclosures]({filename}/3d-printing-to-cnc.md)
 * [Standardizing I/O in Scientific Instrumentation]({filename}/standardizing-io.md)
-* [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
+* [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)

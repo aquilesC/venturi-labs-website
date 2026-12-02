@@ -56,5 +56,5 @@ Stop investing grant money into proprietary, unscalable LabVIEW architectures. T
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
-* [Designing UX for Scientists: Moving Beyond Cluttered LabVIEW Interfaces]({filename}ux-for-scientists.md)
+* [Designing UX for Scientists: Moving Beyond Cluttered LabVIEW Interfaces]({filename}/ux-for-scientists.md)
 * [The Engineering Rigor Required in Custom Instrument Prototyping for Big Science]({filename}/engineering-rigor-custom-instrument-prototyping-big-science.md)

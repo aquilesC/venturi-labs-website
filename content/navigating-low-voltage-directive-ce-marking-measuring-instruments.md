@@ -9,7 +9,7 @@ Summary: The Low Voltage Directive and EN 61010-1 for measuring instruments: pro
 
 A common misconception among academic founders is that the European Low Voltage Directive (LVD) 2014/35/EU only applies to high-power industrial machinery, or conversely, that an instrument whose internal electronics operate at 12V or 24V DC is automatically exempt from safety testing. In reality, the LVD covers any electrical equipment designed for use with a voltage rating between 50V and 1000V for alternating current (AC) and between 75V and 1500V for direct current (DC). The moment your analytical instrument plugs into a standard 230V AC European wall outlet—or utilizes internal high-voltage biasing for photomultiplier tubes, piezo actuators, or electrophoresis—navigating the LVD becomes a mandatory pillar of **CE marking for measuring instruments**.
 
-While the directive itself is a high-level legislative text, engineering compliance is proven by testing against its harmonized standard for laboratory hardware: **EN 61010-1** (*Safety requirements for electrical equipment for measurement, control, and laboratory use*). As we outlined in [our comprehensive regulatory engineering guide]({filename}/ultimate-guide-ce-marking-measuring-instruments.md), EN 61010-1 goes beyond electrical shock—evaluating thermal hazards, mechanical stability, spread of fire, optical radiation, and fluid containment under both normal operation and single-fault conditions.
+While the directive itself is a high-level legislative text, engineering compliance is proven by testing against its harmonized standard for laboratory hardware: **EN 61010-1** (*Safety requirements for electrical equipment for measurement, control, and laboratory use*). As we outlined in [our comprehensive regulatory engineering guide]({filename}/ce-marking-requirements.md), EN 61010-1 goes beyond electrical shock—evaluating thermal hazards, mechanical stability, spread of fire, optical radiation, and fluid containment under both normal operation and single-fault conditions.
 
 ## The Philosophy of EN 61010-1: Single-Fault Safety
 
@@ -42,14 +42,13 @@ Inspectors will intentionally stall cooling fans, short-circuit output loads, an
 
 ## Eliminating LVD Complexity Through Architectural Partitioning
 
-The fastest way to reduce the cost and scope of LVD testing—a major factor when [budgeting the hidden costs of compliance]({filename}/budgeting-hidden-costs-ce-marking-measuring-instruments.md)—is to prevent 230V AC mains from ever entering your custom electronics bay. By building on [the Science Breadboard architecture]({filename}/breadboard.md) and adhering to [CE marking requirements for custom laboratory equipment]({filename}/ce-marking-requirements.md), mains voltage is strictly confined to a pre-certified, double-fused power entry compartment that outputs isolated Safety Extra-Low Voltage (SELV) DC rails onto a universal backplane. Your custom sensor boards operate entirely within safe voltage limits, making LVD compliance for **CE marking for measuring instruments** fast, predictable, and failure-proof.
+The fastest way to reduce the cost and scope of LVD testing—a major factor when [budgeting the hidden costs of compliance]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)—is to prevent 230V AC mains from ever entering your custom electronics bay. By building on [the Science Breadboard architecture]({filename}/breadboard.md) and adhering to [CE marking requirements for custom laboratory equipment]({filename}/ce-marking-requirements.md), mains voltage is strictly confined to a pre-certified, double-fused power entry compartment that outputs isolated Safety Extra-Low Voltage (SELV) DC rails onto a universal backplane. Your custom sensor boards operate entirely within safe voltage limits, making LVD compliance for **CE marking for measuring instruments** fast, predictable, and failure-proof.
 
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
 
-* [The Ultimate Guide to CE Marking for Measuring Instruments]({filename}/ultimate-guide-ce-marking-measuring-instruments.md)
-* [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
-* [CE Marking Requirements for Custom Laboratory Equipment and Prototypes]({filename}/ce-marking-requirements.md)
+* [CE Marking for Scientific Instruments: LVD, EMC and the Technical File]({filename}/ce-marking-requirements.md)
+* [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [Thermal Management for Deep Tech: Cooling Niche Optical and Electronic Payloads]({filename}/thermal-management-deep-tech.md)
 * [Creating the Technical File for CE Marking for Measuring Instruments]({filename}/creating-technical-file-ce-marking-measuring-instruments.md)

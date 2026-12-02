@@ -70,8 +70,8 @@ For TTOs whose mandate is to maximize the impact of academic research, the asset
 Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
-* [Licensing vs. Spin-offs: A Strategic Flowchart for TTOs Evaluating Physical Instruments]({filename}licensing-vs-spinoffs.md)
-* [Designing Royalty Structures for Hardware Asset Carve-Outs]({filename}royalty-structures-carve-outs.md)
+* [Licensing vs. Spin-offs: A Strategic Flowchart for TTOs Evaluating Physical Instruments]({filename}/licensing-vs-spinoffs.md)
+* [Designing Royalty Structures for Hardware Asset Carve-Outs]({filename}/royalty-structures-carve-outs.md)
 * [Identifying the Tech Trap in University Spin-offs]({filename}/identifying-tech-trap-university-spin-offs.md)
 * [From Custom Instrument Prototyping for Big Science to Standardized Products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md)
 * [The Status Quo: Why Brilliant Deep Tech IP is Abandoned]({filename}/abandoning-ip.md)

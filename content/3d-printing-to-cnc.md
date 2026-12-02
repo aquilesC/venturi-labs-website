@@ -75,7 +75,7 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 
 ## Related Reading
 
-* [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
+* [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [Supply Chain Resilience for Niche Scientific Instrument Manufacturing]({filename}/supply-chain-resilience-niche-scientific-instrument.md)
 * [Thermal Management for Deep Tech: Cooling Niche Optical and Electronic Payloads]({filename}/thermal-management-deep-tech.md)
 * [Custom Instrument Prototyping for Big Science: Bridging Academia and Fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)

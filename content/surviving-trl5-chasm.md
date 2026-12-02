@@ -23,7 +23,7 @@ The TRL 5 chasm is uniquely lethal for several reasons:
 
 TTOs cannot simply file a patent at TRL 4 and hope a licensee or investor miraculously appears. To successfully commercialize physical technologies, TTOs must actively help researchers navigate the TRL 5 chasm. 
 
-As discussed in our broader guide on [navigating the TRL spectrum]({filename}navigating_trl.md), proactive intervention is essential.
+As discussed in our broader guide on [navigating the TRL spectrum]({filename}/navigating_trl.md), proactive intervention is essential.
 
 **1. Facilitate Transitional Funding:** TTOs must advocate for and manage translational research funds. These are internal or state-backed grants specifically designed to fund the engineering work required to reach TRL 5. Programs like the NSF I-Corps are also critical for validating the commercial need before significant engineering dollars are spent.
 
@@ -36,8 +36,8 @@ Surviving the TRL 5 chasm requires a shift in mindset from scientific exploratio
 Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
-* [The TRL 4 Audit: How TTOs Can Accurately Assess the Commercial Viability of Lab Hardware]({filename}trl-4-audit-tto.md)
+* [The TRL 4 Audit: How TTOs Can Accurately Assess the Commercial Viability of Lab Hardware]({filename}/trl-4-audit-tto.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
 * [Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
-* [CE Marking for Measuring Instruments: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
+* [CE Marking Cost and Timeline: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
 * [The TRL 4 Tech Trap: Why Academic Hardware Dies on the Bench]({filename}/bench-trap.md)

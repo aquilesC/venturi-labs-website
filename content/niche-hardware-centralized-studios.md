@@ -19,7 +19,7 @@ Furthermore, the specific talent required to bridge the gap between an academic 
 
 ## The Centralized Product Studio Model
 
-A centralized product studio approach, such as leveraging [valorization-as-a-service]({filename}valorization-as-a-service.md), offers a highly compelling and capital-efficient solution. By consolidating resources, expertise, and physical infrastructure, a product studio can efficiently productize multiple niche hardware innovations in parallel.
+A centralized product studio approach, such as leveraging [valorization-as-a-service]({filename}/valorization-as-a-service.md), offers a highly compelling and capital-efficient solution. By consolidating resources, expertise, and physical infrastructure, a product studio can efficiently productize multiple niche hardware innovations in parallel.
 
 1. **Economies of Scale in Engineering and Manufacturing**
 A centralized studio can maintain a shared core team of elite mechanical, electrical, and systems engineers, alongside supply chain managers and QA experts. This experienced team can apply their accumulated knowledge and established vendor networks across a diverse portfolio of instruments. This dramatically reduces the time, cost, and friction required to bring each individual product to market. Shared physical infrastructure, such as rapid prototyping facilities, testing equipment, and assembly spaces, further drives down overhead.
@@ -27,7 +27,7 @@ A centralized studio can maintain a shared core team of elite mechanical, electr
 2. **Standardized Productization Frameworks**
 Instead of every spin-off reinventing the wheel, a centralized product studio utilizes standardized, battle-tested frameworks for DFM, CE/FCC regulatory approval, and specialized go-to-market strategies. This systematic approach rigorously de-risks the commercialization process and ensures that academic innovations meet strict industry standards for reliability, safety, and usability.
 
-3. **Bridging the Gap in [Public R&D]({filename}public-rnd.md)**
+3. **Bridging the Gap in [Public R&D]({filename}/public-rnd.md)**
 Centralized studios are uniquely positioned to partner effectively with universities and public research institutes. They can act as an external, highly specialized commercialization engine, allowing brilliant researchers to remain focused on core scientific discovery while the studio handles the grueling complexities of product development, manufacturing, and early-stage sales. This creates a symbiotic relationship that maximizes the output of public research investments.
 
 ## A Sustainable Future for Deep Tech
@@ -40,4 +40,4 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 
 ## Related Reading
 * [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
-* [How the Science Breadboard Accelerates CE Marking for Measuring Instruments]({filename}/science-breadboard-accelerates-ce-marking-measuring-instruments.md)
+* [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)

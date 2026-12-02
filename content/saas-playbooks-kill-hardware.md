@@ -17,7 +17,7 @@ The Lean Startup methodology, with its emphasis on Minimum Viable Products (MVPs
 
 In hardware, "lean" is often a physical impossibility. An MVP for a novel mass spectrometer or an advanced optical sensor isn't something you can throw together in a weekend coding sprint. It requires precision engineering, specialized components, and significant capital expenditure. Iteration cycles in hardware are measured in months or years, not days. 
 
-When a hardware startup attempts to apply the SaaS playbook, they often fall into [the startup trap]({filename}startup_trap.md)—trying to move too fast with a product that isn't physically ready, leading to failed deployments and burned customer relationships. Hardware bugs can't be fixed with an over-the-air update; they require costly product recalls and redesigned manufacturing tooling.
+When a hardware startup attempts to apply the SaaS playbook, they often fall into [the startup trap]({filename}/startup_trap.md)—trying to move too fast with a product that isn't physically ready, leading to failed deployments and burned customer relationships. Hardware bugs can't be fixed with an over-the-air update; they require costly product recalls and redesigned manufacturing tooling.
 
 ## The Misalignment of Venture Capital Expectations
 
@@ -40,5 +40,4 @@ Hardware is hard, but it is also highly defensible once established. By discardi
 Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
-* [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}recurring-revenue-hardware.md)
-* [Recurring Revenue Models for Niche Scientific Instrument Providers]({filename}/recurring-revenue-hardware.md)
+* [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)

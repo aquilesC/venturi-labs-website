@@ -13,7 +13,7 @@ The model: about 20% of each instrument is the novel science from the lab (optic
 ## Guides
 
 - [The economics of commercializing a niche scientific instrument](https://www.venturi-labs.eu/economics-commercializing-niche-scientific-instrument/): unit economics for instruments selling 20 to 50 units a year.
-- [CE marking requirements for laboratory equipment](https://www.venturi-labs.eu/ce-marking-requirements/): LVD and EMC directives, EN 61010 and a certification checklist.
+- [CE marking for scientific instruments](https://www.venturi-labs.eu/ce-marking-requirements/): which directives apply (LVD, EMC, RoHS), EN 61010-1, EN 61326-1 and a certification checklist.
 - [Custom instrument prototyping for Big Science facilities](https://www.venturi-labs.eu/best-practices-custom-instrument-prototyping-big-science/): building reliable, compliant, serviceable instruments for synchrotrons, accelerators and metrology institutes.
 - [Non-dilutive funding for deep-tech hardware in Europe](https://www.venturi-labs.eu/funding-deep-tech-non-dilutive-grants/): NWO Take-off, EIC Accelerator, Eurostars and related grants.
 - [Asset carve-outs vs. spin-offs](https://www.venturi-labs.eu/asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments/): an alternative to spin-offs for tech transfer offices licensing lab instruments.

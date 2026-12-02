@@ -15,7 +15,7 @@ The traditional Silicon Valley expectation of a founder working 100-hour weeks i
 
 When a PI attempts to serve as the full-time CEO of a hardware spin-out, the results are frequently suboptimal. PIs are world-class researchers, optimized for scientific discovery, grant writing, and academic publishing. The skills required to scale a hardware startup—supply chain logistics, venture capital fundraising, ruthless product prioritization, and enterprise sales—are entirely different.
 
-For a deeper dive into team dynamics, see our analysis on [the commercial co-founder myth]({filename}commercial-co-founder-myth.md). When PIs step into the CEO role, the startup often suffers from feature creep, prioritizing scientific novelty over manufacturability and market demand. Furthermore, the university loses a top-tier researcher.
+For a deeper dive into team dynamics, see our analysis on [the commercial co-founder myth]({filename}/commercial-co-founder-myth.md). When PIs step into the CEO role, the startup often suffers from feature creep, prioritizing scientific novelty over manufacturability and market demand. Furthermore, the university loses a top-tier researcher.
 
 ## Engineering the Fractional Founder Model
 

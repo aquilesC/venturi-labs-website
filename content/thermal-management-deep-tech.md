@@ -64,7 +64,7 @@ In vacuum there is no convection. Heat leaves components only by conduction thro
 
 ## Safety and Compliance
 
-Thermal design also feeds into CE marking. Under EN 61010-1, accessible surfaces must stay within temperature limits in normal use and under single-fault conditions, and components must stay within their ratings. Plan thermal testing as part of [CE marking]({filename}/ultimate-guide-ce-marking-measuring-instruments.md) rather than discovering hot surfaces at the test house, and check that fans, filters and vents do not compromise EMC shielding.
+Thermal design also feeds into CE marking. Under EN 61010-1, accessible surfaces must stay within temperature limits in normal use and under single-fault conditions, and components must stay within their ratings. Plan thermal testing as part of [CE marking]({filename}/ce-marking-requirements.md) rather than discovering hot surfaces at the test house, and check that fans, filters and vents do not compromise EMC shielding.
 
 ## Simulate Early, Measure Always
 
@@ -74,7 +74,7 @@ On a shared instrument platform, much of this work, such as chassis airflow, pow
 
 ## Related Reading
 
-* [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
-* [The Ultimate Guide to CE Marking for Measuring Instruments]({filename}/ultimate-guide-ce-marking-measuring-instruments.md)
+* [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
+* [CE Marking for Scientific Instruments: LVD, EMC and the Technical File]({filename}/ce-marking-requirements.md)
 * [The Role of Automated Telemetry in Iterating Early-Stage Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
 * [The Engineering Rigor Required in Custom Instrument Prototyping for Big Science]({filename}/engineering-rigor-custom-instrument-prototyping-big-science.md)

@@ -13,13 +13,13 @@ For deep tech spin-offs and academic teams, assembling the Technical File is oft
 
 ## Why Academic Documentation Fails Regulatory Audits
 
-In a university laboratory, documentation typically consists of a PhD thesis chapter, a folder of unversioned KiCad or Altium schematics on a shared drive, and a spreadsheet of distributor part numbers. As we noted in [why academic spin-offs fail at hardware compliance]({filename}/why-academic-spin-offs-fail-ce-marking-measuring-instruments.md), this informal record-keeping collapses under regulatory scrutiny.
+In a university laboratory, documentation typically consists of a PhD thesis chapter, a folder of unversioned KiCad or Altium schematics on a shared drive, and a spreadsheet of distributor part numbers. As we noted in [why academic spin-offs fail at hardware compliance]({filename}/ce-marking-requirements.md), this informal record-keeping collapses under regulatory scrutiny.
 
-An auditor inspecting your file is looking for deterministic traceability: proof that the exact physical unit shipped to a customer in Munich is electrically, mechanically, and materially identical to the golden unit that passed EN 61010-1 and EN 61326-1 testing. As highlighted in [budgeting the hidden costs of regulatory certification]({filename}/budgeting-hidden-costs-ce-marking-measuring-instruments.md), retroactively reconstructing this documentation after the hardware is built consumes hundreds of expensive engineering hours.
+An auditor inspecting your file is looking for deterministic traceability: proof that the exact physical unit shipped to a customer in Munich is electrically, mechanically, and materially identical to the golden unit that passed EN 61010-1 and EN 61326-1 testing. As highlighted in [budgeting the hidden costs of regulatory certification]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md), retroactively reconstructing this documentation after the hardware is built consumes hundreds of expensive engineering hours.
 
 ## The Six Mandatory Pillars of the Technical File for CE Marking for Measuring Instruments
 
-To satisfy all directives outlined in [our comprehensive guide to instrument certification]({filename}/ultimate-guide-ce-marking-measuring-instruments.md), your Technical Construction File must be structured into six auditable sections:
+To satisfy all directives outlined in [our comprehensive guide to instrument certification]({filename}/ce-marking-requirements.md), your Technical Construction File must be structured into six auditable sections:
 
 ### 1. System Description, Intended Use, and Architectural Drawings
 
@@ -53,8 +53,7 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 
 ## Related Reading
 
-* [The Ultimate Guide to CE Marking for Measuring Instruments]({filename}/ultimate-guide-ce-marking-measuring-instruments.md)
+* [CE Marking for Scientific Instruments: LVD, EMC and the Technical File]({filename}/ce-marking-requirements.md)
 * [CE Marking for Measuring Instruments: Navigating the Low Voltage Directive]({filename}/navigating-low-voltage-directive-ce-marking-measuring-instruments.md)
-* [The Role of Modular Chassis Design in CE Marking for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
-* [Why Academic Spin-Offs Fail at CE Marking for Measuring Instruments]({filename}/why-academic-spin-offs-fail-ce-marking-measuring-instruments.md)
+* [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [Supply Chain Resilience for Niche Scientific Instruments]({filename}/supply-chain-resilience-niche-scientific-instrument.md)

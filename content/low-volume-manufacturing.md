@@ -47,6 +47,5 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 
 ## Related Reading
 * [Supply Chain Resilience for Low-Volume Instruments: Sourcing Components When You Only Need 50 Units]({filename}/supply-chain-resilience-niche-scientific-instrument.md)
-* [The Micro-Cluster Effect: Fostering Regional Deep Tech Manufacturing Networks]({filename}micro-cluster-manufacturing.md)
-* [Supply Chain Resilience for Niche Scientific Instrument Manufacturing]({filename}/supply-chain-resilience-niche-scientific-instrument.md)
+* [The Micro-Cluster Effect: Fostering Regional Deep Tech Manufacturing Networks]({filename}/micro-cluster-manufacturing.md)
 - [Sustainable Deep Tech: Designing Niche Lab Instruments for the Circular Economy]({filename}/sustainable-deep-tech-circular-economy.md)

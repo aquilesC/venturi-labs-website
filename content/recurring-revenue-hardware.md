@@ -9,7 +9,7 @@ Summary: Recurring revenue models for scientific instruments: consumables, servi
 
 For hardware startups, particularly those building scientific instruments and deep tech tools, the traditional business model is highly transactional: you build a box, you sell the box, and you move on to the next customer. While this capital equipment (CapEx) model can generate significant upfront revenue, it creates a punishing "lumpy" cash flow. Every quarter, the sales team starts at zero. 
 
-Investors hate lumpy revenue. They love the predictable, compounding nature of Software as a Service (SaaS). However, simply forcing a SaaS model onto hardware doesn't work. As we've noted before, [SaaS playbooks]({filename}saas-playbooks-kill-hardware.md) can actually kill hardware companies if applied blindly. The goal is not to become a software company, but to engineer recurring revenue streams native to the physical reality of your product.
+Investors hate lumpy revenue. They love the predictable, compounding nature of Software as a Service (SaaS). However, simply forcing a SaaS model onto hardware doesn't work. As we've noted before, [SaaS playbooks]({filename}/saas-playbooks-kill-hardware.md) can actually kill hardware companies if applied blindly. The goal is not to become a software company, but to engineer recurring revenue streams native to the physical reality of your product.
 
 ## The Razor and Blades Model: Consumables
 
