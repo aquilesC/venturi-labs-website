@@ -74,9 +74,9 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 
 ## Related Reading
 
-* [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
+* [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Asset Carve-Outs vs. Spin-offs: A Better Way to License Lab Instruments]({filename}/asset-carveout-vs-spinoff.md)
 * [Why Software-as-a-Service (SaaS) Playbooks Will Kill Your Hardware Spin-off]({filename}/saas-playbooks-kill-hardware.md)
 * [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [Capital Efficient Hardware Startups: Building High-Tech Clusters Without Venture Capital]({filename}/capital-efficient-hardware-startups.md)
-* [Distributors vs. Direct Sales: Go-to-Market Strategies for Low-Volume Lab Tools]({filename}/distributors-vs-direct-sales.md)
+* [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)

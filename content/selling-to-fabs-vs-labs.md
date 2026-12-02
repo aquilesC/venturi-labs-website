@@ -47,7 +47,6 @@ Selling to labs builds your initial technology validation; selling to fabs build
 See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
-* [Direct Sales Strategies for Your First Niche Scientific Instrument]({filename}/direct-sales-strategies-niche-scientific-instrument.md)
+* [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)
 * [Avoiding the Tech Trap: A Customer Discovery Guide for Hardware Founders]({filename}/avoiding-tech-trap-customer-discovery-guide-hardware.md)
 * [Custom Instrument Prototyping for Big Science: Bridging Academia and Fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)
-* [Distributors vs. Direct Sales: Go-to-Market Strategies for Low-Volume Lab Tools]({filename}/distributors-vs-direct-sales.md)

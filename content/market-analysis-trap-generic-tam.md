@@ -25,7 +25,7 @@ Top-down analysis fails because it ignores segmentation and unit economics. The 
 
 ## The Deep Tech Hardware Reality
 
-For physical deep tech, the reality is that the market is often [niche, low-volume, and high-margin]({filename}/low-volume-monetization.md). You might only [sell 30 units a year]({filename}/how-to-price-niche-scientific-instrument.md) to [specialized research institutes or advanced fabs]({filename}/selling-to-fabs-vs-labs.md). At a premium price point, that creates a highly profitable, defensible business—but it is completely obscured by an inflated, generic TAM designed to mimic [software hyper-growth]({filename}/saas-playbooks-kill-hardware.md).
+For physical deep tech, the reality is that the market is often [niche, low-volume, and high-margin]({filename}/economics-commercializing-niche-scientific-instrument.md). You might only [sell 30 units a year]({filename}/how-to-price-niche-scientific-instrument.md) to [specialized research institutes or advanced fabs]({filename}/selling-to-fabs-vs-labs.md). At a premium price point, that creates a highly profitable, defensible business—but it is completely obscured by an inflated, generic TAM designed to mimic [software hyper-growth]({filename}/saas-playbooks-kill-hardware.md).
 
 ## How to Build a Bottom-Up Market Analysis
 

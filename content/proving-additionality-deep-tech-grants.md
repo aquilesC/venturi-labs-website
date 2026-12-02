@@ -25,7 +25,7 @@ To win a [deep tech hardware grant]({filename}/eic-accelerator-deep-tech.md), yo
 
 ## The Deep Tech Hardware Mismatch
 
-For researchers building [low-volume, niche scientific instruments]({filename}/low-volume-monetization.md), proving non-bankability is actually your biggest structural advantage. You must weave the economic reality of the ["Platform Tax"]({filename}/budgeting.md) into your grant narrative. 
+For researchers building [low-volume, niche scientific instruments]({filename}/economics-commercializing-niche-scientific-instrument.md), proving non-bankability is actually your biggest structural advantage. You must weave the economic reality of the ["Platform Tax"]({filename}/budgeting.md) into your grant narrative. 
 
 Evaluators understand that private investors demand hyper-growth and early, [massive Total Addressable Markets (TAMs)]({filename}/market-analysis-trap-generic-tam.md). You must explicitly detail why your hardware fundamentally misaligns with [VC economics]({filename}/startup_trap.md) during the TRL 4-to-7 phase:
 

@@ -5,7 +5,8 @@ Tags: SaaS, Recurring Revenue, Business Model, Hardware
 CTA_Target: PI, TTO
 slug: recurring-revenue-hardware
 Date: 2026-10-04
-Summary: Recurring revenue models for scientific instruments: consumables, service contracts, software and data subscriptions, and equipment-as-a-service.
+Modified: 2026-12-02
+Summary: Recurring revenue for scientific instruments: consumables, service contracts, software subscriptions, equipment-as-a-service and funding upkeep after a grant.
 
 For hardware startups, particularly those building scientific instruments and deep tech tools, the traditional business model is highly transactional: you build a box, you sell the box, and you move on to the next customer. While this capital equipment (CapEx) model can generate significant upfront revenue, it creates a punishing "lumpy" cash flow. Every quarter, the sales team starts at zero. 
 
@@ -25,7 +26,7 @@ In the scientific and industrial world, downtime is disastrous. A broken mass sp
 
 This creates a massive opportunity for Service Level Agreements (SLAs) and extended warranties. Typically, instruments come with a one-year warranty. After that, companies can offer service contracts priced at 10% to 15% of the instrument's capital cost per year. 
 
-To make this highly profitable, the instrument must be designed for serviceability. Implement remote diagnostics so your engineers can identify issues before rolling a truck. Use modular components that can be hot-swapped by the user rather than requiring a field service engineer. A well-run service division can operate at 60-70% gross margins, providing a critical baseline of predictable revenue.
+To make this highly profitable, the instrument must be designed for serviceability. Implement remote diagnostics so your engineers can identify issues before rolling a truck. Use modular components that can be hot-swapped by the user rather than requiring a field service engineer. A well-run service operation can earn high gross margins and provides a baseline of predictable revenue.
 
 ## Software and Data Subscriptions
 
@@ -44,6 +45,17 @@ This eliminates the massive CapEx barrier for customers, allowing them to fund t
 
 For early-stage deep tech companies, full EaaS is often too risky. However, offering a lease-to-own program or partnering with specialized equipment financiers can provide similar benefits to the customer while protecting the startup's balance sheet.
 
+## Funding Instruments After the Grant
+
+Recurring revenue matters before there is a company, too. Many academic instruments stall after the grant that built them ends: components drift out of calibration, parts go obsolete, and the PhD student who built the setup moves on. Without a maintenance budget, a prototype degrades into an unusable artefact and the original grant investment is lost. The same revenue models above have academic counterparts that can carry an instrument through that phase:
+
+* **Core facility or shared-instrument fees.** Turning the instrument into a shared resource and charging internal and external users per hour or per sample funds upkeep, but only if the setup is robust enough for high uptime and non-expert users.
+* **Paid industrial access.** Companies often prefer paying for measurement time or a joint project over building their own instrument. Service agreements and pilot projects fund maintenance and are an early signal of commercial demand.
+* **Translational grants.** Follow-on funding that targets de-risking and scaling rewards projects with a clear [impact pathway]({filename}/write-horizon-impact.md); see the [guide to non-dilutive funding]({filename}/funding-deep-tech-non-dilutive-grants.md).
+* **Licensing or productization.** When demand outlasts what a lab can support, a commercial partner takes over manufacturing, support and improvement, and the lab receives royalties instead of carrying the maintenance burden. See [asset carve-outs vs. spin-offs]({filename}/asset-carveout-vs-spinoff.md).
+
+In all cases, plan for maintenance before the grant ends: documentation, standard operating procedures and a list of critical spares are what make any of these routes possible.
+
 ## Conclusion
 
 Hardware is hard, but it doesn't have to be financially fragile. By architecting your instrument—from day one—to incorporate consumables, premium software tiers, and robust service contracts, you can build a resilient, high-margin business that commands software-like valuations while delivering undeniable physical value to the lab.
@@ -53,5 +65,5 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 ## Related Reading
 
 * [How to Price a Niche Scientific Instrument for Low-Volume Markets]({filename}/how-to-price-niche-scientific-instrument.md)
-* [Beyond the Initial Grant: How to Fund the Ongoing Maintenance Phase of a Deep Tech Instrument]({filename}/funding-maintenance-phase.md)
+* [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Sustainable Deep Tech: Designing Niche Lab Instruments for the Circular Economy]({filename}/sustainable-deep-tech-circular-economy.md)

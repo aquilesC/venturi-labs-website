@@ -35,7 +35,7 @@ To operate seamlessly across both air-gapped beamline VLANs and remote diagnosti
 
 ## Turning Telemetry into Long-Term Commercial Value
 
-Embedding comprehensive telemetry during custom instrument prototyping for big science pays massive dividends long after initial commissioning. First, it lets engineers diagnose most faults remotely, avoiding emergency field-service trips during warranty periods, protecting your cash flow as you [funding-plan the maintenance phase]({filename}/funding-maintenance-phase.md). Second, when you later transition [from Big Science prototypes to standardized catalog products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md) and pitch to [industrial semiconductor fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md), you possess thousands of hours of empirical Mean Time Between Failures (MTBF) and thermal drift data—proving your hardware is ready for 24/7 industrial production.
+Embedding comprehensive telemetry during custom instrument prototyping for big science pays massive dividends long after initial commissioning. First, it lets engineers diagnose most faults remotely, avoiding emergency field-service trips during warranty periods, protecting your cash flow as you [funding-plan the maintenance phase]({filename}/recurring-revenue-hardware.md). Second, when you later transition [from Big Science prototypes to standardized catalog products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md) and pitch to [industrial semiconductor fabs]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md), you possess thousands of hours of empirical Mean Time Between Failures (MTBF) and thermal drift data—proving your hardware is ready for 24/7 industrial production.
 
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
@@ -43,5 +43,5 @@ Explore how our [Science Breadboard & modular engineering platform]({filename}/p
 * [The Role of Automated Telemetry in Iterating Early-Stage Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
 * [The Engineering Rigor Required for Big Science Hardware]({filename}/engineering-rigor-custom-instrument-prototyping-big-science.md)
 * [From Big Science Prototypes to Standardized Catalog Products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md)
-* [Funding the Maintenance Phase: The Hidden Cost of Deployed Hardware]({filename}/funding-maintenance-phase.md)
+* [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)
 * [Best Practices for Big Science Facility Instrument Prototyping]({filename}/best-practices-custom-instrument-prototyping-big-science.md)

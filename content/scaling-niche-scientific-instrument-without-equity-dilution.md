@@ -30,7 +30,7 @@ Once your engineering budget is focused strictly on hardening the 20% proprietar
 
 ## Stage 3: Customer-Funded NRE and Advance Deposit Financing
 
-The final bridge to self-sustaining scale is turning your [first five direct-sales customers]({filename}/direct-sales-strategies-niche-scientific-instrument.md) into your working-capital partners. In specialized B2B and academic instrumentation, buyers regularly pay milestone deposits for long-lead equipment when the transaction is structured professionally.
+The final bridge to self-sustaining scale is turning your [first five direct-sales customers]({filename}/distributors-vs-direct-sales.md) into your working-capital partners. In specialized B2B and academic instrumentation, buyers regularly pay milestone deposits for long-lead equipment when the transaction is structured professionally.
 
 When you price your niche scientific instrument with a healthy 65%+ gross margin ([as outlined in our low-volume pricing framework]({filename}/how-to-price-niche-scientific-instrument.md)), a standard commercial purchase order can be structured on **40 / 40 / 20 payment terms**:
 
@@ -48,4 +48,4 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 * [How to Write Grant Work Packages That Score as a Real Execution Plan]({filename}/writing-grant-work-packages-execution-plan.md)
 * [Outsourcing in Deep Tech Grants: Turning Subcontracting into an Unfair Advantage]({filename}/outsourcing-deep-tech-grants.md)
 * [The Asset Carve-Out Model for Niche Scientific Instrument IP]({filename}/asset-carveout-vs-spinoff.md)
-* [Direct Sales Strategies for Your First Niche Scientific Instrument]({filename}/direct-sales-strategies-niche-scientific-instrument.md)
+* [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)

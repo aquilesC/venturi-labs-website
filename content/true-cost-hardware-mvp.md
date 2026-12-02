@@ -34,6 +34,6 @@ For a deeper dive into structuring these early-stage finances, reviewing the pri
 Learn how Venturi Labs helps Principal Investigators [commercialize lab instruments without launching a startup]({filename}/pages/researchers.md).
 
 ## Related Reading
-* [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
+* [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [CE Marking Cost and Timeline: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
 * [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md)

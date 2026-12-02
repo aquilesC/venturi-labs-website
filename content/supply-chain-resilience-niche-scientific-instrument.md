@@ -31,7 +31,7 @@ Your experimental application logic and Python/PyQt graphical user interface sho
 If Vendor A suddenly quotes a 32-week lead time on a precision syringe pump or motion stage, your engineers should be able to bolt in Vendor B's alternative, write a 150-line Python driver wrapper conforming to your abstract interface class, and run the automated validation suite in an afternoon without touching a single line of GUI or measurement state-machine code.
 
 ### 2. Standardize the 80% Infrastructure Across Multiple Product Lines
-When a standalone spin-off builds only one instrument at 20 units a year, its purchasing volume is tiny. By contrast, when multiple instruments share the same pre-certified power distribution boards, interlock controllers, and DAQ carrier cards through a [centralized hardware studio]({filename}/niche-hardware-centralized-studios.md), component volumes aggregate across projects. Furthermore, you can afford to hold strategic buffer stock of critical silicon (FPGAs, precision DACs, low-noise op-amps) because those exact reels feed five different instrument families.
+When a standalone spin-off builds only one instrument at 20 units a year, its purchasing volume is tiny. By contrast, when multiple instruments share the same pre-certified power distribution boards, interlock controllers, and DAQ carrier cards through a [centralized hardware studio]({filename}/economics-commercializing-niche-scientific-instrument.md), component volumes aggregate across projects. Furthermore, you can afford to hold strategic buffer stock of critical silicon (FPGAs, precision DACs, low-noise op-amps) because those exact reels feed five different instrument families.
 
 ### 3. Cultivate a Regional Micro-Cluster for the 20% Custom Mechanics
 For custom vacuum chambers, optomechanical flexure mounts, and precision enclosures, shipping designs to overseas mass-production factories results in endless communication delays and quality rejections on 10-piece batches. Partnering with a regional [micro-cluster manufacturing]({filename}/micro-cluster-manufacturing.md) ecosystem allows your mechanical engineers to walk onto the CNC shop floor, review GD&T tolerances directly with the machinist, and receive anodized, metrology-verified parts in days rather than months.
@@ -47,7 +47,7 @@ Before freezing the design of a niche scientific instrument for commercial relea
 Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) accelerates scientific instrument development.
 
 ## Related Reading
-* [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
+* [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Designing a Hardware Abstraction Layer (HAL) for Scientific Instruments]({filename}/hardware-abstraction-layer.md)
 * [Micro-Cluster Manufacturing: Why Local Precision Beats Overseas Scale]({filename}/micro-cluster-manufacturing.md)
 * [The Science Breadboard: Compounding Engineering for Scientific Hardware]({filename}/breadboard.md)

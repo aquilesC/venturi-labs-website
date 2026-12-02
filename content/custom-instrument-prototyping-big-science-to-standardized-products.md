@@ -38,7 +38,7 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 
 ## Related Reading
 * [The 1-Year Sprint: Taking a Prototype to a Commercial Product]({filename}/1-year-sprint.md)
-* [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
+* [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Low-Volume Manufacturing for Scientific Hardware: Bridging the Gap]({filename}/low-volume-manufacturing.md)
 * [Managing IP in Big Science Hardware Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)
 * [Bridging Academia and Fabs via Big Science Hardware]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)

@@ -48,5 +48,5 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 * [Best Practices for Big Science Facility Instrument Prototyping]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
 * [Bridging Academia and Fabs via Big Science Hardware]({filename}/custom-instrument-prototyping-big-science-bridging-academia-fabs.md)
 * [Pricing Niche Hardware: Why Cost-Plus Will Bankrupt Your Spin-Off]({filename}/how-to-price-niche-scientific-instrument.md)
-* [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
+* [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Managing the Supply Chain for Low-Volume Scientific Hardware]({filename}/supply-chain-resilience-niche-scientific-instrument.md)

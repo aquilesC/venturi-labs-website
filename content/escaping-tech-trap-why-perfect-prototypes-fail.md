@@ -53,5 +53,5 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 * [The Startup Trap: Why Forcing Spin-offs Kills Deep Tech]({filename}/startup_trap.md)
 * [The Science Breadboard: Standardizing the 80% Infrastructure]({filename}/breadboard.md)
 * [Selling to Fabs vs. Labs: Bridging the Industrial Reliability Gap]({filename}/selling-to-fabs-vs-labs.md)
-* [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
+* [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md)

@@ -44,6 +44,6 @@ By embracing the Valorisation-as-a-Service framework, TTOs can eliminate the fri
 Discover our [Valorisation-as-a-Service model for university Tech Transfer Offices]({filename}/pages/universities.md).
 
 ## Related Reading
-* [Hardware is Hard, But Niche Hardware is Harder: Why We Need Centralized Product Studios]({filename}/niche-hardware-centralized-studios.md)
+* [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [From Custom Instrument Prototyping for Big Science to Standardized Products]({filename}/custom-instrument-prototyping-big-science-to-standardized-products.md)
 * [4TU Deal Terms vs. Asset Carve-Outs: Licensing Niche Instrument IP]({filename}/4TU-deals.md)

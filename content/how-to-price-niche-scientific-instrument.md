@@ -42,10 +42,10 @@ Never apologize for the price of a niche scientific instrument that solves an ot
 See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
 ## Related Reading
-* [The Economics of Commercializing a Niche Scientific Instrument]({filename}/economics-commercializing-niche-scientific-instrument.md)
+* [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
 * [Budgeting for Hardware Valorisation: Navigating the "Platform Tax"]({filename}/budgeting.md)
 * [Securing Your First 5 Customers in Deep Tech Hardware]({filename}/securing-first-5-customers.md)
 * [Selling to Fabs vs. Labs: Navigating Industrial vs. Academic Procurement]({filename}/selling-to-fabs-vs-labs.md)
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)
 * [Market Sizing for a Niche Scientific Instrument: Forget the Generic TAM]({filename}/market-analysis-trap-generic-tam.md)
-* [Distributors vs. Direct Sales: Go-to-Market Strategies for Low-Volume Lab Tools]({filename}/distributors-vs-direct-sales.md)
+* [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)

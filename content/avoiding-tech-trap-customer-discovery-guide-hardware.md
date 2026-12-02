@@ -36,7 +36,7 @@ The ultimate goal of hardware customer discovery is not to expand your engineeri
 
 In nine out of ten deep tech discovery sprints, founders discover that their existing TRL 4 physics payload is already more than sensitive enough to solve a hair-on-fire industrial bottleneck, provided it is packaged in a reliable, easy-to-use system. What the customer actually needs is not another year of optical alignment on the university bench; they need a turnkey instrument with an intuitive [UX for scientists]({filename}/ux-for-scientists.md) and rock-solid uptime.
 
-By combining disciplined workflow discovery with the **Venturi Core** [Science Breadboard]({filename}/breadboard.md), you immediately act on what the market tells you. You freeze the 20% novel science module at its validated baseline, mount it onto our pre-engineered 80% electronics and software infrastructure, and execute [direct sales strategies for a niche scientific instrument]({filename}/direct-sales-strategies-niche-scientific-instrument.md) with a field-ready unit—bypassing the tech trap entirely.
+By combining disciplined workflow discovery with the **Venturi Core** [Science Breadboard]({filename}/breadboard.md), you immediately act on what the market tells you. You freeze the 20% novel science module at its validated baseline, mount it onto our pre-engineered 80% electronics and software infrastructure, and execute [direct sales strategies for a niche scientific instrument]({filename}/distributors-vs-direct-sales.md) with a field-ready unit—bypassing the tech trap entirely.
 
 See how Venturi Labs partners with TTOs and labs as an [alternative to university hardware spin-offs]({filename}/pages/universities.md).
 
@@ -44,6 +44,6 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 
 * [Securing Your First 5 Customers in Deep Tech Hardware]({filename}/securing-first-5-customers.md)
 * [Selling to Fabs vs. Labs: Bridging the Industrial Reliability Gap]({filename}/selling-to-fabs-vs-labs.md)
-* [Direct Sales Strategies for a Niche Scientific Instrument]({filename}/direct-sales-strategies-niche-scientific-instrument.md)
+* [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)
 * [Escaping the Tech Trap: Why Perfect Prototypes Fail in the Market]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md)
 * [The Deep Tech Trap: Over-Engineering Before Customer Validation]({filename}/deep-tech-trap-over-engineering-before-validation.md)

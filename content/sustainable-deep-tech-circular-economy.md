@@ -54,7 +54,7 @@ Circular design works best when the business model rewards it:
 * **Upgrade programmes** let customers move to new capabilities without replacing the whole system.
 * **Take-back and refurbishment** turn returned units into demonstration, rental or refurbished systems, and simplify your WEEE obligations.
 
-These models also help fund the long tail of support that niche instruments require, a challenge we discuss in [Funding the Maintenance Phase]({filename}/funding-maintenance-phase.md).
+These models also help fund the long tail of support that niche instruments require, a challenge we discuss in [funding upkeep after the grant]({filename}/recurring-revenue-hardware.md).
 
 ## Start With a Few Decisions
 
@@ -74,5 +74,4 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 
 * [Design for CE Compliance: Modular Chassis for Measuring Instruments]({filename}/modular-chassis-design-ce-marking-measuring-instruments.md)
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)
-* [Beyond the Initial Grant: How to Fund the Ongoing Maintenance Phase of a Deep Tech Instrument]({filename}/funding-maintenance-phase.md)
 * [Standardizing I/O: Why Bespoke Connectors Kill Hardware Margins]({filename}/standardizing-io.md)

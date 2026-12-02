@@ -97,7 +97,7 @@ This program supports research teams from German universities and research insti
 
 ## Planning Beyond the Grant
 
-While non-dilutive grants provide indispensable upfront capital, founders must plan early for what comes next. Grants fund development milestones, but they do not automatically cover the lifecycle and operational expenses required to sustain deployed scientific hardware. For a roadmap on creating sustainable post-grant business models, read our guide on [Funding the Ongoing Maintenance Phase of Deep Tech Instruments]({filename}/funding-maintenance-phase.md).
+While non-dilutive grants provide indispensable upfront capital, founders must plan early for what comes next. Grants fund development milestones, but they do not automatically cover the lifecycle and operational expenses required to sustain deployed scientific hardware. For a roadmap on creating sustainable post-grant business models, read our guide on [Funding the Ongoing Maintenance Phase of Deep Tech Instruments]({filename}/recurring-revenue-hardware.md).
 
 Additionally, if you are considering hiring an agency to navigate this complex application landscape, read our strategic breakdown on [Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process]({filename}/outsourcing-deep-tech-grants.md).
 
