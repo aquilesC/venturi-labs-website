@@ -6,7 +6,7 @@ CTA_Target: PI
 slug: managing-horizon-europe-consortia
 Date: 2026-10-04
 Modified: 2026-12-02
-Summary: Managing Horizon Europe consortia for hardware: aligning academic and industrial partners on IP, timelines and productization from the proposal onward.
+Summary: Managing Horizon Europe consortia for hardware: aligning academic, industrial and facility partners on IP, interfaces and productization from the proposal on.
 
 Horizon Europe collaborative projects bring universities, research organizations and companies together for three to four years on a shared work plan. For a project that ends in physical hardware, such as a new detector, a metrology module or a pilot instrument, the consortium is both the main asset and the main risk. Partners with different incentives have to deliver interlocking pieces of a machine on a fixed budget and timeline.
 
@@ -46,7 +46,21 @@ The most effective hardware consortia organize work packages around **interfaces
 3. **Put an integration milestone in the first half of the project.** A rough end-to-end system early exposes integration problems while there is still time and budget to fix them.
 4. **Plan verification as real work.** Factory and site acceptance tests, safety and EMC pre-compliance, and documentation all take months, so give them their own tasks and resources.
 
-These are standard [systems engineering practices]({filename}/escaping-tech-trap-why-perfect-prototypes-fail.md), and evaluators recognize them. [Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md) covers how to present them in the proposal.
+These are standard [systems engineering practices]({filename}/systems-engineer-day-one.md), and evaluators recognize them. [Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md) covers how to present them in the proposal.
+
+## Consortia That Deliver to a Big Science Facility
+
+Research-infrastructure calls, EIC Pathfinder and Transition projects and many national consortia (NWO, BMBF) follow the same pattern: academic groups invent the sensing method, a facility such as a synchrotron, high-field magnet lab or metrology institute acts as the validation site, and an SME handles engineering and exploitation. Without an interface-first plan, these projects often end with an unserviceable demonstrator in a beamline storeroom.
+
+The typical failure is predictable. For thirty months, one partner builds the optical head, another the reconstruction software, a third the vacuum stage, each with its own software framework, power supplies and cabling. At the integration work package the problems surface together: flanges don't mate without adapter plates, a LabVIEW control program can't talk to a Python pipeline or to the facility's EPICS or TANGO network, and the facility safety officer won't let the combined apparatus onto mains power because it doesn't meet [EN 61010 and CE requirements]({filename}/ce-marking-requirements.md). By the time it is patched together, the beamtime window has passed.
+
+Three provisions prevent this:
+
+1. **A binding interface control document by around month 3**, before partners order hardware: mechanical and electrical standards, [standard I/O connectors]({filename}/standardizing-io.md), thermal budgets, and a common [hardware abstraction layer]({filename}/hardware-abstraction-layer.md) that every partner writes drivers against from the start.
+2. **Engineering and compliance in the budget.** Academic budgets routinely leave out enclosures, EMC shielding and safety review. Give them their own work package and resources so the instrument passes the facility's safety review on the first inspection; see [Big Science prototyping best practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md).
+3. **IP partitioned for exploitation.** Adapt the consortium agreement so the reusable platform and the product design can be licensed to whoever will commercialize the instrument; see [managing IP in Big Science collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md).
+
+Evaluators are sceptical of "a PhD student will build a prototype and start a company". A methodology that shows these provisions, plus a named partner able to industrialize the result, makes the path from TRL 3 to TRL 7 credible.
 
 ## Coordination and Governance
 
@@ -68,9 +82,8 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 ## Related Reading
 
 * [Demystifying the Execution Plan: Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md)
-* [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
+* [Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [How to Write the Horizon Europe Impact Pathway Section for Hardware Projects]({filename}/write-horizon-impact.md)
-* [Grant Consortiums and Custom Instrument Prototyping for Big Science]({filename}/grant-consortiums-custom-instrument-prototyping-big-science.md)
+* [Custom Instrument Prototyping for Big Science: Best Practices]({filename}/best-practices-custom-instrument-prototyping-big-science.md)
 * [Managing IP in Custom Instrument Prototyping for Big Science Collaborations]({filename}/managing-ip-custom-instrument-prototyping-big-science.md)
 * [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}/eic-accelerator-deep-tech.md)
-* [Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md)

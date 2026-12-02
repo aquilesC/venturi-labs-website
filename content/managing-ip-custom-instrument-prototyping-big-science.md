@@ -43,4 +43,4 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 * [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Structuring Royalties in Deep Tech Hardware Carve-Outs]({filename}/royalty-structures-carve-outs.md)
 * [Navigating Procurement Cycles in Custom Instrument Prototyping for Big Science]({filename}/navigating-procurement-cycles-custom-instrument-prototyping-big-science.md)
-* [Grant Consortiums and Custom Instrument Prototyping for Big Science]({filename}/grant-consortiums-custom-instrument-prototyping-big-science.md)
+* [Managing Horizon Europe Consortia for Hardware Projects]({filename}/managing-horizon-europe-consortia.md)

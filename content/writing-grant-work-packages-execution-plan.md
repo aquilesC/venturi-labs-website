@@ -9,7 +9,7 @@ Summary: How to structure the implementation section of EIC Accelerator and Hori
 
 When evaluating a deep tech grant—such as the [EIC Accelerator]({filename}/eic-accelerator-deep-tech.md) or a [Horizon Europe collaborative project]({filename}/managing-horizon-europe-consortia.md)—juries apply a brutal heuristic: *Brilliant science is common; brilliant execution is rare.*
 
-You can have a watertight "Excellence" section that outlines a Nobel-caliber breakthrough in nanoparticle synthesis, and an ["Impact" section]({filename}/write-horizon-impact.md) boasting a [highly defensible bottom-up market]({filename}/market-analysis-trap-generic-tam.md). But if your "Implementation" section—the third of the [four universal grant pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)—looks like a disorganized academic wish-list, the jury will reject the proposal. They are looking for industrial operational maturity.
+You can have a watertight "Excellence" section that outlines a Nobel-caliber breakthrough in nanoparticle synthesis, and an ["Impact" section]({filename}/write-horizon-impact.md) boasting a [highly defensible bottom-up market]({filename}/market-analysis-trap-generic-tam.md). But if your "Implementation" section—the third of the [four universal grant pillars]({filename}/funding-deep-tech-non-dilutive-grants.md)—looks like a disorganized academic wish-list, the jury will reject the proposal. They are looking for industrial operational maturity.
 
 The Implementation section is the structural backbone of your project. Once the Grant Agreement is signed, this section transforms from a proposal into a legally binding contract (often Annex 1, the "Description of Action"). Here is a tactical guide to structuring your Work Packages (WPs), milestones, and risk-mitigation matrices to prove your team can actually deliver the hardware.
 
@@ -28,7 +28,7 @@ For [low-volume, niche scientific hardware]({filename}/low-volume-manufacturing.
 
 *   **WP 1: Core Hardware Optimization (The Payload):** Translating the fragile academic prototype into a robust, repeatable physics engine (e.g., standardizing optical mounts, [replacing 3D printed parts with toleranced CNC components]({filename}/3d-printing-to-cnc.md)).
 *   **WP 2: Software Architecture & Control (The HAL):** Ripping out the [chaotic legacy LabVIEW scripts and building a commercial-grade Python/PyQt]({filename}/labview-to-python.md) [Hardware Abstraction Layer]({filename}/hardware-abstraction-layer.md) to ensure stable data acquisition.
-*   **WP 3: Systems Engineering & Compliance (The Platform Tax):** Integrating the hardware and software into a unified chassis. This WP explicitly tackles [the Platform Tax]({filename}/budgeting.md), [EMI shielding]({filename}/ce-marking-requirements.md), [thermal management]({filename}/thermal-management-deep-tech.md), and preparing the technical file for [CE-marking]({filename}/ce-marking-requirements.md).
+*   **WP 3: Systems Engineering & Compliance (The Platform Tax):** Integrating the hardware and software into a unified chassis. This WP explicitly tackles [the Platform Tax]({filename}/nwo-takeoff-budget.md), [EMI shielding]({filename}/ce-marking-requirements.md), [thermal management]({filename}/thermal-management-deep-tech.md), and preparing the technical file for [CE-marking]({filename}/ce-marking-requirements.md).
 *   **WP 4: Pilot Deployment & Commercialization:** Deploying "Serial #001" to an early-adopter customer (like a [regional fab or academic lab partner]({filename}/selling-to-fabs-vs-labs.md)) to secure real-world validation and [Letters of Support]({filename}/letters_support.md).
 *   **WP 5: Project Management & Dissemination:** The administrative overhead required to manage the grant, handle consortium reporting, and [protect foreground and background IP]({filename}/navigating-background-ip.md).
 
@@ -61,13 +61,12 @@ When you submit an execution plan that features tightly scoped Work Packages, ve
 
 ## Related Guides & Resources
 
-* [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
+* [Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [How to Write the Horizon Europe Impact Pathway Section for Hardware Projects]({filename}/write-horizon-impact.md)
 * [The "Science Breadboard" Approach: Eradicating the Platform Tax]({filename}/breadboard.md)
-* [Managing Horizon Europe Consortia: Aligning Academic Research with Industrial Productization]({filename}/managing-horizon-europe-consortia.md)
-* [De-Risking NWO & Horizon Europe Grants: A Strategic Approach for TTOs]({filename}/de-risking-NWO.md)
+* [Managing Horizon Europe Consortia for Hardware Projects]({filename}/managing-horizon-europe-consortia.md)
+* [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md)
 * [Why Every Academic Hardware Project Needs a Systems Engineer from Day One]({filename}/systems-engineer-day-one.md)
 * [CE Marking Cost and Timeline: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
-* [Grant Consortiums and Custom Instrument Prototyping for Big Science]({filename}/grant-consortiums-custom-instrument-prototyping-big-science.md)
 
 Need a committed industrial partner for your proposal? See our [grant collaboration and valorisation support for researchers]({filename}/pages/researchers.md).

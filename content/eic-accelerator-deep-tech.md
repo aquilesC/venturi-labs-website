@@ -8,7 +8,7 @@ Date: 2026-10-04
 Modified: 2026-12-02
 Summary: Preparing deep tech hardware for the EIC Accelerator: what Europe's scaling fund expects on market readiness, manufacturing, compliance and the path to scale.
 
-The European Innovation Council (EIC) Accelerator is the largest single-company funding instrument in Europe for deep tech. It combines a grant with an optional equity investment, and it is open to startups and SMEs established in EU member states and Horizon Europe associated countries. For a scientific hardware company that has outgrown early feasibility grants, it is often the logical next step (see [Mapping the Non-Dilutive Landscape]({filename}/mapping-non-dilutive-landscape-deep-tech.md) for where it sits in the sequence).
+The European Innovation Council (EIC) Accelerator is the largest single-company funding instrument in Europe for deep tech. It combines a grant with an optional equity investment, and it is open to startups and SMEs established in EU member states and Horizon Europe associated countries. For a scientific hardware company that has outgrown early feasibility grants, it is often the logical next step (see [the guide to non-dilutive funding in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md) for where it sits in the sequence).
 
 It is also an instrument that punishes hardware teams who write like researchers. This guide covers what the EIC Accelerator funds, how evaluators read a hardware proposal, and the mistakes we see most often when bench prototypes meet a scaling fund.
 
@@ -27,7 +27,7 @@ Selection runs in three stages: a short application assessed by remote evaluator
 
 ## What Evaluators Look For in Hardware
 
-The evaluation reads a proposal through three lenses: excellence, impact, and the level of risk and need for EU support (we break these down in [The Anatomy of a Winning Deep Tech Grant]({filename}/anatomy-of-a-winning-deep-tech-grant.md)). For hardware, each lens has specific traps.
+The evaluation reads a proposal through three lenses: excellence, impact, and the level of risk and need for EU support (we break these down in [what every evaluator looks for]({filename}/funding-deep-tech-non-dilutive-grants.md)). For hardware, each lens has specific traps.
 
 ### Excellence: prove the physics is done
 
@@ -70,11 +70,8 @@ Learn how Venturi Labs helps Principal Investigators [commercialize lab instrume
 
 ## Related Reading
 
-* [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
-* [Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
+* [Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
 * [The Market Analysis Trap: Why Generic TAM Destroys Deep Tech Grants]({filename}/market-analysis-trap-generic-tam.md)
 * [Demystifying the Execution Plan: Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md)
-* [Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md)
-* [Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process]({filename}/outsourcing-deep-tech-grants.md)
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)

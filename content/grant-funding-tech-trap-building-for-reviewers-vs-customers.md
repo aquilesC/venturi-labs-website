@@ -7,7 +7,7 @@ slug: grant-funding-tech-trap-building-for-reviewers-vs-customers
 Date: 2026-10-31
 Summary: Writing grants to impress reviewers can lock hardware teams into unmarketable features. How to write work packages that fund real systems engineering.
 
-Non-dilutive funding is an indispensable pillar of scientific hardware commercialization. As we outline in [Mapping the Non-Dilutive Landscape for Deep Tech]({filename}/mapping-non-dilutive-landscape-deep-tech.md), programs like EIC Transition, ERC Proof of Concept, and national maturation funds allow academic teams to bridge the hardware valley of death without surrendering premature equity to mismatched venture funds.
+Non-dilutive funding is an indispensable pillar of scientific hardware commercialization. As we outline in [our guide to non-dilutive funding in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md), programs like EIC Transition, ERC Proof of Concept, and national maturation funds allow academic teams to bridge the hardware valley of death without surrendering premature equity to mismatched venture funds.
 
 Yet non-dilutive grant funding carries a hidden structural hazard. When Principal Investigators and postdocs write commercialization proposals using the same habits that won them fundamental research grants, they inadvertently design a roadmap straight into the **Tech Trap**. 
 
@@ -29,7 +29,7 @@ When the grant is awarded, the celebration is short-lived. The team is now contr
 
 ## How to Frame Systems Engineering as High-Value Grant Execution
 
-Escaping the grant-driven tech trap does not mean writing boring proposals; it means understanding the [Anatomy of a Winning Deep Tech Grant]({filename}/anatomy-of-a-winning-deep-tech-grant.md) and framing *industrialization risk* with the same rigor as *scientific risk*. Modern innovation agencies (such as the European Innovation Council and national valorization funds) actively want to see technologies cross from the [TRL 4 Tech Trap]({filename}/bench-trap.md) to TRL 7—provided you articulate why that transition requires structured deep-tech engineering and [proving additionality in deep tech grants]({filename}/proving-additionality-deep-tech-grants.md).
+Escaping the grant-driven tech trap does not mean writing boring proposals; it means understanding the [what evaluators look for in a deep tech grant]({filename}/funding-deep-tech-non-dilutive-grants.md) and framing *industrialization risk* with the same rigor as *scientific risk*. Modern innovation agencies (such as the European Innovation Council and national valorization funds) actively want to see technologies cross from the [TRL 4 Tech Trap]({filename}/bench-trap.md) to TRL 7—provided you articulate why that transition requires structured deep-tech engineering and [proving additionality in deep tech grants]({filename}/proving-additionality-deep-tech-grants.md).
 
 When [writing grant work packages and execution plans]({filename}/writing-grant-work-packages-execution-plan.md), structure your milestones to prevent your team from retreating into laboratory tinkering:
 
@@ -43,7 +43,7 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 
 ## Related Reading
 
-* [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
+* [Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [Demystifying the Execution Plan: Writing Work Packages That Survive Jury Scrutiny]({filename}/writing-grant-work-packages-execution-plan.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
 * [The Bench Trap: Where Deep Tech Innovation Goes to Die]({filename}/bench-trap.md)

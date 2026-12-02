@@ -38,6 +38,6 @@ Discover our [Valorisation-as-a-Service model for university Tech Transfer Offic
 ## Related Reading
 * [The TRL 4 Audit: How TTOs Can Accurately Assess the Commercial Viability of Lab Hardware]({filename}/trl-4-audit-tto.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
-* [Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
+* [Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [CE Marking Cost and Timeline: When to Start Compliance Testing]({filename}/when-to-start-compliance-testing-ce-marking-measuring-instruments.md)
 * [The Bench Trap: Where Deep Tech Innovation Goes to Die]({filename}/bench-trap.md)

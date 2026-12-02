@@ -24,7 +24,7 @@ The current approach to regional development deep tech funding often inadvertent
 * Writing isolated, bespoke software architectures and user interfaces.
 * Establishing low-volume supply chains with regional machine shops.
 
-This is the ["Platform Tax"]({filename}/budgeting.md)—and paying it ten times over destroys the Return on Investment (ROI) of public capital.
+This is the ["Platform Tax"]({filename}/nwo-takeoff-budget.md)—and paying it ten times over destroys the Return on Investment (ROI) of public capital.
 
 Instead of funding isolated companies, regional boards must shift their capital allocation toward centralized execution engines. By funding [deep tech venture studios]({filename}/pages/universities.md) and shared production clusters, the ecosystem can aggregate these costs. A venture studio solves the "Platform Tax" once—developing a universal Python/PyQt software architecture, standardized DAQ backplanes, and modular CE-compliant enclosures—and applies it across multiple academic innovations.
 
@@ -51,7 +51,7 @@ The goal of regional development is not to maximize the number of startups incor
 Interested in regional deep-tech productization partnerships? [Partner with Venturi Labs]({filename}/pages/contact.md) or explore our [TTO valorisation model]({filename}/pages/universities.md).
 
 ## Related Reading
-* [Funding Deep Tech: A Guide to Non-Dilutive Grants for Startups in Europe]({filename}/funding-deep-tech-non-dilutive-grants.md)
+* [Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [The Startup Trap: Why Venture Capital Fails Niche Scientific Hardware]({filename}/startup_trap.md)
 * [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Scaling a Niche Scientific Instrument Without Diluting Founder Equity]({filename}/scaling-niche-scientific-instrument-without-equity-dilution.md)

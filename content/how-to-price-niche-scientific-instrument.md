@@ -23,7 +23,7 @@ If your BOM and assembly labor total $30,000 and you price the system at $55,000
 
 In both academic and industrial R&D markets, buyers rarely spend their own money; they spend allocated capital equipment budgets governed by rigid institutional procurement rules. Your pricing must be reverse-engineered around these exact bureaucratic thresholds:
 
-1. **Discretionary / Direct-Award Tier (€15,000 – €49,500):** In many European and North American universities, equipment below a specific threshold (often €25,000 or $50,000) can be purchased via sole-source justification or simple three-quote comparisons controlled directly by the PI's grant [budgeting]({filename}/budgeting.md). Pricing an accessory module or entry-level configuration at €48,500 rather than €52,000 can shave four months off the purchasing cycle.
+1. **Discretionary / Direct-Award Tier (€15,000 – €49,500):** In many European and North American universities, equipment below a specific threshold (often €25,000 or $50,000) can be purchased via sole-source justification or simple three-quote comparisons controlled directly by the PI's grant [budgeting]({filename}/nwo-takeoff-budget.md). Pricing an accessory module or entry-level configuration at €48,500 rather than €52,000 can shave four months off the purchasing cycle.
 2. **Grant Line-Item Tier (€75,000 – €245,000):** Major equipment grants—such as ERC Starting/Consolidator grants, NWO investments, or NIH S10 shared instrumentation awards—allocate dedicated CapEx envelopes. When a researcher writes your niche scientific instrument into their grant proposal, they need a formal, valid quote that includes installation, calibration, and multi-year warranty coverage. Underpricing here leaves money on the table that the funding agency had already earmarked for instrumentation.
 3. **Industrial CapEx & Fab Evaluation Tier (€250,000+):** When selling into corporate R&D or semiconductor pilot lines, price sensitivity is secondary to uptime, safety interlocks, and integration speed. Industrial buyers view a suspiciously cheap $40,000 tool as an unvalidated hobbyist gadget that poses a compliance risk to their facility.
 
@@ -43,7 +43,7 @@ See how Venturi Labs partners with TTOs and labs as an [alternative to universit
 
 ## Related Reading
 * [Niche Scientific Instruments: The Economics of Selling 20–50 Units a Year]({filename}/economics-commercializing-niche-scientific-instrument.md)
-* [Budgeting for Hardware Valorisation: Navigating the "Platform Tax"]({filename}/budgeting.md)
+* [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md)
 * [Securing Your First 5 Customers in Deep Tech Hardware]({filename}/securing-first-5-customers.md)
 * [Selling to Fabs vs. Labs: Navigating Industrial vs. Academic Procurement]({filename}/selling-to-fabs-vs-labs.md)
 * [Beyond the Box: Creating Recurring Revenue Streams for Scientific Instruments]({filename}/recurring-revenue-hardware.md)

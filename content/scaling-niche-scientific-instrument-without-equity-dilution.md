@@ -19,13 +19,13 @@ Instead of spending €800,000 of grant or seed money paying engineers to write 
 
 * **Inherit a Pre-Validated Control Stack:** Deploy an existing Python/PyQt user interface coupled to a strict [Hardware Abstraction Layer]({filename}/hardware-abstraction-layer.md) that already supports industrial DAQs, lock-in amplifiers, and motion stages.
 * **Use Pre-Certified Electrical Modules:** Leverage standardized power and interlock subsystems already engineered to pass [CE-marking requirements]({filename}/ce-marking-requirements.md) (EN 61010-1).
-* **Outsource Specialized Work Packages:** During early grant execution, [outsourcing deep tech grant work packages]({filename}/outsourcing-deep-tech-grants.md) to an established hardware studio prevents you from taking on permanent payroll liabilities before product-market fit is locked in.
+* **Outsource Specialized Work Packages:** During early grant execution, [outsourcing deep tech grant work packages]({filename}/funding-deep-tech-non-dilutive-grants.md) to an established hardware studio prevents you from taking on permanent payroll liabilities before product-market fit is locked in.
 
 ## Stage 2: Stacking the Non-Dilutive Grant Landscape
 
-Once your engineering budget is focused strictly on hardening the 20% proprietary physics module, non-dilutive funding instruments can cover nearly 100% of the transition from TRL 4 to Serial #001. As detailed in [mapping the non-dilutive landscape for deep tech]({filename}/mapping-non-dilutive-landscape-deep-tech.md), European and national innovation agencies actively seek out high-additionality scientific tools:
+Once your engineering budget is focused strictly on hardening the 20% proprietary physics module, non-dilutive funding instruments can cover nearly 100% of the transition from TRL 4 to Serial #001. As detailed in [mapping the non-dilutive landscape for deep tech]({filename}/funding-deep-tech-non-dilutive-grants.md), European and national innovation agencies actively seek out high-additionality scientific tools:
 
-1. **Feasibility & Early Valorisation (€40k – €250k):** Instruments like the [NWO Take-off Phase 1 and Phase 2 budgets]({filename}/nwo-takeoff-budget.md), ERC Proof of Concept (PoC), or national feasibility vouchers fund bottom-up [market sizing for your niche scientific instrument]({filename}/market-analysis-trap-generic-tam.md), freedom-to-operate IP checks, and initial DFM industrial design.
+1. **Feasibility & Early Valorisation (€30k – €450k):** Instruments like [NWO Take-off Phase 1 (a subsidy) and Phase 2 (a loan)]({filename}/nwo-takeoff-budget.md), ERC Proof of Concept (PoC), or national feasibility vouchers fund bottom-up [market sizing for your niche scientific instrument]({filename}/market-analysis-trap-generic-tam.md), freedom-to-operate IP checks, and initial DFM industrial design.
 2. **Industrial Hardening & Pilot Deployment (€300k – €2.5M):** R&D collaboration grants, Eurostars consortia, and targeted [EIC Transition or Accelerator grants]({filename}/eic-accelerator-deep-tech.md) fund the engineering work packages required to take Serial #001 through environmental testing, CE certification, and external beta validation at partner laboratories. To win these awards, structure your [grant work packages and execution plan]({filename}/writing-grant-work-packages-execution-plan.md) around concrete engineering milestones rather than vague academic research questions.
 
 ## Stage 3: Customer-Funded NRE and Advance Deposit Financing
@@ -44,8 +44,7 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 
 ## Related Reading
 * [Capital-Efficient Hardware Startups: Building Without the Venture Burn]({filename}/capital-efficient-hardware-startups.md)
-* [Mapping the Non-Dilutive Funding Landscape for Deep Tech Hardware]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
+* [Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [How to Write Grant Work Packages That Score as a Real Execution Plan]({filename}/writing-grant-work-packages-execution-plan.md)
-* [Outsourcing in Deep Tech Grants: Turning Subcontracting into an Unfair Advantage]({filename}/outsourcing-deep-tech-grants.md)
 * [Asset Carve-Outs vs. Spin-offs: Alternatives to University Spin-offs]({filename}/asset-carveout-vs-spinoff.md)
 * [Direct Sales vs. Distributors for Scientific Instruments]({filename}/distributors-vs-direct-sales.md)

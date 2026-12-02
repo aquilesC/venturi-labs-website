@@ -7,13 +7,13 @@ slug: market-analysis-trap-generic-tam
 Date: 2026-10-31
 Summary: Why inflated top-down TAM figures hurt deep tech hardware grant applications, and how to build a defensible bottom-up TAM, SAM and SOM from unit economics.
 
-When an academic founder or hardware engineer engages an [outsourced grant-writing agency]({filename}/outsourcing-deep-tech-grants.md) to tackle an [EIC Accelerator]({filename}/eic-accelerator-deep-tech.md) or Eurostars application, the draft that comes back often looks spectacular. The narrative is polished, the formatting is compliant, and the market potential is astronomical. 
+When an academic founder or hardware engineer engages an [outsourced grant-writing agency]({filename}/funding-deep-tech-non-dilutive-grants.md) to tackle an [EIC Accelerator]({filename}/eic-accelerator-deep-tech.md) or Eurostars application, the draft that comes back often looks spectacular. The narrative is polished, the formatting is compliant, and the market potential is astronomical. 
 
 However, hidden within this polished document is often a fatal flaw that will immediately disqualify the project in front of an expert jury: a generic, artificially inflated market analysis.
 
 ## The Allure of the Inflated TAM
 
-In the ["Impact" or commercialization section]({filename}/write-horizon-impact.md) of the proposal—one of the [four universal pillars of a winning deep tech grant]({filename}/anatomy-of-a-winning-deep-tech-grant.md)—you will frequently find a claim that your niche scientific instrument is targeting a "€50 Billion Global Semiconductor Market." This massive number represents the Total Addressable Market (TAM). 
+In the ["Impact" or commercialization section]({filename}/write-horizon-impact.md) of the proposal—one of the [four universal pillars of a winning deep tech grant]({filename}/funding-deep-tech-non-dilutive-grants.md)—you will frequently find a claim that your niche scientific instrument is targeting a "€50 Billion Global Semiconductor Market." This massive number represents the Total Addressable Market (TAM). 
 
 Outsourced grant writers often default to this generic approach because [traditional venture capital demands massive markets]({filename}/startup_trap.md), and a top-down market analysis is much faster to draft. They copy an industry-wide revenue total from an analyst report—which includes products and buyer types entirely unrelated to your technology—and apply it to your startup. 
 
@@ -45,12 +45,11 @@ A credible bottom-up market sizing model relies on hard data, not hope.
 
 ## Owning Your Economics
 
-By embracing a bottom-up market analysis, you are telling the evaluators the truth about your technology. You do not need a €50 billion TAM to build a successful deep tech hardware company. A well-defended, highly targeted market analysis proves that you understand your customers, you respect the physics of [low-volume manufacturing]({filename}/low-volume-manufacturing.md), and you possess the operational maturity to turn [non-dilutive public grant money]({filename}/mapping-non-dilutive-landscape-deep-tech.md) into a [sustainable, capital-efficient business]({filename}/capital-efficient-hardware-startups.md).
+By embracing a bottom-up market analysis, you are telling the evaluators the truth about your technology. You do not need a €50 billion TAM to build a successful deep tech hardware company. A well-defended, highly targeted market analysis proves that you understand your customers, you respect the physics of [low-volume manufacturing]({filename}/low-volume-manufacturing.md), and you possess the operational maturity to turn [non-dilutive public grant money]({filename}/funding-deep-tech-non-dilutive-grants.md) into a [sustainable, capital-efficient business]({filename}/capital-efficient-hardware-startups.md).
 
 ## Related Guides & Resources
 
-* [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
-* [Outsourcing Your Deep Tech Grant: The Risks, Rewards, and Why You Must Own the Process]({filename}/outsourcing-deep-tech-grants.md)
+* [Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [Pricing Niche Hardware: How to Value Instruments When You Only Sell 30 Units a Year]({filename}/how-to-price-niche-scientific-instrument.md)
 * [Proving "Additionality": How to Justify Public Deep Tech Funding to Reviewers]({filename}/proving-additionality-deep-tech-grants.md)
 * [Securing the First 5 Customers: How to Get Meaningful LOIs for Unfinished Lab Instruments]({filename}/securing-first-5-customers.md)

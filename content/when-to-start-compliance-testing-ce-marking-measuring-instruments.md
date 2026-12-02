@@ -75,4 +75,3 @@ Need a committed industrial partner for your proposal? See our [grant collaborat
 * [How to Budget an NWO Take-off Grant for Physical Hardware]({filename}/nwo-takeoff-budget.md)
 * [Why You Need a Systems Engineer from Day One]({filename}/systems-engineer-day-one.md)
 * [Surviving the TRL 5 Chasm in Hardware Commercialization]({filename}/surviving-trl5-chasm.md)
-* [Budgeting for Deep Tech Hardware Development]({filename}/budgeting.md)

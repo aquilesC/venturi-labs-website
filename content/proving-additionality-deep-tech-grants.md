@@ -11,9 +11,9 @@ When engineering a piece of breakthrough scientific hardware, academic founders 
 
 This financing gap between an [academic bench prototype (TRL 4)]({filename}/bench-trap.md) and a deployable, scaled system (TRL 7) is universally known as the **[Valley of Death]({filename}/surviving-trl5-chasm.md)**. According to the European Investment Bank (EIB), deep tech startups require up to three and a half times the capital that regular software startups need to hit the same revenue milestones.
 
-This exact Valley of Death is why public funding instruments like the [EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) and [national innovation grants]({filename}/funding-deep-tech-non-dilutive-grants.md) exist. However, to win this money, you must successfully prove the concept of **Additionality**—or as the EIC calls it, **"Non-Bankability"** (the fourth of the [four universal pillars of a winning deep tech grant]({filename}/anatomy-of-a-winning-deep-tech-grant.md)).
+This exact Valley of Death is why public funding instruments like the [EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) and [national innovation grants]({filename}/funding-deep-tech-non-dilutive-grants.md) exist. However, to win this money, you must successfully prove the concept of **Additionality**—or as the EIC calls it, **"Non-Bankability"** (the fourth of the [four universal pillars of a winning deep tech grant]({filename}/funding-deep-tech-non-dilutive-grants.md)).
 
-Here is how you navigate the requirement for [non-dilutive public money]({filename}/mapping-non-dilutive-landscape-deep-tech.md) and convince evaluators that your project justifies taxpayer support.
+Here is how you navigate the requirement for [non-dilutive public money]({filename}/funding-deep-tech-non-dilutive-grants.md) and convince evaluators that your project justifies taxpayer support.
 
 ## What is Additionality?
 
@@ -25,7 +25,7 @@ To win a [deep tech hardware grant]({filename}/eic-accelerator-deep-tech.md), yo
 
 ## The Deep Tech Hardware Mismatch
 
-For researchers building [low-volume, niche scientific instruments]({filename}/economics-commercializing-niche-scientific-instrument.md), proving non-bankability is actually your biggest structural advantage. You must weave the economic reality of the ["Platform Tax"]({filename}/budgeting.md) into your grant narrative. 
+For researchers building [low-volume, niche scientific instruments]({filename}/economics-commercializing-niche-scientific-instrument.md), proving non-bankability is actually your biggest structural advantage. You must weave the economic reality of the ["Platform Tax"]({filename}/nwo-takeoff-budget.md) into your grant narrative. 
 
 Evaluators understand that private investors demand hyper-growth and early, [massive Total Addressable Markets (TAMs)]({filename}/market-analysis-trap-generic-tam.md). You must explicitly detail why your hardware fundamentally misaligns with [VC economics]({filename}/startup_trap.md) during the TRL 4-to-7 phase:
 
@@ -53,8 +53,7 @@ Your technology is high-risk, capital-intensive, and unbankable—and that is ex
 
 ## Related Guides & Resources
 
-* [The Anatomy of a Winning Deep Tech Grant: The Four Universal Pillars]({filename}/anatomy-of-a-winning-deep-tech-grant.md)
-* [Mapping the Non-Dilutive Landscape: Which Grant Should Your Deep Tech Startup Apply For?]({filename}/mapping-non-dilutive-landscape-deep-tech.md)
+* [Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars]({filename}/funding-deep-tech-non-dilutive-grants.md)
 * [Navigating the EIC Accelerator: Adapting Deep Tech Hardware for European Scaling Funds]({filename}/eic-accelerator-deep-tech.md)
 * [The Startup Trap: Why Venture Capital Fails Niche Scientific Hardware]({filename}/startup_trap.md)
 * [The Market Analysis Trap: Why Generic TAM Destroys Deep Tech Grants]({filename}/market-analysis-trap-generic-tam.md)
