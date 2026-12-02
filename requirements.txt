@@ -1,2 +1,2 @@
-pelican
-Markdown
+pelican==4.12.0
+Markdown==3.11.4

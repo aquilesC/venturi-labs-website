@@ -8,7 +8,10 @@ Marketing and content site for **Venturi Labs** (https://www.venturi-labs.eu), a
 
 - **Generator**: Pelican 4 (Python, Markdown content, Jinja2 theme)
 - **Styling**: Tailwind CSS 3 (`tailwind.config.js`), custom theme in `theme/venturi/`
-- **Hosting**: Cloudflare Pages, auto-builds on push to `main`. `content/extra/_redirects` and `_headers` are Cloudflare config. Apex → www redirect lives in the Cloudflare dashboard, not here.
+- **Hosting**: Cloudflare Workers static assets (`wrangler.jsonc`), built by Workers Builds on push to `main`.
+  - Build command: `pip install -r requirements.txt && pelican content -s publishconf.py`. Deploy command: `npx wrangler deploy`. Python version comes from `.python-version`.
+  - `wrangler.jsonc` serves `output/`, returns `404.html` with status 404 and attaches only `www.venturi-labs.eu`. The apex → www 301 is a Redirect Rule in the Cloudflare dashboard, not here.
+  - `content/extra/_redirects` and `_headers` are honoured by the asset server; `content/extra/llms.txt` is published at `/llms.txt`.
 
 Context files to read when relevant:
 
@@ -50,7 +53,8 @@ pelicanconf.py      dev config: URLs, direct templates, disabled archives, theme
 publishconf.py      production: absolute SITEURL, feeds, DELETE_OUTPUT_DIRECTORY
 content/*.md        articles (≈90)
 content/pages/*.md  landing pages; copy lives in the matching theme template
-content/extra/      robots.txt, _redirects, _headers (copied to site root)
+content/extra/      robots.txt, llms.txt, _redirects, _headers (copied to site root)
+wrangler.jsonc      Cloudflare Worker (static assets) config
 theme/venturi/templates/  Jinja2 templates
 theme/venturi/static/css/input.css  Tailwind source  → main.css (generated, committed, never hand-edit)
 theme/venturi/static/js/main.js     dark mode, mobile menu, /resources/ audience filter

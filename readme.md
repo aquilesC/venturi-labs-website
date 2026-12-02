@@ -1,6 +1,6 @@
 # venturi-labs.eu
 
-Pelican + Tailwind source for https://www.venturi-labs.eu. Deployed by Cloudflare Pages on push to `main`.
+Pelican + Tailwind source for https://www.venturi-labs.eu. Deployed as a Cloudflare Worker with static assets (`wrangler.jsonc`) by Workers Builds on push to `main`.
 
 ```bash
 uv venv && uv pip install -r requirements.txt && npm install
