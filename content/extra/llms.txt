@@ -8,6 +8,7 @@ The model: about 20% of each instrument is the novel science from the lab (optic
 
 - [For researchers (PIs)](https://www.venturi-labs.eu/researchers/): letters of support for NWO and Horizon Europe proposals, licensing of lab instruments, productization without the PI becoming a CEO.
 - [For universities and TTOs](https://www.venturi-labs.eu/universities/): licensing and asset carve-outs for the long tail of hardware IP that would not support a spin-off.
+- [Instrument prototyping services](https://www.venturi-labs.eu/instrument-prototyping-services/): custom scientific instrument prototyping and productization for research institutes, university labs and Big Science facilities in Europe, from feasibility review to a CE-marked small series.
 - [Engineering platform](https://www.venturi-labs.eu/platform/): the shared hardware and software architecture used to take bench prototypes (TRL 4) to certifiable products.
 
 ## Guides

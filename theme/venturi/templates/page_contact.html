@@ -80,6 +80,7 @@
                             <option value="" class="dark:bg-slate-800">Select Classification...</option>
                             <option value="tto" class="dark:bg-slate-800">TTO Partnership</option>
                             <option value="pi" class="dark:bg-slate-800">PI Grant Collaboration</option>
+                            <option value="prototyping" class="dark:bg-slate-800">Instrument Prototyping Project</option>
                             <option value="investment" class="dark:bg-slate-800">Investment</option>
                             <option value="general" class="dark:bg-slate-800">General Inquiry</option>
                         </select>
@@ -106,6 +107,13 @@
             <script>
               window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
               formspree('initForm', { formElement: '#contact-form', formId: 'meedopvy' });
+
+              // Preselect the inquiry type from ?type=… (e.g. links from the prototyping service page).
+              (function () {
+                var type = new URLSearchParams(location.search).get('type');
+                var select = document.getElementById('inquiry_type');
+                if (type && select && select.querySelector('option[value="' + CSS.escape(type) + '"]')) select.value = type;
+              })();
 
               // GA4 conversion: fire generate_lead once when Formspree reveals the success message.
               // Only the inquiry type is sent; never name, email or message.

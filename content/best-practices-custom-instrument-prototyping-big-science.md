@@ -103,7 +103,7 @@ Separate a standard core from a per-customer adapter, freeze the core after the 
 **Who owns the IP from a facility collaboration?**
 That depends on the contract and consortium agreement. Negotiate it before work starts so the reusable platform stays yours; see [managing IP in Big Science projects]({filename}/managing-ip-custom-instrument-prototyping-big-science.md).
 
-Explore how our [Science Breadboard & modular engineering platform]({filename}/pages/platform.md) is designed to support this kind of instrument development.
+If you need an instrument built to these practices, see our [custom instrument prototyping services for research institutes]({filename}/pages/instrument-prototyping-services.md). The shared modules behind them are described on the [Science Breadboard platform page]({filename}/pages/platform.md).
 
 ## Related Reading
 * [Telemetry and Remote Diagnostics for Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
