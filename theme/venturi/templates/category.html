@@ -1,71 +1,24 @@
 {% extends "base.html" %}
 
 {% set cat_name = category|string %}
-{% set cat_meta = {
-    'Engineering': {
-        'seo_title': 'Scientific Hardware Engineering & CE Marking | Venturi Labs',
-        'description': 'Systems engineering blueprints for lab instruments: Science Breadboard architecture, Python/PyQt HAL, EMI shielding, CNC, and CE marking.',
-        'eyebrow': '// ENGINEERING BLUEPRINTS',
-        'heading': 'Hardware Engineering & Systems Architecture',
-        'intro': 'Technical deep dives into turning fragile academic prototypes into repeatable, CE-marked scientific instruments—covering modular enclosures, Hardware Abstraction Layers, Python/PyQt control stacks, and low-volume manufacturing.',
-        'cta_label': 'Explore the Venturi Platform',
-        'cta_url': '/platform/'
-    },
-    'Researchers': {
-        'seo_title': 'Commercializing Lab Instruments for PIs | Venturi Labs',
-        'description': 'Practical guides for Principal Investigators and postdocs on commercializing academic hardware, winning grant impact, and escaping the bench trap.',
-        'eyebrow': '// FOR PRINCIPAL INVESTIGATORS',
-        'heading': 'Commercialization Playbooks for Researchers',
-        'intro': 'How Principal Investigators and postdocs turn lab prototypes into globally deployed instruments—without leaving academia to run a startup. Covers TRL 4–8 translation, Serial #001 licensing, and postdoc career pathways.',
-        'cta_label': 'Explore Solutions for Researchers',
-        'cta_url': '/researchers/'
-    },
-    'TTOs': {
-        'seo_title': 'University IP Valorisation & TTO Guides | Venturi Labs',
-        'description': 'Alternatives to university spin-offs for Tech Transfer Offices: asset carve-outs, 4TU deal terms, royalty models, and niche hardware licensing.',
-        'eyebrow': '// FOR TECH TRANSFER OFFICES',
-        'heading': 'IP Valorisation & Asset Carve-Outs for TTOs',
-        'intro': 'Frameworks for Technology Transfer Offices looking to monetize the long tail of academic instrumentation IP—covering asset carve-outs vs. VC spin-offs, 4TU deal structures, TRL 4 audits, and royalty design.',
-        'cta_label': 'See TTO Valorisation Services',
-        'cta_url': '/universities/'
-    },
-    'Grants & Funding': {
-        'seo_title': 'NWO Take-off & Horizon Europe Hardware Grants | Venturi',
-        'description': 'Non-dilutive deep tech grant strategies for Europe: NWO Take-off Phase 1 budgets, Horizon Europe Impact Pathways, EIC Accelerator, and work packages.',
-        'eyebrow': '// NON-DILUTIVE FUNDING',
-        'heading': 'Deep Tech Grants & European Funding Guides',
-        'intro': 'Actionable playbooks for securing non-dilutive hardware funding across the Netherlands and Europe—from NWO Take-off feasibility budgets and Letters of Support to Horizon Europe Impact Pathways and EIC Accelerator proposals.',
-        'cta_label': 'Discuss Your Next Grant Proposal',
-        'cta_url': '/researchers/'
-    },
-    'Insights': {
-        'seo_title': 'Niche Scientific Instrument Economics & GTM | Venturi Labs',
-        'description': 'Commercial strategy for low-volume scientific hardware: pricing 30-unit instruments, direct sales vs. distributors, recurring revenue, and escaping the VC trap.',
-        'eyebrow': '// MARKET & STRATEGY INSIGHTS',
-        'heading': 'Deep Tech Economics & Commercialization Strategy',
-        'intro': 'Analyses of why traditional VC playbooks fail specialized scientific hardware, and how low-volume instrument builders win through disciplined pricing, direct sales, supply chain resilience, and recurring revenue.',
-        'cta_label': 'Learn About Our Product Engine',
-        'cta_url': '/universities/'
-    },
-    'Ecosystem': {
-        'seo_title': 'European Deep Tech Ecosystem & Policy | Venturi Labs',
-        'description': 'Perspectives on Europe\'s deep tech talent retention, public R&D ROI, regional hardware micro-clusters, and circular instrument manufacturing.',
-        'eyebrow': '// DEEP TECH ECOSYSTEM',
-        'heading': 'European Deep Tech Ecosystem & Policy',
-        'intro': 'Structural analysis for regional development boards, policymakers, and ecosystem builders on solving Europe\'s hardware brain drain, improving public R&D ROI, and strengthening local manufacturing micro-clusters.',
-        'cta_label': 'Partner With Venturi Labs',
-        'cta_url': '/contact/'
-    }
-} %}
-{% set meta = cat_meta.get(cat_name, {
+{% set meta = CATEGORY_HUBS.get(cat_name, {
     'seo_title': cat_name ~ ' Guides | ' ~ SITENAME,
     'description': 'Curated articles, frameworks, and technical guides on ' ~ cat_name ~ ' from ' ~ SITENAME ~ '.',
     'eyebrow': '// CURATED CATEGORY',
     'heading': cat_name,
     'intro': 'Articles, resources, and insights curated under ' ~ cat_name ~ '.',
     'cta_label': 'Partner With Venturi Labs',
-    'cta_url': '/contact/'
+    'cta_url': '/contact/',
+    'reading_path': [],
+    'faq': []
 }) %}
+{# Resolve reading-path slugs against every article (a path may cross categories). #}
+{% set path_articles = [] %}
+{% for step in meta.reading_path %}
+    {% for cat, cat_arts in categories %}{% for a in cat_arts if a.slug == step.slug %}
+        {% set _ = path_articles.append((a, step.note)) %}
+    {% endfor %}{% endfor %}
+{% endfor %}
 
 {% block title %}{{ meta.seo_title }}{% endblock title %}
 {% block description %}{{ meta.description }}{% endblock description %}
@@ -89,9 +42,33 @@
         "@type": "WebSite",
         "name": "Venturi Labs",
         "url": "https://www.venturi-labs.eu/"
-    }
+    },
+    "publisher": {"@id": "https://www.venturi-labs.eu/#organization"}{% if path_articles %},
+    "mainEntity": {
+        "@type": "ItemList",
+        "name": "Reading path",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "itemListElement": [
+            {% for a, note in path_articles %}
+            {"@type": "ListItem", "position": {{ loop.index }}, "url": {{ (SITEURL ~ '/' ~ a.url)|tojson }}, "name": {{ a.title|striptags|tojson }}}{% if not loop.last %},{% endif %}
+            {% endfor %}
+        ]
+    }{% endif %}
 }
 </script>
+{% if meta.faq %}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {% for item in meta.faq %}
+        {"@type": "Question", "name": {{ item.q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.a|tojson }}}}{% if not loop.last %},{% endif %}
+        {% endfor %}
+    ]
+}
+</script>
+{% endif %}
 <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -155,9 +132,43 @@
     </div>
 </section>
 
-<!-- 3. The Article Grid -->
+{% if meta.overview or path_articles %}
+<!-- 3. Overview and reading path -->
+<section class="py-16 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-5 gap-12">
+        {% if meta.overview %}
+        <div class="lg:col-span-2">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">What This Hub Covers</h2>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">{{ meta.overview }}</p>
+        </div>
+        {% endif %}
+        {% if path_articles %}
+        <div class="{% if meta.overview %}lg:col-span-3{% else %}lg:col-span-5{% endif %}">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">Start Here: Reading Path</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Read in this order for the full picture.</p>
+            <ol class="space-y-3">
+                {% for a, note in path_articles %}
+                <li>
+                    <a href="{{ SITEURL }}/{{ a.url }}" class="group flex gap-4 p-4 border border-slate-200 dark:border-slate-700 rounded-lg hover:border-venturi-cyan transition-colors">
+                        <span class="font-mono text-sm font-bold text-venturi-cyan pt-0.5">{{ '%02d'|format(loop.index) }}</span>
+                        <span>
+                            <span class="block font-bold text-slate-900 dark:text-white group-hover:text-venturi-cyan transition-colors">{{ a.title }}</span>
+                            <span class="block text-sm text-slate-600 dark:text-slate-400 mt-1">{{ note }}</span>
+                        </span>
+                    </a>
+                </li>
+                {% endfor %}
+            </ol>
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+
+<!-- 4. The Article Grid -->
 <section class="py-16 bg-slate-50 dark:bg-slate-900/50 min-h-[50vh]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-8">All {{ cat_name }} Articles</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {% for article in articles %}
             <article class="flex flex-col bg-white dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden hover:shadow-md transition-shadow">
@@ -172,9 +183,9 @@
                     </div>
                     
                     <!-- Title -->
-                    <h2 class="font-sans font-bold text-xl text-slate-900 dark:text-white mb-3 line-clamp-2 hover:underline">
+                    <h3 class="font-sans font-bold text-xl text-slate-900 dark:text-white mb-3 line-clamp-2 hover:underline">
                         <a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a>
-                    </h2>
+                    </h3>
                     
                     <!-- Summary -->
                     <div class="font-sans text-sm text-slate-600 dark:text-slate-400 mb-6 flex-grow line-clamp-3">
@@ -204,4 +215,20 @@
         {% endif %}
     </div>
 </section>
+{% if meta.faq %}
+<!-- 5. FAQ -->
+<section class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-8">Frequently Asked Questions</h2>
+        <div class="space-y-4">
+            {% for item in meta.faq %}
+            <details class="p-6 border border-slate-200 dark:border-slate-700 rounded-lg bg-slate-50 dark:bg-slate-800"{% if loop.first %} open{% endif %}>
+                <summary class="cursor-pointer font-bold text-slate-900 dark:text-white">{{ item.q }}</summary>
+                <p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">{{ item.a }}</p>
+            </details>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endif %}
 {% endblock content %}

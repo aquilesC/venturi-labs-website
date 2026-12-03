@@ -187,4 +187,41 @@
         </div>
     </div>
 </section>
+
+<!-- Section 5: Instrument builds -->
+<section class="bg-white dark:bg-slate-950 py-16 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <a href="{{ SITEURL }}/instrument-prototyping-services/" class="group flex flex-col md:flex-row md:items-center justify-between gap-6 p-8 border border-slate-200 dark:border-slate-700 rounded bg-slate-50 dark:bg-slate-900 hover:border-venturi-cyan transition-colors">
+            <div class="max-w-3xl">
+                <div class="mb-3 text-xs font-mono text-venturi-cyan tracking-wide">// FOR RESEARCH INSTITUTES &amp; FACILITIES</div>
+                <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-venturi-cyan transition-colors">Custom Scientific Instrument Prototyping</h2>
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Need a specific instrument built? We design, build and verify custom instruments for research institutes, university labs and Big Science facilities in Europe, from specification to a documented, facility-ready system.</p>
+            </div>
+            <span class="flex items-center text-venturi-cyan font-mono text-sm font-semibold whitespace-nowrap">Scope &amp; deliverables <svg class="w-4 h-4 ml-2 group-hover:translate-x-1.5 transition-transform duration-150 ease-out" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></span>
+        </a>
+    </div>
+</section>
+
+<!-- Section 6: Guides by topic (category hubs) -->
+<section class="bg-slate-50 dark:bg-slate-900 py-24 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+                <div class="font-mono text-xs text-venturi-cyan uppercase tracking-wider font-bold mb-2">// GUIDES BY TOPIC</div>
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white">Field Guides for Taking Instruments to Market</h2>
+            </div>
+            <a href="{{ SITEURL }}/resources/" class="font-mono text-sm text-venturi-cyan hover:underline">All resources &rarr;</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {% for cat, cat_arts in categories %}
+            {% set hub = CATEGORY_HUBS.get(cat|string, {}) %}
+            <a href="{{ SITEURL }}/{{ cat.url }}" class="group block p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded hover:border-venturi-cyan transition-colors">
+                <div class="mb-3 text-xs font-mono text-slate-500 dark:text-slate-400 tracking-wide">{{ cat_arts|length }} GUIDES</div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2 group-hover:text-venturi-cyan transition-colors">{{ hub.heading or cat }}</h3>
+                {% if hub.card %}<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{{ hub.card }}</p>{% endif %}
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+</section>
 {% endblock content %}

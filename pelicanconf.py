@@ -1,3 +1,6 @@
+import json
+from pathlib import Path
+
 AUTHOR = 'Aquiles'
 SITENAME = 'Venturi Labs'
 SITEURL = 'https://www.venturi-labs.eu'
@@ -66,3 +69,9 @@ DEFAULT_PAGINATION = False
 
 # Uncomment following line if you want document-relative URLs when developing
 RELATIVE_URLS = True
+
+# Category hub copy (intro, reading path, FAQ), shared with scripts/check_site.py
+CATEGORY_HUBS = {
+    k: v for k, v in json.loads((Path(__file__).parent / 'category_hubs.json').read_text(encoding='utf-8')).items()
+    if not k.startswith('_')
+}

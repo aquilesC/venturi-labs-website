@@ -1,0 +1,321 @@
+{
+  "_comment": "Category hub copy for theme/venturi/templates/category.html and the homepage topic grid. Loaded in pelicanconf.py as CATEGORY_HUBS; scripts/check_site.py checks that every category has an entry and that every reading_path slug is a live article.",
+  "Engineering": {
+    "seo_title": "Scientific Hardware Engineering & CE Marking | Venturi Labs",
+    "description": "Systems engineering for lab instruments: Science Breadboard architecture, Python/PyQt hardware abstraction, EMC design, CE marking and low-volume manufacturing.",
+    "eyebrow": "// ENGINEERING BLUEPRINTS",
+    "heading": "Hardware Engineering & Systems Architecture",
+    "card": "Architecture, control software and CE marking for low-volume scientific instruments.",
+    "intro": "Technical deep dives into turning fragile academic prototypes into repeatable, CE-marked scientific instruments: modular enclosures, hardware abstraction layers, Python/PyQt control stacks and low-volume manufacturing.",
+    "overview": "Most of the engineering in a scientific instrument is not the science. Power, data acquisition, enclosure, cooling, safety, EMC and control software take the bulk of the effort, and in a one-off build they are designed from scratch each time. These guides cover how to separate that infrastructure from the novel payload, how to write control software that survives a change of camera or stage, and how to design for CE marking from the first prototype instead of after a failed test.",
+    "cta_label": "Explore the Venturi Platform",
+    "cta_url": "/platform/",
+    "reading_path": [
+      {
+        "slug": "the-science-breadboard-approach-eradicating-the-platform-tax",
+        "note": "Start with the architecture: what a shared core removes from every build."
+      },
+      {
+        "slug": "why-we-built-a-hardware-abstraction-layer-for-niche-instruments",
+        "note": "The same idea in software: one API for heterogeneous sensors and actuators."
+      },
+      {
+        "slug": "stop-prototyping-in-labview-why-python-and-pyqt-are-mandatory-for-commercial-hardware",
+        "note": "Migrating the control software of an existing prototype."
+      },
+      {
+        "slug": "ce-marking-requirements",
+        "note": "Which EU directives and harmonised standards apply, and when."
+      },
+      {
+        "slug": "modular-chassis-design-ce-marking-measuring-instruments",
+        "note": "Design choices that make compliance cheaper: chassis, power zoning, filtered I/O."
+      },
+      {
+        "slug": "best-practices-custom-instrument-prototyping-big-science",
+        "note": "What changes when the instrument goes to a synchrotron or metrology institute."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the platform tax in instrument development?",
+        "a": "The engineering every instrument needs but no customer pays for directly: power, data acquisition, enclosure, safety and EMC work, and control software. In a one-off build it is designed from scratch each time; a shared platform pays for it once and reuses it."
+      },
+      {
+        "q": "Why move a commercial instrument from LabVIEW to Python?",
+        "a": "Runtime licensing, version lock-in and graphical code that is hard to review and test make long-term support expensive. Python with PyQt and a hardware abstraction layer keeps the code testable and lets components change without rewriting the application."
+      },
+      {
+        "q": "Which standards apply to a laboratory instrument in the EU?",
+        "a": "Usually the Low Voltage Directive (with EN 61010-1 for electrical safety), the EMC Directive (with EN 61326-1) and RoHS. Together they form the basis of the CE marking and the technical file."
+      },
+      {
+        "q": "When should compliance work start?",
+        "a": "At the architecture stage. Pre-compliance checks during the prototype phase are much cheaper than redesigning a finished enclosure after a failed test at an accredited lab."
+      }
+    ]
+  },
+  "Researchers": {
+    "seo_title": "Commercializing Lab Instruments for PIs | Venturi Labs",
+    "description": "Guides for PIs and postdocs on commercializing academic hardware without a spin-off: budgets, NWO grants, letters of support and the tech trap.",
+    "eyebrow": "// FOR PRINCIPAL INVESTIGATORS",
+    "heading": "Commercialization Playbooks for Researchers",
+    "card": "Taking a lab prototype to market without leaving academia to run a startup.",
+    "intro": "How Principal Investigators and postdocs turn lab prototypes into instruments other labs can buy, without leaving academia to run a startup. Covers TRL 4 to 8 translation, grant budgets, licensing and postdoc career paths.",
+    "overview": "A working prototype and a paper are where most academic instruments stop. Turning one into a product takes engineering, certification, a supply chain and someone to support customers, none of which a research group is set up to do. These guides are written for the PI who wants the instrument used beyond their own lab: what it really costs, how to fund the first steps with NWO and Horizon Europe grants, how to avoid over-engineering before anyone has asked for it, and which routes to market keep you in your research role.",
+    "cta_label": "Explore Solutions for Researchers",
+    "cta_url": "/researchers/",
+    "reading_path": [
+      {
+        "slug": "escaping-tech-trap-why-perfect-prototypes-fail",
+        "note": "Why prototypes that work in the lab fail as products, and how to spot it early."
+      },
+      {
+        "slug": "true-cost-hardware-mvp",
+        "note": "What a hardware MVP costs beyond the bill of materials."
+      },
+      {
+        "slug": "how-to-budget-an-nwo-take-off-grant-for-physical-hardware",
+        "note": "Turning that cost into a credible NWO Take-off budget."
+      },
+      {
+        "slug": "securing-industry-letters-of-support-early-the-key-to-winning-nwo-grants",
+        "note": "Getting letters of support that reviewers take seriously."
+      },
+      {
+        "slug": "the-1-year-productization-sprint-bridging-the-bench-to-market-gap",
+        "note": "Keeping the postdoc who built it on the project for one year of productization."
+      },
+      {
+        "slug": "commercial-co-founder-myth",
+        "note": "Why you may not need a commercial co-founder yet."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I need a spin-off to commercialise my instrument?",
+        "a": "No. Licensing to an existing company, an asset carve-out to an execution partner and a productization sprint are alternatives that keep you in your research role. Which one fits depends on the market size and on who will carry the engineering and support."
+      },
+      {
+        "q": "What does NWO Take-off Phase 1 fund?",
+        "a": "Feasibility studies by researchers at Dutch universities, UMCs and selected institutes: a subsidy of €30,000 to €60,000 for up to six months, typically at TRL 3 to 4. Check the current call on the NWO website before applying."
+      },
+      {
+        "q": "When should I ask for an industry letter of support?",
+        "a": "Well before you write the proposal. A strong letter names a concrete commitment, such as testing a prototype or co-writing a specification, and that takes time to agree."
+      },
+      {
+        "q": "What does a hardware MVP cost beyond components?",
+        "a": "The bill of materials is usually the smaller part. Iteration cycles, machining, supply chain, logistics and the engineering time to integrate everything dominate, so budget for them explicitly."
+      }
+    ]
+  },
+  "TTOs": {
+    "seo_title": "University IP Valorisation & TTO Guides | Venturi Labs",
+    "description": "Alternatives to university spin-offs for TTOs: asset carve-outs, 4TU deal terms, royalty design, background IP and TRL 4 audits for lab hardware.",
+    "eyebrow": "// FOR TECH TRANSFER OFFICES",
+    "heading": "IP Valorisation & Asset Carve-Outs for TTOs",
+    "card": "Licensing the long tail of lab hardware IP when a spin-off does not fit.",
+    "intro": "Frameworks for Technology Transfer Offices that want to valorise the long tail of academic instrumentation IP: asset carve-outs versus spin-offs, 4TU deal structures, TRL 4 audits and royalty design.",
+    "overview": "The standard route for promising university hardware is a spin-off. For instruments with a market of tens of units a year, that route often costs more in overhead than the product can earn, and the IP ends up unused. These guides are for TTOs weighing the alternatives: how to assess a bench prototype honestly, how to untangle background IP before a deal, how the Dutch deal-term principles apply, and how to structure royalties when the IP is licensed to an execution partner instead of a new company.",
+    "cta_label": "See TTO Valorisation Services",
+    "cta_url": "/universities/",
+    "reading_path": [
+      {
+        "slug": "asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments",
+        "note": "The pillar: licence, spin-off or carve-out compared."
+      },
+      {
+        "slug": "trl-4-audit-tto",
+        "note": "Assessing whether a bench prototype is ready to license."
+      },
+      {
+        "slug": "navigating-background-ip",
+        "note": "Untangling the patents behind a prototype before due diligence stalls the deal."
+      },
+      {
+        "slug": "4tu-deal-terms-alternative-structuring-university-ip-asset-carve-outs",
+        "note": "How the national deal-term principles shape the options."
+      },
+      {
+        "slug": "royalty-structures-carve-outs",
+        "note": "Royalty rates, milestones and sublicensing for carve-outs."
+      },
+      {
+        "slug": "surviving-trl5-chasm",
+        "note": "Helping researchers through validation in a relevant environment."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is an asset carve-out?",
+        "a": "The university licenses the IP for one instrument to an execution partner that engineers, certifies and sells it, instead of founding a new company around it. The researchers keep their academic roles and the university earns royalties."
+      },
+      {
+        "q": "When is a spin-off still the better route?",
+        "a": "When the market is large enough to support its own team and attract investors, and someone wants to run the company full time. For instruments that sell tens of units a year, the fixed overhead of a company is often too high."
+      },
+      {
+        "q": "What should a TTO check before licensing lab hardware?",
+        "a": "Engineering maturity (does it work beyond one setup and one operator), background IP and freedom to operate, and evidence that labs would buy it. A structured TRL 4 audit covers all three."
+      }
+    ]
+  },
+  "Grants & Funding": {
+    "seo_title": "NWO Take-off & Horizon Europe Hardware Grants | Venturi",
+    "description": "Non-dilutive funding for deep-tech hardware in Europe: NWO Take-off budgets, Horizon Europe impact pathways, EIC Accelerator, additionality and work packages.",
+    "eyebrow": "// NON-DILUTIVE FUNDING",
+    "heading": "Deep Tech Grants & European Funding Guides",
+    "card": "NWO, Eurostars and EIC: which grant fits which stage, and how to write for the jury.",
+    "intro": "Playbooks for securing non-dilutive hardware funding in the Netherlands and Europe, from NWO Take-off feasibility budgets and letters of support to Horizon Europe impact pathways and EIC Accelerator proposals.",
+    "overview": "Grants can carry a hardware project a long way without giving up equity, but each scheme funds a different stage and scores proposals on different evidence. These guides start from the overview of what exists in the Netherlands and Europe, then go section by section through the parts reviewers read most closely: the market analysis, the impact pathway, the work packages and the case for additionality.",
+    "cta_label": "Discuss Your Next Grant Proposal",
+    "cta_url": "/researchers/",
+    "reading_path": [
+      {
+        "slug": "funding-deep-tech-non-dilutive-grants",
+        "note": "The pillar: NWO Take-off, Eurostars, EIC and national schemes compared and sequenced."
+      },
+      {
+        "slug": "market-analysis-trap-generic-tam",
+        "note": "Replacing an inflated top-down TAM with a defensible bottom-up market."
+      },
+      {
+        "slug": "write-horizon-impact",
+        "note": "Writing the impact pathway for a hardware project."
+      },
+      {
+        "slug": "writing-grant-work-packages-execution-plan",
+        "note": "Work packages, design-freeze milestones and risk matrices."
+      },
+      {
+        "slug": "proving-additionality-deep-tech-grants",
+        "note": "Showing why private capital will not fund this step alone."
+      },
+      {
+        "slug": "eic-accelerator-deep-tech",
+        "note": "What the EIC Accelerator expects from a hardware company."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which grant fits which stage of a hardware project?",
+        "a": "For a Dutch team, a typical sequence is NWO Take-off Phase 1 for feasibility at TRL 3 to 4, Eurostars or MIT for collaborative engineering, and the EIC Accelerator for industrialisation at TRL 6 to 8. WBSO can support in-house R&D hours throughout."
+      },
+      {
+        "q": "How large is the EIC Accelerator?",
+        "a": "A grant of up to €2.5 million covering at most 70% of eligible costs, optionally combined with an equity investment of €1 million to €10 million. Check the current work programme, as conditions change between calls."
+      },
+      {
+        "q": "What does additionality mean in a grant proposal?",
+        "a": "The case that the project would not happen, or not at this pace, without public money, because private investors will not fund that step on their own. EIC juries assess it explicitly."
+      },
+      {
+        "q": "Should CE marking costs be in a grant budget?",
+        "a": "Yes, as soon as the project aims at a product. Pre-compliance testing, redesign and the technical file are real costs, and leaving them out makes the plan less credible."
+      }
+    ]
+  },
+  "Insights": {
+    "seo_title": "Niche Scientific Instrument Economics & GTM | Venturi Labs",
+    "description": "Commercial strategy for low-volume scientific hardware: economics of 20–50 units a year, pricing, sales channels, recurring revenue and tenders.",
+    "eyebrow": "// MARKET & STRATEGY INSIGHTS",
+    "heading": "Deep Tech Economics & Commercialization Strategy",
+    "card": "Pricing, channels and margins for instruments that sell 20 to 50 units a year.",
+    "intro": "Analyses of why traditional VC playbooks fail specialised scientific hardware, and how low-volume instrument builders win through disciplined pricing, direct sales, supply chain resilience and recurring revenue.",
+    "overview": "An instrument that sells 20 to 50 units a year has different economics from a consumer product or a SaaS tool: engineering costs are spread over few units, buyers purchase through grant budgets and tenders, and the first customers expect to talk to the engineers. These guides start from the unit economics and work outward to pricing, sales channels, recurring revenue and selling to facilities and industry.",
+    "cta_label": "Learn About Our Product Engine",
+    "cta_url": "/universities/",
+    "reading_path": [
+      {
+        "slug": "economics-commercializing-niche-scientific-instrument",
+        "note": "The pillar: unit economics, the platform tax and routes to market."
+      },
+      {
+        "slug": "startup-trap",
+        "note": "Why venture capital rarely fits niche scientific hardware."
+      },
+      {
+        "slug": "how-to-price-niche-scientific-instrument",
+        "note": "Pricing against grant budgets and the value delivered."
+      },
+      {
+        "slug": "distributors-vs-direct-sales",
+        "note": "When to sell direct and when distributors start to pay."
+      },
+      {
+        "slug": "recurring-revenue-hardware",
+        "note": "Service, consumables and software after the first sale."
+      },
+      {
+        "slug": "navigating-procurement-cycles-custom-instrument-prototyping-big-science",
+        "note": "Selling to national labs and Big Science facilities through tenders."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What counts as a niche scientific instrument?",
+        "a": "An instrument with a global market of tens of units a year, typically 20 to 50, bought by specialised research groups, facilities or industrial labs."
+      },
+      {
+        "q": "Why does venture capital rarely fit these instruments?",
+        "a": "Investors need a market large enough to return their fund. A product that sells tens of units a year cannot grow that fast, so teams are pushed to pivot or to over-engineer for a larger market that may not exist."
+      },
+      {
+        "q": "Should a new instrument be sold direct or through distributors?",
+        "a": "The first units usually sell direct, because early customers need close contact with the engineers. Distributors start to pay once the product is stable and documented and there is demand in regions you cannot cover yourself."
+      },
+      {
+        "q": "How can a low-volume instrument earn recurring revenue?",
+        "a": "Through consumables, service contracts, calibration and software subscriptions, priced so they fund support after the original sale or grant."
+      }
+    ]
+  },
+  "Ecosystem": {
+    "seo_title": "European Deep Tech Ecosystem & Policy | Venturi Labs",
+    "description": "Perspectives for policymakers and regional boards on public R&D return, capital-efficient hardware clusters and keeping engineers in deep tech.",
+    "eyebrow": "// DEEP TECH ECOSYSTEM",
+    "heading": "European Deep Tech Ecosystem & Policy",
+    "card": "Public R&D return, regional hardware clusters and keeping engineers in deep tech.",
+    "intro": "Structural analysis for regional development boards, policymakers and ecosystem builders on Europe's hardware brain drain, the return on public R&D, and local manufacturing micro-clusters.",
+    "overview": "Europe funds a great deal of research that produces working instruments, and comparatively few of them become products. The gap is structural: grants pay for discovery and prototypes, while the engineering, certification and support needed to sell an instrument fall between programmes. These pieces look at that gap from the side of the people who fund and shape ecosystems, and at shared capacity that many projects can use.",
+    "cta_label": "Partner With Venturi Labs",
+    "cta_url": "/contact/",
+    "reading_path": [
+      {
+        "slug": "maximizing-public-rd-roi-a-new-model-for-deep-tech-ecosystems",
+        "note": "Why public R&D on lab hardware yields few products."
+      },
+      {
+        "slug": "capital-efficient-hardware-startups-building-high-tech-clusters-without-venture-capital",
+        "note": "Funding shared production clusters instead of isolated startups."
+      },
+      {
+        "slug": "micro-cluster-manufacturing",
+        "note": "Regional networks of machine shops, suppliers and labs."
+      },
+      {
+        "slug": "low-volume-manufacturing-the-engine-of-deep-tech",
+        "note": "Why low-volume manufacturing suits scientific instruments."
+      },
+      {
+        "slug": "the-scipreneur-gap-why-brilliant-hardware-postdocs-leave-deep-tech",
+        "note": "Why Europe loses hardware postdocs, and how to keep them."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why does public R&D on lab hardware produce few products?",
+        "a": "Grants pay for discovery and a prototype, but rarely for the engineering, certification and support needed to sell it. Without someone to carry that work, the instrument stays in the lab where it was built."
+      },
+      {
+        "q": "What is a hardware micro-cluster?",
+        "a": "A regional network of machine shops, electronics suppliers and labs close enough to iterate quickly on low-volume hardware, sharing suppliers and know-how across projects."
+      },
+      {
+        "q": "How can regional boards raise the return on deep-tech funding?",
+        "a": "By funding shared productization capacity, such as studios and production clusters that many projects can use, alongside backing individual startups."
+      }
+    ]
+  }
+}

@@ -9,6 +9,7 @@ Checks:
   * article frontmatter: required fields, known Category, known CTA_Target tokens,
     ISO Date, unique slugs, SEO_Title <= 60 chars, Summary present (warning)
   * {filename}/... links point at files that exist
+  * category_hubs.json: an entry for every category, reading-path slugs are live articles
   * production build (publishconf.py) succeeds with no Pelican WARNING/ERROR
   * root-relative links in content and _redirects targets resolve in the built output
 
@@ -18,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import json
 import re
 import subprocess
 import sys
@@ -116,6 +118,20 @@ def main() -> int:
             if not (CONTENT / target.lstrip("/")).exists():
                 errors.append(f"{rel}: broken link {{filename}}{target}")
         root_links += [(path, link) for link in ROOT_LINK.findall(text)]
+
+    hubs = {k: v for k, v in json.loads((ROOT / "category_hubs.json").read_text(encoding="utf-8")).items()
+            if not k.startswith("_")}
+    for cat in sorted(CATEGORIES - hubs.keys()):
+        errors.append(f"category_hubs.json: no entry for category '{cat}'")
+    for cat, hub in hubs.items():
+        for step in hub.get("reading_path", []):
+            if step["slug"] not in slugs or slugs[step["slug"]].parent.name == "pages":
+                errors.append(f"category_hubs.json: {cat} reading_path slug '{step['slug']}' is not a live article")
+        for field in ("seo_title", "description"):
+            if field not in hub:
+                errors.append(f"category_hubs.json: {cat} is missing '{field}'")
+        if len(hub.get("description", "")) > SUMMARY_MAX:
+            warn(ROOT / "category_hubs.json", f"{cat} description is {len(hub['description'])} chars (> {SUMMARY_MAX})")
 
     if not args.no_build:
         python = ROOT / ".venv" / "bin" / "python"
