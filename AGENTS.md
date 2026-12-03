@@ -11,7 +11,7 @@ Marketing and content site for **Venturi Labs** (https://www.venturi-labs.eu), a
 - **Hosting**: Cloudflare Workers static assets (`wrangler.jsonc`), built by Workers Builds on push to `main`.
   - Build command: `pip install -r requirements.txt && pelican content -s publishconf.py`. Deploy command: `npx wrangler deploy`. Python version comes from `.python-version`.
   - `wrangler.jsonc` serves `output/`, returns `404.html` with status 404 and attaches both `www.venturi-labs.eu` and the apex (a domain missing from `routes` is detached on deploy and its DNS record deleted). The apex → www 301 is a Redirect Rule in the Cloudflare dashboard.
-  - `content/extra/_redirects` and `_headers` are honoured by the asset server; `content/extra/llms.txt` is published at `/llms.txt`.
+  - `content/extra/_redirects` and `_headers` are honoured by the asset server; `content/extra/llms.txt` is published at `/llms.txt`, and `/llms-full.txt` is generated from the pillar articles at build time.
 
 Context files to read when relevant:
 
@@ -59,10 +59,13 @@ theme/venturi/templates/  Jinja2 templates
 theme/venturi/static/css/input.css  Tailwind source  → main.css (generated, committed, never hand-edit)
 theme/venturi/static/js/main.js     dark mode, mobile menu, /resources/ audience filter
 scripts/check_site.py               validation + build check
+scripts/make_diagrams.py            pillar diagrams → content/images/diagrams/*.svg|png (committed; needs Playwright to render PNGs)
+plugins/llms_full.py                writes /llms-full.txt at build time from LLMS_FULL_SLUGS (pelicanconf.py)
+category_hubs.json                  category hub copy: intro, overview, reading path, FAQ (→ CATEGORY_HUBS)
 .agents/skills/                     agent skills (symlinked into .claude/skills/)
 ```
 
-Template inheritance: `base.html` ← `index`, `article`, `page` (← `page_contact|platform|researchers|universities`), `resources`, `category`, `tag`, `notfound`, `sitemap`.
+Template inheritance: `base.html` ← `index`, `article`, `page` (← `page_contact|platform|prototyping|researchers|universities`), `resources`, `category`, `tag`, `notfound`, `sitemap`.
 `base.html` blocks: `title`, `description`, `keywords`, `og_*`, `tw_*`, `canonical`, `structured_data` (JSON-LD injection), `content`. Organization JSON-LD is global in `base.html`; pages add their own `Service` + `BreadcrumbList`.
 
 URLs: articles and pages at `/{slug}/`, categories at `/category/{slug}/`, `/resources/`, `/sitemap.xml`, `/404.html`. Author/tag/archive/pagination pages are intentionally disabled (thin content) — don't re-enable them. When a URL changes or a page is removed, add a 301 in `_redirects`.
@@ -93,7 +96,7 @@ Summary: One or two sentences, ~150–160 chars, used as meta description.
 | `slug` | Short, keyword-based, lowercase-hyphenated. Set it explicitly; never change a published slug without a redirect. |
 | `Summary` | Required for new articles. |
 
-Category drives behaviour in `article.html`: `Engineering` → `TechArticle` schema, everything else `Article`; bottom CTA: `Researchers`/`Grants & Funding` → `/researchers/`, `TTOs`/`Insights` → `/universities/`, `Engineering` → `/platform/`, else contact. Category hub copy lives in `category.html` — a new category needs an entry there and in `check_site.py`.
+Category drives behaviour in `article.html`: `Engineering` → `TechArticle` schema, everything else `Article`; bottom CTA: `Researchers`/`Grants & Funding` → `/researchers/`, `TTOs`/`Insights` → `/universities/`, `Engineering` → `/platform/`, else contact. Category hub copy lives in `category_hubs.json` (rendered by `category.html` and the homepage topic grid) — a new category needs an entry there and in `check_site.py`. Pillar pages carry `Image: images/diagrams/<name>.png` (Article schema + og:image) and embed the matching SVG; add new diagrams in `scripts/make_diagrams.py`.
 
 Body conventions: start with prose (no H1 — the template renders it), sections as `##`, subsections `###`. Link other articles with `[text]({filename}/other-article.md)` and landing pages with `{filename}/pages/universities.md`; aim for 3+ internal links per article, including one to the matching landing page.
 

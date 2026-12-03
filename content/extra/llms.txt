@@ -20,6 +20,7 @@ The model: about 20% of each instrument is the novel science from the lab (optic
 - [Asset carve-outs vs. spin-offs](https://www.venturi-labs.eu/asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments/): licence, spin-off or carve-out: alternatives to university spin-offs for tech transfer offices.
 - [LabVIEW to Python and PyQt](https://www.venturi-labs.eu/stop-prototyping-in-labview-why-python-and-pyqt-are-mandatory-for-commercial-hardware/): software architecture for commercial scientific instruments.
 - [All resources](https://www.venturi-labs.eu/resources/)
+- [Full text of these guides](https://www.venturi-labs.eu/llms-full.txt): the six guides above as Markdown in one file.
 
 ## Contact
 

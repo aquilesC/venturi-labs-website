@@ -75,3 +75,17 @@ CATEGORY_HUBS = {
     k: v for k, v in json.loads((Path(__file__).parent / 'category_hubs.json').read_text(encoding='utf-8')).items()
     if not k.startswith('_')
 }
+
+# /llms-full.txt: full Markdown of the pillar pages, written at build time by plugins/llms_full.py.
+# Keep this list in sync with the "## Guides" section of content/extra/llms.txt.
+PLUGIN_PATHS = ['plugins']
+PLUGINS = ['llms_full']
+LLMS_FULL_PREAMBLE = 'extra/llms.txt'
+LLMS_FULL_SLUGS = [
+    'economics-commercializing-niche-scientific-instrument',
+    'ce-marking-requirements',
+    'best-practices-custom-instrument-prototyping-big-science',
+    'funding-deep-tech-non-dilutive-grants',
+    'asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments',
+    'stop-prototyping-in-labview-why-python-and-pyqt-are-mandatory-for-commercial-hardware',
+]

@@ -29,6 +29,7 @@
   - Bio card (`article.html:141-157`): link the name to www.aquiles.me and keep LinkedIn as the second link.
   - Give the Organization JSON-LD (`base.html:65-104`) an `@id`, but **no** `founder`. *S, M.*
 - [x] **`llms.txt`** (404 today): `content/extra/llms.txt` with a description (product studio for niche academic instruments; status: model/in formation), services, one line per hub pillar, and contact. Follow the claims policy. *S, L–M.*
+- [x] **`llms-full.txt`:** Done 2026-12-03. Generated at build time by `plugins/llms_full.py` from the six pillar articles (`LLMS_FULL_SLUGS`); `check_site.py` verifies it.
 - [x] **301s for slashless landing pages** (`/resources`, `/platform`, `/researchers`, `/universities`, `/contact`): Cloudflare serves a 307 today. *S, L.*
 - [ ] **GA4:** stop the tag firing on localhost, add a key event for the contact form, and filter bots. *S, L.*
   - Done in code: the tag loads only on `www.venturi-labs.eu`; `generate_lead` already fires on contact-form success.
@@ -52,12 +53,12 @@ Use the same procedure as commit `c8a4bf3`, and merge into URLs that are already
 - [x] **Hub D, non-dilutive funding for deep-tech hardware (NWO Take-off, Horizon Europe, EIC).** Pillar: `funding-deep-tech-non-dilutive-grants`. Done 2026-12-02: `mapping-non-dilutive-landscape`, `anatomy-of-a-winning-deep-tech-grant`, `outsourcing-deep-tech-grants` → pillar; `de-risking-NWO`, `budgeting` → `nwo-takeoff-budget`.
 - [x] **Hub E, alternatives to university spin-offs (for TTOs).** Pillar: `asset-carve-outs-vs-spin-offs-…`. Done 2026-12-02: `licensing-vs-spinoffs` → pillar; `abandoning-ip` → `patent-and-pray`; `valorization-as-a-service` → `/universities/`; `fractional-founder-pi` → `commercial-co-founder-myth`; `paths-postdocs`, `career-cost` → `scipreneur-gap`.
 - [x] **Tech-trap articles:** fold into A and E. Keep an Engineering hub (LabVIEW → Python, HAL, standardising I/O, low-volume manufacturing). Done 2026-12-02: `navigating_trl` → `bench-trap`; `deep-tech-trap-over-engineering`, `identifying-tech-trap`, `systems-engineering-solutions` → `escaping-tech-trap`. Engineering spokes rewritten on 2026-12-02 (3D printing, thermal, micro-cluster, UX, circular economy, systems-engineer pair) were kept standalone.
-- [ ] **Category pages → real topic hubs:** add a unique intro, a reading path and an FAQ, and link them from the homepage (`category.html`, `resources.html`, `index.html`). *M, M.*
+- [x] **Category pages → real topic hubs:** Done 2026-12-03 (`category_hubs.json`: overview, reading path, FAQ + FAQPage/ItemList schema; homepage topic grid). add a unique intro, a reading path and an FAQ, and link them from the homepage (`category.html`, `resources.html`, `index.html`). *M, M.*
 - [x] **Old plan items still open:** two of the three cluster merges (big-science, CE marking). Done.
 
 ## 3. Content upgrades (on the surviving pillars)
 
-- [ ] **New service page** `/instrument-prototyping-services/`: "Custom scientific instrument prototyping and productization for research institutes in Europe".
+- [x] **New service page** `/instrument-prototyping-services/`: Done 2026-12-03 (Service + FAQPage schema; linked from homepage, platform, Big Science pillar, llms.txt; contact form `?type=prototyping`). "Custom scientific instrument prototyping and productization for research institutes in Europe".
   - Targets buyer queries that currently land on `/resources` or blog posts at positions 13–75: "turnkey scientific instrument builder", "metrology instrument prototype for research institute", "prototype assembly for large scientific instruments".
   - Add `Service` schema, a scope/process/deliverables table and a contact CTA. No invented track record. *M, H.*
 - [x] **`economics-commercializing-niche-scientific-instrument`** (positions 1–5, 0 clicks):
@@ -69,7 +70,7 @@ Use the same procedure as commit `c8a4bf3`, and merge into URLs that are already
 - [x] **`funding-deep-tech-non-dilutive-grants`** (position 62.7): Done 2026-12-02 (figures checked against NWO, RVO, EIC, EXIST pages).
   - Narrow it to "Non-Dilutive Funding for Deep-Tech Hardware in Europe: NWO, EIC, Eurostars".
   - Fact-check the grant figures (Eurostars, EXIST, Take-off caps). *M, M.*
-- [ ] **On each pillar:** primary-source citations and one table or diagram. The Article `image` is always the logo today. *M, H.*
+- [x] **On each pillar:** primary-source citations and one table or diagram. The Article `image` is always the logo today. *M, H.* Done 2026-12-03: a diagram per pillar (also the Article `image`/og:image), sources added to Big Science, LabVIEW and economics; LabVIEW gained a comparison table and corrected claims.
 - [ ] **"From experience" author boxes** (Dispertech, NWO Take-off, Python for the Lab): allowed under D1 as the author's personal experience, never as founder or company track record. **Confirm the wording with Aquiles before publishing.** *M, H.*
 - [ ] Confirm the correct name of the 4TU deal-terms framework (open since the first plan).
 

@@ -9,6 +9,7 @@ Checks:
   * article frontmatter: required fields, known Category, known CTA_Target tokens,
     ISO Date, unique slugs, SEO_Title <= 60 chars, Summary present (warning)
   * {filename}/... links point at files that exist
+  * llms-full.txt is built and contains every LLMS_FULL_SLUGS page, each listed in llms.txt
   * category_hubs.json: an entry for every category, reading-path slugs are live articles
   * production build (publishconf.py) succeeds with no Pelican WARNING/ERROR
   * root-relative links in content and _redirects targets resolve in the built output
@@ -21,6 +22,7 @@ import argparse
 import datetime as dt
 import json
 import re
+import runpy
 import subprocess
 import sys
 import tempfile
@@ -158,6 +160,17 @@ def main() -> int:
             for path, link in root_links:
                 if not resolves(link):
                     errors.append(f"{path.relative_to(ROOT)}: link {link} does not exist in the build")
+            conf = runpy.run_path(str(ROOT / "pelicanconf.py"))
+            llms = (CONTENT / "extra" / "llms.txt").read_text(encoding="utf-8")
+            full = outdir / "llms-full.txt"
+            full_text = full.read_text(encoding="utf-8") if full.is_file() else ""
+            if not full_text:
+                errors.append("llms-full.txt was not generated (plugins/llms_full.py)")
+            for slug in conf.get("LLMS_FULL_SLUGS", []):
+                if f"/{slug}/" not in llms:
+                    errors.append(f"LLMS_FULL_SLUGS: '{slug}' is not listed in content/extra/llms.txt")
+                if full_text and f"/{slug}/" not in full_text:
+                    errors.append(f"llms-full.txt: missing '{slug}'")
             redirects = CONTENT / "extra" / "_redirects"
             for n, line in enumerate(redirects.read_text().splitlines(), 1):
                 parts = line.split()
