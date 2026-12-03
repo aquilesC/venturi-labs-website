@@ -5,8 +5,9 @@ Tags: Unit Economics, Deep Tech Business Models, Niche Scientific Instrument, Co
 CTA_Target: PI, TTO
 slug: economics-commercializing-niche-scientific-instrument
 Date: 2026-10-31
-Modified: 2026-12-02
 Summary: The economics of niche scientific instruments selling 20 to 50 units a year: engineering amortisation, the platform tax, margins and which route to market fits.
+Modified: 2026-12-03
+Image: images/diagrams/niche-instrument-nre-per-unit.png
 
 A university group builds a metrology rig, a cryogenic probe or a specialised spectroscopy setup. Other labs ask to buy one. The default commercialization advice is written for consumer electronics or SaaS: cut unit cost, find a contract manufacturer, raise a seed round and hire for growth. For an instrument whose global demand settles at 20 to 50 units a year, that playbook leads to insolvency.
 
@@ -28,12 +29,14 @@ In high-volume hardware, non-recurring engineering (NRE), meaning the custom des
 
 That is before parts, skilled assembly, calibration and warranty. The lower the volume, the more each euro of engineering has to be justified, which is why the structure of the engineering effort matters as much as the price.
 
+![Bar chart: €250,000 of engineering costs €25 per unit over 10,000 units, about €2,080 over 120 units and €6,250 over 40 units]({static}/images/diagrams/niche-instrument-nre-per-unit.svg)
+
 ## The Platform Tax
 
 A working bench setup proves the physics. Shipping a first unit to an external customer requires a large body of unglamorous work that has nothing to do with the invention. We call this the **Platform Tax**:
 
 * **Software:** replacing lab scripts with a maintainable control stack and a [hardware abstraction layer]({filename}/hardware-abstraction-layer.md).
-* **Compliance:** enclosures, earthing and thermal design that meet [CE marking requirements]({filename}/ce-marking-requirements.md) and EN 61010-1.
+* **Compliance:** enclosures, earthing and thermal design that meet [CE marking requirements]({filename}/ce-marking-requirements.md) and EN 61010-1, the safety standard under the [Low Voltage Directive 2014/35/EU](https://eur-lex.europa.eu/eli/dir/2014/35/oj).
 * **Serviceability:** [telemetry]({filename}/automated-telemetry-early-stage.md) so field problems can be diagnosed remotely instead of flying a physicist out for every misaligned mirror.
 * **Manufacturing and supply:** documentation, vetted suppliers and [low-volume manufacturing]({filename}/low-volume-manufacturing.md) partners.
 

@@ -5,8 +5,9 @@ Tags: Deep Tech, Grants, Non-Dilutive Funding, NWO Take-off, EIC Accelerator, Eu
 CTA_Target: PI, TTO, Engineering
 slug: funding-deep-tech-non-dilutive-grants
 Date: 2026-10-25
-Modified: 2026-12-02
 Summary: Non-dilutive funding for deep-tech hardware in Europe: NWO Take-off, Eurostars, the EIC Transition and Accelerator, Dutch and German schemes, and sequencing.
+Modified: 2026-12-03
+Image: images/diagrams/deep-tech-funding-by-trl.png
 
 Physical deep tech needs a lot of money before it earns any. The ["Platform Tax"]({filename}/nwo-takeoff-budget.md) of turning a prototype into a product, the long development cycles and the small markets of many scientific instruments all clash with what [venture capital expects]({filename}/startup_trap.md), and many projects stall in the [TRL 5 chasm]({filename}/surviving-trl5-chasm.md). European and national funders offer non-dilutive money designed for exactly this gap.
 
@@ -31,6 +32,8 @@ Other countries have their own equivalents, such as VLAIO in Flanders or Innovat
 ## Sequencing Grants by Technology Readiness
 
 The abundance of public money creates its own hazard: "grant chasing", applying to whatever call is open and bending the business model to fit it. That drains engineering time and leads to misaligned projects. Match the instrument to your [TRL]({filename}/bench-trap.md) and your [real capital needs]({filename}/true-cost-hardware-mvp.md).
+
+![Chart of funding schemes by TRL: NWO Take-off Phase 1 at TRL 3–4, Eurostars at TRL 4–7, EIC Transition at TRL 4–6, EIC Accelerator at TRL 6–8, WBSO throughout]({static}/images/diagrams/deep-tech-funding-by-trl.svg)
 
 ### Feasibility (TRL 3–5)
 

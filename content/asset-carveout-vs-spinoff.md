@@ -4,9 +4,10 @@ Category: TTOs
 Tags: IP Licensing, Tech Transfer, Spin-offs, Asset Carve-Out, Deep Tech, Valorisation
 CTA_Target: TTO
 Date: 2026-06-16
-Modified: 2026-12-02
 slug: asset-carve-outs-vs-spin-offs-a-better-way-to-license-lab-instruments
 Summary: Alternatives to university spin-offs for lab instruments: licensing, spin-off or asset carve-out compared on overhead, returns and risk to the researcher.
+Modified: 2026-12-03
+Image: images/diagrams/university-ip-routes-carve-out.png
 
 When a university Technology Transfer Office identifies a commercially viable piece of scientific instrumentation, the institutional reflex is almost always the same: incorporate a spin-off company.
 
@@ -75,6 +76,8 @@ Three questions usually decide it:
 3. **Team.** Does the research team have the entrepreneurial drive and operational experience to build a hardware company, or does the PI want to keep their research career? Even brilliant researchers struggle with supply chains and payroll; [the hidden career cost of the spin-off]({filename}/scipreneur-gap.md) is real.
 
 When a spin-off is chosen, prepare the founders for the funding landscape and steer them towards investors and [non-dilutive funding]({filename}/funding-deep-tech-non-dilutive-grants.md) that understand hardware timelines.
+
+![Diagram: university IP can go to an established company by licence, to a new investor-backed company as a spin-off, or to an execution partner as an asset carve-out]({static}/images/diagrams/university-ip-routes-carve-out.svg)
 
 ## Protecting the Researcher
 

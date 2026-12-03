@@ -5,8 +5,9 @@ Tags: Compliance, CE Marking, EN 61010-1, EN 61326-1, Low Voltage Directive, EMC
 CTA_Target: Engineering, PI, TTO
 slug: ce-marking-requirements
 Date: 2026-05-19
-Modified: 2026-12-02
 Summary: CE marking for scientific instruments: which EU directives apply (LVD, EMC, RoHS), EN 61010-1 and EN 61326-1, and how to make a bench prototype certifiable.
+Modified: 2026-12-03
+Image: images/diagrams/ce-marking-route-lab-instrument.png
 
 When a scientific instrument reaches Technology Readiness Level (TRL) 4, it usually exists as a functional but fragile prototype on an academic bench: exposed wiring, unshielded boards, repurposed power supplies and a PhD student who knows which BNC cable to wiggle when the baseline drifts. The moment that instrument is placed on the market in the European Economic Area (EEA), whether sold or supplied to an industrial partner, it must carry a CE mark. Research-use informality stops applying at that point.
 
@@ -25,6 +26,8 @@ You must declare conformity with every directive that applies to the product. Fo
 Depending on the design, others may also apply: the Machinery Directive for instruments with significant moving parts, the Radio Equipment Directive (which replaces the LVD and EMC routes) if the instrument contains Wi-Fi or Bluetooth, and the Pressure Equipment Directive for some fluidic systems. Note that the LVD's lower voltage limit refers to the supply rating, not the payload: a 5 V sensor board inside a box with a 230 V mains inlet still falls under the LVD.
 
 Whatever the route, the manufacturer compiles a [technical file]({filename}/creating-technical-file-ce-marking-measuring-instruments.md), signs an EU Declaration of Conformity, affixes the CE mark and keeps the documentation available for ten years after the last unit is placed on the market.
+
+![Diagram: the Low Voltage, EMC and RoHS directives map to EN 61010-1, EN 61326-1 and EN IEC 63000, which feed the technical file, the EU Declaration of Conformity and the CE mark]({static}/images/diagrams/ce-marking-route-lab-instrument.svg)
 
 ## EN 61010-1: Electrical and Mechanical Safety
 

@@ -5,8 +5,9 @@ Tags: Big Science, Metrology, Prototyping, Systems Engineering, EPICS, Productiz
 CTA_Target: Engineering, PI, TTO
 slug: best-practices-custom-instrument-prototyping-big-science
 Date: 2026-10-31
-Modified: 2026-12-02
 Summary: Best practices for custom instrument prototyping for synchrotrons, accelerators and metrology institutes, and turning one-off builds into repeatable products.
+Modified: 2026-12-03
+Image: images/diagrams/big-science-core-and-adapter.png
 
 Delivering a specialised measurement instrument to a university lab is forgiving. Delivering one to a synchrotron beamline, a high-field magnet lab, a fusion experiment or a national metrology institute is not. In a university basement, if a mount drifts or a USB serial port drops out, a graduate student walks in and resets the controller. At a Big Science facility, beamtime is allocated months ahead, the hall may be closed to people during operation, and one unrecoverable fault can cost an entire experimental campaign.
 
@@ -17,19 +18,19 @@ Whether the job is an ultra-high-vacuum diffractometer, a cryogenic beam diagnos
 | Facility requirement | What it means for the design |
 |---|---|
 | Integration with the control system | A clean API that can be exposed as EPICS process variables or a TANGO device server |
-| Hardware timing | Acceptance of facility triggers (TTL, NIM, White Rabbit) directly in hardware, not in software polling loops |
+| Hardware timing | Acceptance of facility triggers (TTL, NIM, [White Rabbit](https://white-rabbit.web.cern.ch/)) directly in hardware, not in software polling loops |
 | Unattended, hands-off operation | Motorised, encoded axes and remote calibration; nobody can enter the hutch during beam |
 | Electrical safety review | EN 61010-1 and EN 61326-1 compliance, segregated mains, documented interlocks |
 | Vacuum and cleanliness | Low-outgassing materials, vented fasteners, no particle-shedding fans near the beam |
 | Fast repair | Line-replaceable modules that a technician can swap in a short access window |
-| Data formats | Output in HDF5/NeXus or the facility's standard format, with metadata |
+| Data formats | Output in [HDF5](https://www.hdfgroup.org/solutions/hdf5/)/[NeXus](https://www.nexusformat.org/) or the facility's standard format, with metadata |
 | Remote diagnosis | Telemetry and fault logs that support engineers can read without being on site |
 
 ## Decouple the Physics Payload From the Control Infrastructure
 
 The most common failure in experimental hardware is point-to-point coupling between the novel sensing geometry and the control electronics: custom conditioning boards wired straight into consumer acquisition cards and driven by one monolithic [LabVIEW program]({filename}/labview-to-python.md).
 
-When such an instrument arrives at a facility, integration engineers immediately ask how it exposes its process variables to their supervisory control system, typically EPICS or TANGO. If the state machine is trapped inside a GUI event loop, integration stalls. The architecture that avoids this has three layers:
+When such an instrument arrives at a facility, integration engineers immediately ask how it exposes its process variables to their supervisory control system, typically [EPICS](https://epics-controls.org/) or [TANGO Controls](https://www.tango-controls.org/). If the state machine is trapped inside a GUI event loop, integration stalls. The architecture that avoids this has three layers:
 
 * **Deterministic low-level control.** Interlocks, fast PID loops and trigger synchronisation run on a microcontroller or FPGA backplane, independent of the host operating system.
 * **A protocol-agnostic software boundary.** A [hardware abstraction layer (HAL)]({filename}/hardware-abstraction-layer.md) exposes calibrated physical quantities in SI units through a documented API. Wrapping that API as an EPICS IOC or a TANGO device server is then a configuration job, not a rewrite.
@@ -77,6 +78,8 @@ Even exotic facility instruments are mostly recurring infrastructure. Separate t
 * **The standard core, never redesigned:** power distribution and interlock backplane, timing and DAQ controller, HAL, thermal management and a compliant rack enclosure.
 * **The application adapter, configured per customer:** the flange that mates to the facility's chamber, the wavelength-specific optics, and the thin EPICS or TANGO mapping on top of the HAL.
 
+![Diagram: a per-customer application adapter (chamber flange, payload optics, EPICS or TANGO mapping) on top of a frozen standard core (power and interlocks, timing and DAQ, HAL, thermal management, rack enclosure)]({static}/images/diagrams/big-science-core-and-adapter.svg)
+
 Then follow three rules:
 
 1. **Freeze the datasheet after unit two.** Use the first deployment, often won through a [public tender]({filename}/navigating-procurement-cycles-custom-instrument-prototyping-big-science.md), to find edge cases. After the second unit commissions, stop modifying the core and offer option packages (a UHV option, a cryogenic stage) with fixed part numbers instead.
@@ -104,6 +107,13 @@ Separate a standard core from a per-customer adapter, freeze the core after the 
 That depends on the contract and consortium agreement. Negotiate it before work starts so the reusable platform stays yours; see [managing IP in Big Science projects]({filename}/managing-ip-custom-instrument-prototyping-big-science.md).
 
 If you need an instrument built to these practices, see our [custom instrument prototyping services for research institutes]({filename}/pages/instrument-prototyping-services.md). The shared modules behind them are described on the [Science Breadboard platform page]({filename}/pages/platform.md).
+
+## Standards and Sources
+* [EPICS](https://epics-controls.org/) and [TANGO Controls](https://www.tango-controls.org/): the open-source control systems used at most accelerator and synchrotron facilities.
+* [White Rabbit](https://white-rabbit.web.cern.ch/): CERN's open Ethernet-based timing and synchronisation technology.
+* [NeXus](https://www.nexusformat.org/) data format, built on [HDF5](https://www.hdfgroup.org/solutions/hdf5/).
+* EU [public procurement thresholds](https://single-market-economy.ec.europa.eu/single-market/public-procurement/legal-rules-and-implementation/thresholds_en), which decide when a facility must run an open tender.
+* The [Low Voltage](https://eur-lex.europa.eu/eli/dir/2014/35/oj) and [EMC](https://eur-lex.europa.eu/eli/dir/2014/30/oj) directives, behind EN 61010-1 and EN 61326-1.
 
 ## Related Reading
 * [Telemetry and Remote Diagnostics for Scientific Instruments]({filename}/automated-telemetry-early-stage.md)
